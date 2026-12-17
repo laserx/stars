@@ -80,7 +80,7 @@
 ## Batchfile
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. | massgravel | 203562 |
+| 1 |  [Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) | Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting. | massgravel | 203683 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -88,42 +88,42 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [LuaJIT](https://github.com/LuaJIT/LuaJIT) | Mirror of the LuaJIT git repository | LuaJIT | 5879 |
-| 2 |  [lua](https://github.com/lua/lua) | A copy of the Lua development repository, as seen by the Lua team. Mirrored irregularly. All communication should be through the Lua mailing list https://www.lua.org/lua-l.html | lua | 10522 |
-| 3 |  [SketchyBar](https://github.com/FelixKratz/SketchyBar) | A highly customizable macOS status bar replacement | FelixKratz | 12690 |
-| 4 |  [raylib](https://github.com/raysan5/raylib) | A simple and easy-to-use library to enjoy videogames programming | raysan5 | 36010 |
-| 5 |  [scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device | Genymobile | 158311 |
-| 6 |  [RetroArch](https://github.com/libretro/RetroArch) | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. | libretro | 14858 |
-| 7 |  [warpd](https://github.com/rvaiya/warpd) | A modal keyboard-driven virtual pointer | rvaiya | 3672 |
-| 8 |  [patchelf](https://github.com/NixOS/patchelf) | A small utility to modify the dynamic linker and RPATH of ELF executables | NixOS | 4280 |
-| 9 |  [Ventoy](https://github.com/ventoy/Ventoy) | A new bootable USB solution. | ventoy | 82004 |
+| 2 |  [lua](https://github.com/lua/lua) | A copy of the Lua development repository, as seen by the Lua team. Mirrored irregularly. All communication should be through the Lua mailing list https://www.lua.org/lua-l.html | lua | 10526 |
+| 3 |  [SketchyBar](https://github.com/FelixKratz/SketchyBar) | A highly customizable macOS status bar replacement | FelixKratz | 12691 |
+| 4 |  [raylib](https://github.com/raysan5/raylib) | A simple and easy-to-use library to enjoy videogames programming | raysan5 | 36014 |
+| 5 |  [scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device | Genymobile | 158402 |
+| 6 |  [RetroArch](https://github.com/libretro/RetroArch) | Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3. | libretro | 14867 |
+| 7 |  [warpd](https://github.com/rvaiya/warpd) | A modal keyboard-driven virtual pointer | rvaiya | 3673 |
+| 8 |  [patchelf](https://github.com/NixOS/patchelf) | A small utility to modify the dynamic linker and RPATH of ELF executables | NixOS | 4281 |
+| 9 |  [Ventoy](https://github.com/ventoy/Ventoy) | A new bootable USB solution. | ventoy | 82042 |
 | 10 |  [honey-potion](https://github.com/lac-dcc/honey-potion) | Writing eBPF programs with Elixir! | lac-dcc | 299 |
-| 11 |  [boopkit](https://github.com/krisnova/boopkit) | Linux eBPF backdoor over TCP. Spawn reverse shells, RCE, on prior privileged access. Less Honkin, More Tonkin. | krisnova | 1682 |
+| 11 |  [boopkit](https://github.com/krisnova/boopkit) | Linux eBPF backdoor over TCP. Spawn reverse shells, RCE, on prior privileged access. Less Honkin, More Tonkin. | krisnova | 1683 |
 | 12 |  [burrito](https://github.com/burrito-elixir/burrito) | Wrap your application in a BEAM Burrito! | burrito-elixir | 1448 |
 | 13 |  [nanos](https://github.com/nanovms/nanos) | A kernel designed to run one and only one application in a virtualized environment | nanovms | 3244 |
 | 14 |  [bakeware](https://github.com/bake-bake-bake/bakeware) | Compile Elixir applications into single, easily distributed executable binaries | bake-bake-bake | 1415 |
-| 15 |  [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) | A code-searching tool similar to ack, but faster. | ggreer | 27131 |
-| 16 |  [GmSSL](https://github.com/guanzhi/GmSSL) | 支持国密SM2/SM3/SM4/SM9/SSL的密码工具箱 | guanzhi | 6197 |
+| 15 |  [the_silver_searcher](https://github.com/ggreer/the_silver_searcher) | A code-searching tool similar to ack, but faster. | ggreer | 27130 |
+| 16 |  [GmSSL](https://github.com/guanzhi/GmSSL) | 支持国密SM2/SM3/SM4/SM9/SSL的密码工具箱 | guanzhi | 6198 |
 | 17 |  [nif-examples](https://github.com/davisp/nif-examples) | Examples for Erlang NIFs | davisp | 104 |
 | 18 |  [jiffy](https://github.com/davisp/jiffy) | JSON NIFs for Erlang | davisp | 880 |
 | 19 |  [bytehound](https://github.com/koute/bytehound) | A memory profiler for Linux. | koute | 4817 |
-| 20 |  [wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | WebAssembly Micro Runtime (WAMR) | wasm-micro-runtime | 6260 |
+| 20 |  [wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) | WebAssembly Micro Runtime (WAMR) | wasm-micro-runtime | 6262 |
 | 21 |  [mobile-ffmpeg](https://github.com/tanersener/mobile-ffmpeg) | FFmpeg for Android, iOS and tvOS. Not maintained anymore. Superseded by FFmpegKit. | tanersener | 4132 |
-| 22 |  [zephyr](https://github.com/zephyrproject-rtos/zephyr) | Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures. | zephyrproject-rtos | 17368 |
+| 22 |  [zephyr](https://github.com/zephyrproject-rtos/zephyr) | Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures. | zephyrproject-rtos | 17376 |
 | 23 |  [erlang-libdecaf](https://github.com/potatosalad/erlang-libdecaf) | ed448goldilocks (libdecaf) NIF with timeslice reductions for Erlang and Elixir. | potatosalad | 32 |
-| 24 |  [timescaledb](https://github.com/timescale/timescaledb) | A time-series database for high-performance real-time analytics packaged as a Postgres extension | timescale | 23972 |
-| 25 |  [ish](https://github.com/ish-app/ish) | Linux shell for iOS | ish-app | 20906 |
+| 24 |  [timescaledb](https://github.com/timescale/timescaledb) | A time-series database for high-performance real-time analytics packaged as a Postgres extension | timescale | 23979 |
+| 25 |  [ish](https://github.com/ish-app/ish) | Linux shell for iOS | ish-app | 20909 |
 | 26 |  [tensorflex](https://github.com/anshuman23/tensorflex) | Tensorflow bindings for the Elixir programming language :muscle: | anshuman23 | 307 |
 | 27 |  [zstd](https://github.com/mvdan/zstd) | Zstandard implementation in Wuffs | mvdan | 112 |
 | 28 |  [way-cooler](https://github.com/way-cooler/way-cooler) | Wayland compositor for AwesomeWM | way-cooler | 2135 |
 | 29 |  [dunst](https://github.com/dunst-project/dunst) | Lightweight and customizable notification daemon | dunst-project | 5639 |
 | 30 |  [skhd](https://github.com/asmvik/skhd) | Simple hotkey daemon for macOS | asmvik | 8177 |
-| 31 |  [zstd](https://github.com/meta/zstd) | Zstandard - Fast real-time compression algorithm | meta | 28510 |
+| 31 |  [zstd](https://github.com/meta/zstd) | Zstandard - Fast real-time compression algorithm | meta | 28515 |
 | 32 |  [gozstd](https://github.com/valyala/gozstd) | go wrapper for zstd | valyala | 484 |
-| 33 |  [jq](https://github.com/jqlang/jq) | Command-line JSON processor | jqlang | 36605 |
-| 34 |  [rofi](https://github.com/davatorium/rofi) | Rofi: A window switcher, application launcher and dmenu replacement | davatorium | 16600 |
+| 33 |  [jq](https://github.com/jqlang/jq) | Command-line JSON processor | jqlang | 36612 |
+| 34 |  [rofi](https://github.com/davatorium/rofi) | Rofi: A window switcher, application launcher and dmenu replacement | davatorium | 16601 |
 | 35 |  [weechat](https://github.com/weechat/weechat) | The extensible chat client. | weechat | 3426 |
-| 36 |  [bitwise](https://github.com/pervognsen/bitwise) | Bitwise is an educational project where we create the software/hardware stack for a computer from scratch. | pervognsen | 5247 |
-| 37 |  [nnn](https://github.com/jarun/nnn) | n³ The unorthodox terminal file manager | jarun | 22182 |
+| 36 |  [bitwise](https://github.com/pervognsen/bitwise) | Bitwise is an educational project where we create the software/hardware stack for a computer from scratch. | pervognsen | 5246 |
+| 37 |  [nnn](https://github.com/jarun/nnn) | n³ The unorthodox terminal file manager | jarun | 22186 |
 | 38 |  [mjolnir](https://github.com/mjolnirapp/mjolnir) | Lightweight automation and productivity app for OS X | mjolnirapp | 5210 |
 
 **[⬆ Back to Index](#-contents)**
@@ -132,60 +132,60 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [Telegram.Bot](https://github.com/TelegramBots/Telegram.Bot) | .NET Client for Telegram Bot API | TelegramBots | 3656 |
-| 2 |  [Friflo.Engine.ECS](https://github.com/friflo/Friflo.Engine.ECS) | High-performance C# ECS | friflo | 833 |
-| 3 |  [Avalonia](https://github.com/AvaloniaUI/Avalonia) | Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI | AvaloniaUI | 31945 |
+| 2 |  [Friflo.Engine.ECS](https://github.com/friflo/Friflo.Engine.ECS) | High-performance C# ECS | friflo | 834 |
+| 3 |  [Avalonia](https://github.com/AvaloniaUI/Avalonia) | Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI | AvaloniaUI | 31953 |
 | 4 |  [calculator](https://github.com/microsoft/calculator) | Windows Calculator: A simple yet powerful calculator that ships with Windows | microsoft | 31095 |
-| 5 |  [FluentTerminal](https://github.com/felixse/FluentTerminal) | A Terminal Emulator based on UWP and web technologies. | felixse | 9595 |
-| 6 |  [runner](https://github.com/actions/runner) | The Runner for GitHub Actions :rocket: | actions | 6463 |
-| 7 |  [ArchiSteamFarm](https://github.com/JustArchiNET/ArchiSteamFarm) | C# application with primary purpose of farming Steam cards from multiple accounts simultaneously. | JustArchiNET | 13918 |
+| 5 |  [FluentTerminal](https://github.com/felixse/FluentTerminal) | A Terminal Emulator based on UWP and web technologies. | felixse | 9596 |
+| 6 |  [runner](https://github.com/actions/runner) | The Runner for GitHub Actions :rocket: | actions | 6465 |
+| 7 |  [ArchiSteamFarm](https://github.com/JustArchiNET/ArchiSteamFarm) | C# application with primary purpose of farming Steam cards from multiple accounts simultaneously. | JustArchiNET | 13920 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## C++
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [defold](https://github.com/defold/defold) | Defold is a completely free to use game engine for development of desktop, console, mobile and web games. | defold | 6525 |
-| 2 |  [BitNet](https://github.com/microsoft/BitNet) | Official inference framework for 1-bit LLMs | microsoft | 42883 |
-| 3 |  [LibreSprite](https://github.com/LibreSprite/LibreSprite) | Animated sprite editor &amp; pixel art tool -- Fork of the last GPLv2 commit of Aseprite | LibreSprite | 8991 |
-| 4 |  [limboai](https://github.com/limbonaut/limboai) | LimboAI - Behavior Trees and State Machines for Godot 4 | limbonaut | 3198 |
-| 5 |  [one](https://github.com/onejs/one) | The fastest cross-platform framework: native apps and the web from one binary. | onejs | 4773 |
-| 6 |  [desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | zen-browser | 46392 |
-| 7 |  [mlx](https://github.com/ml-explore/mlx) | MLX: An array framework for Apple silicon | ml-explore | 29524 |
-| 8 |  [godot](https://github.com/godotengine/godot) | Godot Engine – Multi-platform 2D and 3D game engine | godotengine | 122282 |
-| 9 |  [ImHex](https://github.com/WerWolv/ImHex) | 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM. | WerWolv | 56358 |
+| 1 |  [defold](https://github.com/defold/defold) | Defold is a completely free to use game engine for development of desktop, console, mobile and web games. | defold | 6526 |
+| 2 |  [BitNet](https://github.com/microsoft/BitNet) | Official inference framework for 1-bit LLMs | microsoft | 42902 |
+| 3 |  [LibreSprite](https://github.com/LibreSprite/LibreSprite) | Animated sprite editor &amp; pixel art tool -- Fork of the last GPLv2 commit of Aseprite | LibreSprite | 9000 |
+| 4 |  [limboai](https://github.com/limbonaut/limboai) | LimboAI - Behavior Trees and State Machines for Godot 4 | limbonaut | 3200 |
+| 5 |  [one](https://github.com/onejs/one) | The fastest cross-platform framework: native apps and the web from one binary. | onejs | 4775 |
+| 6 |  [desktop](https://github.com/zen-browser/desktop) | Welcome to a calmer internet | zen-browser | 46410 |
+| 7 |  [mlx](https://github.com/ml-explore/mlx) | MLX: An array framework for Apple silicon | ml-explore | 29530 |
+| 8 |  [godot](https://github.com/godotengine/godot) | Godot Engine – Multi-platform 2D and 3D game engine | godotengine | 122356 |
+| 9 |  [ImHex](https://github.com/WerWolv/ImHex) | 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM. | WerWolv | 56367 |
 | 10 |  [cdc-file-transfer](https://github.com/google/cdc-file-transfer) | Tools for synching and streaming files from Windows to Linux | google | 3388 |
-| 11 |  [yacreader](https://github.com/YACReader/yacreader) | This repo contains the code of YACReader&#39;s desktop version. | YACReader | 1468 |
-| 12 |  [taichi](https://github.com/taichi-dev/taichi) | Productive, portable, and performant GPU programming in Python. | taichi-dev | 28500 |
-| 13 |  [redpanda](https://github.com/redpanda-data/redpanda) | Redpanda is a streaming data platform for developers. Kafka API compatible. 10x faster. No ZooKeeper. No JVM! | redpanda-data | 12664 |
-| 14 |  [typesense](https://github.com/typesense/typesense) | Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences | typesense | 27251 |
-| 15 |  [AmnesiaTheDarkDescent](https://github.com/FrictionalGames/AmnesiaTheDarkDescent) |  | FrictionalGames | 3682 |
-| 16 |  [envoy](https://github.com/envoyproxy/envoy) | Cloud-native high-performance edge/middle/service proxy | envoyproxy | 29392 |
+| 11 |  [yacreader](https://github.com/YACReader/yacreader) | This repo contains the code of YACReader&#39;s desktop version. | YACReader | 1469 |
+| 12 |  [taichi](https://github.com/taichi-dev/taichi) | Productive, portable, and performant GPU programming in Python. | taichi-dev | 28503 |
+| 13 |  [redpanda](https://github.com/redpanda-data/redpanda) | Redpanda is a streaming data platform for developers. Kafka API compatible. 10x faster. No ZooKeeper. No JVM! | redpanda-data | 12663 |
+| 14 |  [typesense](https://github.com/typesense/typesense) | Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences | typesense | 27257 |
+| 15 |  [AmnesiaTheDarkDescent](https://github.com/FrictionalGames/AmnesiaTheDarkDescent) |  | FrictionalGames | 3683 |
+| 16 |  [envoy](https://github.com/envoyproxy/envoy) | Cloud-native high-performance edge/middle/service proxy | envoyproxy | 29396 |
 | 17 |  [WatchFlower](https://github.com/emericg/WatchFlower) | A plant monitoring application that reads and plots data from compatible Bluetooth sensors and thermometers like Xiaomi &#39;Flower Care&#39; or Parrot &#39;Flower Power&#39; | emericg | 237 |
 | 18 |  [fawkes](https://github.com/fawkesrobotics/fawkes) | :robot: Fawkes Robot Software Framework | fawkesrobotics | 72 |
 | 19 |  [CnC_Remastered_Collection](https://github.com/electronicarts/CnC_Remastered_Collection) | Command &amp; Conquer: Remastered Collection | electronicarts | 21363 |
-| 20 |  [scylladb](https://github.com/scylladb/scylladb) | NoSQL data store using the Seastar framework, compatible with Apache Cassandra and Amazon DynamoDB | scylladb | 15883 |
+| 20 |  [scylladb](https://github.com/scylladb/scylladb) | NoSQL data store using the Seastar framework, compatible with Apache Cassandra and Amazon DynamoDB | scylladb | 15884 |
 | 21 |  [verona](https://github.com/microsoft/verona) | Research programming language for concurrent ownership | microsoft | 3749 |
-| 22 |  [flameshot](https://github.com/flameshot-org/flameshot) | Powerful yet simple to use screenshot software :desktop_computer: :camera_flash: | flameshot-org | 31922 |
-| 23 |  [epsilon](https://github.com/numworks/epsilon) | Modern graphing calculator operating system. | numworks | 1993 |
-| 24 |  [rocksdb](https://github.com/meta/rocksdb) | A library that provides an embeddable, persistent key-value store for fast storage. | meta | 32417 |
-| 25 |  [terminal](https://github.com/microsoft/terminal) | The new Windows Terminal and the original Windows console host, all in the same place! | microsoft | 105673 |
-| 26 |  [Waybar](https://github.com/Alexays/Waybar) | Highly customizable Wayland bar for Sway and Wlroots based compositors. :v: :tada: | Alexays | 12254 |
+| 22 |  [flameshot](https://github.com/flameshot-org/flameshot) | Powerful yet simple to use screenshot software :desktop_computer: :camera_flash: | flameshot-org | 31924 |
+| 23 |  [epsilon](https://github.com/numworks/epsilon) | Modern graphing calculator operating system. | numworks | 1994 |
+| 24 |  [rocksdb](https://github.com/meta/rocksdb) | A library that provides an embeddable, persistent key-value store for fast storage. | meta | 32421 |
+| 25 |  [terminal](https://github.com/microsoft/terminal) | The new Windows Terminal and the original Windows console host, all in the same place! | microsoft | 105680 |
+| 26 |  [Waybar](https://github.com/Alexays/Waybar) | Highly customizable Wayland bar for Sway and Wlroots based compositors. :v: :tada: | Alexays | 12261 |
 | 27 |  [Xapiand](https://github.com/Kronuz/Xapiand) | Xapiand: A RESTful Search Engine | Kronuz | 361 |
 | 28 |  [confluo](https://github.com/ucbrise/confluo) | Real-time Monitoring and Analysis of Data Streams | ucbrise | 1434 |
 | 29 |  [devilution](https://github.com/diasurgical/devilution) | Diablo devolved - magic behind the 1996 computer game | diasurgical | 9020 |
-| 30 |  [imgui](https://github.com/ocornut/imgui) | Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies | ocornut | 77506 |
+| 30 |  [imgui](https://github.com/ocornut/imgui) | Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies | ocornut | 77516 |
 | 31 |  [rethinkdb_rebirth](https://github.com/rethinkdb/rethinkdb_rebirth) | The open-source database for the realtime web. | rethinkdb | 984 |
-| 32 |  [Proton](https://github.com/ValveSoftware/Proton) | Compatibility tool for Steam Play based on Wine and additional components | ValveSoftware | 33526 |
-| 33 |  [polybar](https://github.com/polybar/polybar) | A fast and easy-to-use status bar | polybar | 15395 |
+| 32 |  [Proton](https://github.com/ValveSoftware/Proton) | Compatibility tool for Steam Play based on Wine and additional components | ValveSoftware | 33532 |
+| 33 |  [polybar](https://github.com/polybar/polybar) | A fast and easy-to-use status bar | polybar | 15396 |
 | 34 |  [cib](https://github.com/tbfleming/cib) | clang running in browser (wasm) | tbfleming | 861 |
 | 35 |  [snappy](https://github.com/google/snappy) | A fast compressor/decompressor | google | 6635 |
 | 36 |  [sling](https://github.com/google/sling) | SLING - A natural language frame semantics parser | google | 1932 |
-| 37 |  [upx](https://github.com/upx/upx) | UPX - the Ultimate Packer for eXecutables | upx | 18070 |
+| 37 |  [upx](https://github.com/upx/upx) | UPX - the Ultimate Packer for eXecutables | upx | 18073 |
 | 38 |  [phxqueue](https://github.com/Tencent/phxqueue) | A high-availability, high-throughput and highly reliable distributed queue based on the Paxos algorithm. | Tencent | 1894 |
-| 39 |  [nix](https://github.com/NixOS/nix) | Nix, the purely functional package manager | NixOS | 18188 |
+| 39 |  [nix](https://github.com/NixOS/nix) | Nix, the purely functional package manager | NixOS | 18192 |
 | 40 |  [TANK](https://github.com/phaistos-networks/TANK) | A very high performance distributed log service | phaistos-networks | 940 |
-| 41 |  [grpc](https://github.com/grpc/grpc) | C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#) | grpc | 45503 |
-| 42 |  [osquery](https://github.com/osquery/osquery) | SQL powered operating system instrumentation, monitoring, and analytics. | osquery | 23879 |
+| 41 |  [grpc](https://github.com/grpc/grpc) | C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#) | grpc | 45506 |
+| 42 |  [osquery](https://github.com/osquery/osquery) | SQL powered operating system instrumentation, monitoring, and analytics. | osquery | 23883 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -193,16 +193,16 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [textfox](https://github.com/adriankarlen/textfox) | firefox theme for the tui enthusiast | adriankarlen | 1711 |
-| 2 |  [obsidian-minimal](https://github.com/kepano/obsidian-minimal) | A distraction-free and highly customizable theme for Obsidian. | kepano | 5955 |
+| 2 |  [obsidian-minimal](https://github.com/kepano/obsidian-minimal) | A distraction-free and highly customizable theme for Obsidian. | kepano | 5958 |
 | 3 |  [tachyons](https://github.com/tachyons-css/tachyons) | Functional css for humans | tachyons-css | 11731 |
 | 4 |  [obsidian-sanctum](https://github.com/jdanielmourao/obsidian-sanctum) | A minimalist theme for Obsidian.md, with the aim of creating a serene space of retreat, for thought and uninterrupted work. | jdanielmourao | 388 |
 | 5 |  [Yin-and-Yang-Theme](https://github.com/chetachiezikeuzor/Yin-and-Yang-Theme) | An Obsidian.md theme with a stark contrast between dark mode and light mode, much like the Yin and Yang symbol ☯️. | chetachiezikeuzor | 563 |
-| 6 |  [plt](https://github.com/steshaw/plt) | Programming Language Theory λΠ | steshaw | 5374 |
+| 6 |  [plt](https://github.com/steshaw/plt) | Programming Language Theory λΠ | steshaw | 5375 |
 | 7 |  [cli-guidelines](https://github.com/cli-guidelines/cli-guidelines) | A guide to help you write better command-line programs, taking traditional UNIX principles and updating them for the modern day. | cli-guidelines | 3945 |
-| 8 |  [machine-learning-yearning-cn](https://github.com/deeplearning-ai/machine-learning-yearning-cn) | Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng 著 | deeplearning-ai | 7844 |
+| 8 |  [machine-learning-yearning-cn](https://github.com/deeplearning-ai/machine-learning-yearning-cn) | Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng 著 | deeplearning-ai | 7845 |
 | 9 |  [visualixir](https://github.com/koudelka/visualixir) | A process/message visualizer for BEAM nodes.💪👁 | koudelka | 1325 |
 | 10 |  [spectre](https://github.com/picturepan2/spectre) | Spectre.css - A Lightweight, Responsive and Modern CSS Framework | picturepan2 | 11303 |
-| 11 |  [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Iconic font aggregator, collection, &amp; patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, &amp; more | ryanoasis | 65480 |
+| 11 |  [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) | Iconic font aggregator, collection, &amp; patcher. 3,600+ icons, 50+ patched fonts: Hack, Source Code Pro, more. Glyph collections: Font Awesome, Material Design Icons, Octicons, &amp; more | ryanoasis | 65486 |
 | 12 |  [bottomupcs](https://github.com/ianw/bottomupcs) | Bottom Up Computer Science | ianw | 1584 |
 | 13 |  [elixir-tips](https://github.com/blackode/elixir-tips) | The Killer Elixir Tips and Tricks...from the experience... | blackode | 1095 |
 | 14 |  [gtk-theme-collections](https://github.com/addy-dclxvi/gtk-theme-collections) | Some GTK themes for a companion to my Xfwm, Openbox, and Fluxbox themes | addy-dclxvi | 737 |
@@ -211,8 +211,8 @@
 | 17 |  [codefund](https://github.com/gitcoinco/codefund) | Deprecated. Please go to https://github.com/gitcoinco/code_fund_ads | gitcoinco | 163 |
 | 18 |  [AlgoWiki](https://github.com/vicky002/AlgoWiki) | Repository which contains links and resources on different topics of Computer Science. | vicky002 | 4226 |
 | 19 |  [Spacemacs-rocks](https://github.com/emacs-china/Spacemacs-rocks) | Happy Hacking Emacs &amp; Spacemacs (Simplified Chinese) | emacs-china | 2108 |
-| 20 |  [bulma](https://github.com/jgthms/bulma) | Modern CSS framework based on Flexbox | jgthms | 50015 |
-| 21 |  [animate.css](https://github.com/animate-css/animate.css) | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. | animate-css | 83137 |
+| 20 |  [bulma](https://github.com/jgthms/bulma) | Modern CSS framework based on Flexbox | jgthms | 50014 |
+| 21 |  [animate.css](https://github.com/animate-css/animate.css) | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. | animate-css | 83142 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -227,17 +227,17 @@
 | 6 |  [build.edn](https://github.com/liquidz/build.edn) | Make your Clojure library build process easy. | liquidz | 92 |
 | 7 |  [aero](https://github.com/juxt/aero) | A small library for explicit, intentful configuration. | juxt | 825 |
 | 8 |  [babashka](https://github.com/babashka/babashka) | Native, fast starting Clojure interpreter for scripting | babashka | 4660 |
-| 9 |  [logseq](https://github.com/logseq/logseq) | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV | logseq | 45915 |
+| 9 |  [logseq](https://github.com/logseq/logseq) | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV | logseq | 45930 |
 | 10 |  [sequence](https://github.com/hoophq/sequence) | Immutable, scalable, and easy to use ledger service. | hoophq | 512 |
 | 11 |  [workspaces](https://github.com/nubank/workspaces) | Live development environment for Clojurescript | nubank | 519 |
-| 12 |  [athens](https://github.com/athensresearch/athens) | Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21 | athensresearch | 6296 |
+| 12 |  [athens](https://github.com/athensresearch/athens) | Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21 | athensresearch | 6297 |
 | 13 |  [Nightcode](https://github.com/oakes/Nightcode) | An IDE for Clojure | oakes | 1401 |
-| 14 |  [metabase](https://github.com/metabase/metabase) | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | metabase | 50974 |
+| 14 |  [metabase](https://github.com/metabase/metabase) | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: | metabase | 50988 |
 | 15 |  [yetibot](https://github.com/yetibot/yetibot) | 🤖 Extreme chatops bot for Slack, Discord, Mattermost, IRC 🔧 New contributors welcome 🏗 | yetibot | 362 |
-| 16 |  [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font with programming ligatures | tonsky | 82247 |
+| 16 |  [FiraCode](https://github.com/tonsky/FiraCode) | Free monospaced font with programming ligatures | tonsky | 82245 |
 | 17 |  [jepsen](https://github.com/jepsen-io/jepsen) | A framework for distributed systems verification, with fault injection | jepsen-io | 7624 |
 | 18 |  [leiningen](https://github.com/technomancy/leiningen) | Moved to Codeberg; this is a temporary convenience mirror | technomancy | 7289 |
-| 19 |  [ring](https://github.com/ring-clojure/ring) | Clojure HTTP server abstraction | ring-clojure | 3894 |
+| 19 |  [ring](https://github.com/ring-clojure/ring) | Clojure HTTP server abstraction | ring-clojure | 3893 |
 | 20 |  [riemann](https://github.com/riemann/riemann) | A network event stream processing system, in Clojure. | riemann | 4267 |
 | 21 |  [quil](https://github.com/quil/quil) | Main repo. Quil source code. | quil | 3055 |
 
@@ -247,7 +247,7 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [supernerd.widget](https://github.com/blahsd/supernerd.widget) | Extensible, customisable, menubar replacement Ubersicht widget. | blahsd | 85 |
-| 2 |  [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | No longer maintained, see pinned issues | FelisCatus | 22593 |
+| 2 |  [SwitchyOmega](https://github.com/FelisCatus/SwitchyOmega) | No longer maintained, see pinned issues | FelisCatus | 22592 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -265,25 +265,25 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [sossoldi](https://github.com/RIP-Comm/sossoldi) | &#34;Sossoldi&#34; is a wealth management / personal finance / Net Worth tracking app, made with Flutter. | RIP-Comm | 1416 |
-| 2 |  [flame](https://github.com/flame-engine/flame) | A Flutter based game engine. | flame-engine | 10846 |
-| 3 |  [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. | AppFlowy-IO | 80554 |
+| 2 |  [flame](https://github.com/flame-engine/flame) | A Flutter based game engine. | flame-engine | 10850 |
+| 3 |  [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative. | AppFlowy-IO | 80604 |
 | 4 |  [Flutter-Responsive-Admin-Panel-or-Dashboard](https://github.com/abuanwar072/Flutter-Responsive-Admin-Panel-or-Dashboard) | Responsive Admin Panel or Dashboard using Flutter | abuanwar072 | 7124 |
 | 5 |  [rxdart](https://github.com/ReactiveX/rxdart) | The Reactive Extensions for Dart | ReactiveX | 3432 |
-| 6 |  [gallery](https://github.com/flutter-team-archive/gallery) | Flutter Gallery was a resource to help developers evaluate and use Flutter | flutter-team-archive | 6565 |
-| 7 |  [ResponsiveFramework](https://github.com/Codelessly/ResponsiveFramework) | Easily make Flutter apps responsive. Automatically adapt UI to different screen sizes. Responsiveness made simple. Demo: https://gallery.codelessly.com/flutterwebsites/minimal/ | Codelessly | 1405 |
+| 6 |  [gallery](https://github.com/flutter-team-archive/gallery) | Flutter Gallery was a resource to help developers evaluate and use Flutter | flutter-team-archive | 6562 |
+| 7 |  [ResponsiveFramework](https://github.com/Codelessly/ResponsiveFramework) | Easily make Flutter apps responsive. Automatically adapt UI to different screen sizes. Responsiveness made simple. Demo: https://gallery.codelessly.com/flutterwebsites/minimal/ | Codelessly | 1404 |
 | 8 |  [zefyr](https://github.com/memspace/zefyr) | Soft and gentle rich text editing for Flutter applications. | memspace | 2218 |
-| 9 |  [Best-Flutter-UI-Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates) | completely free for everyone. Its build-in Flutter Dart. | mitesh77 | 22868 |
+| 9 |  [Best-Flutter-UI-Templates](https://github.com/mitesh77/Best-Flutter-UI-Templates) | completely free for everyone. Its build-in Flutter Dart. | mitesh77 | 22867 |
 | 10 |  [flutter-do](https://github.com/LaoMengFlutter/flutter-do) | 包含350多个组件用法、组件继承关系图、40多个 loading 组件，App升级、验证码、弹幕、音乐字幕 4个插件，一个小而全完整的App项目。 | LaoMengFlutter | 2737 |
-| 11 |  [bloc](https://github.com/felangel/bloc) | A predictable state management library for Dart | felangel | 12494 |
+| 11 |  [bloc](https://github.com/felangel/bloc) | A predictable state management library for Dart | felangel | 12495 |
 | 12 |  [rick-and-morty-info](https://github.com/vedartm/rick-and-morty-info) | Made with Clean architecture + TDD + GraphQL + flutter_bloc + CodeCov + GitHooks + GitHub Actions (CI/CD) and finally with 💙 | vedartm | 522 |
 | 13 |  [stagehand](https://github.com/dart-archive/stagehand) | Dart project generator - web apps, console apps, servers, and more. | dart-archive | 642 |
 | 14 |  [hive](https://github.com/isar/hive) | Lightweight and blazing fast key-value database written in pure Dart. | isar | 4388 |
 | 15 |  [flutter_vignettes](https://github.com/gskinnerTeam/flutter_vignettes) | A collection of fun Flutter experiments, created by gskinner, in partnership with Google. | gskinnerTeam | 4737 |
 | 16 |  [graphql-flutter](https://github.com/zino-hofmann/graphql-flutter) | A GraphQL client for Flutter, bringing all the features from a modern GraphQL client to one easy to use package. | zino-hofmann | 3264 |
 | 17 |  [flutter_launcher_icons](https://github.com/fluttercommunity/flutter_launcher_icons) | Flutter Launcher Icons - A package which simplifies the task of updating your Flutter app&#39;s launcher icon. Fully flexible, allowing you to choose what platform you wish to update the launcher icon for and if you want, the option to keep your old launcher icon in case you want to revert back sometime in the future. Maintainer: @MarkOSullivan94 | fluttercommunity | 2118 |
-| 18 |  [flutter-go](https://github.com/alibaba/flutter-go) | flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 | alibaba | 23593 |
+| 18 |  [flutter-go](https://github.com/alibaba/flutter-go) | flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档 | alibaba | 23592 |
 | 19 |  [dartea](https://github.com/p69/dartea) | The Elm Architecture (TEA) for Flutter | p69 | 133 |
-| 20 |  [flutter](https://github.com/flutter/flutter) | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | flutter | 181644 |
+| 20 |  [flutter](https://github.com/flutter/flutter) | Flutter makes it easy and fast to build beautiful apps for mobile and beyond | flutter | 181667 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -299,14 +299,14 @@
 ## Elixir
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [jido](https://github.com/agentjido/jido) | 🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows. | agentjido | 1952 |
-| 2 |  [symphony](https://github.com/openai/symphony) | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. | openai | 28488 |
+| 1 |  [jido](https://github.com/agentjido/jido) | 🤖 Autonomous agent framework for Elixir. Built for distributed, autonomous behavior and dynamic workflows. | agentjido | 1955 |
+| 2 |  [symphony](https://github.com/openai/symphony) | Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. | openai | 28507 |
 | 3 |  [anubis-mcp](https://github.com/zoedsoupe/anubis-mcp) | Elixir Model Context Protocol (MCP) SDK (hermes-mcp fork) | zoedsoupe | 188 |
 | 4 |  [tucan](https://github.com/pnezis/tucan) | An Elixir plotting library on top of VegaLite | pnezis | 229 |
 | 5 |  [telegram](https://github.com/visciang/telegram) | Telegram library for the Elixir language | visciang | 250 |
-| 6 |  [semaphore](https://github.com/semaphoreio/semaphore) | All-in-one delivery platform for AI-driven development. | semaphoreio | 1663 |
+| 6 |  [semaphore](https://github.com/semaphoreio/semaphore) | All-in-one delivery platform for AI-driven development. | semaphoreio | 1664 |
 | 7 |  [oban_met](https://github.com/oban-bg/oban_met) | Distributed, compacted, timeseries metrics with keyframes and optional persistence for Oban | oban-bg | 98 |
-| 8 |  [oban_web](https://github.com/oban-bg/oban_web) | 🧭 Oban Web live dashboard | oban-bg | 187 |
+| 8 |  [oban_web](https://github.com/oban-bg/oban_web) | 🧭 Oban Web live dashboard | oban-bg | 186 |
 | 9 |  [ex_webrtc](https://github.com/elixir-webrtc/ex_webrtc) | An Elixir implementation of the W3C WebRTC API | elixir-webrtc | 486 |
 | 10 |  [xav](https://github.com/gBillal/xav) | Elixir wrapper over FFmpeg for reading and decoding audio and video data | gBillal | 81 |
 | 11 |  [igniter](https://github.com/ash-project/igniter) | A code generation and project patching framework. | ash-project | 415 |
@@ -321,16 +321,16 @@
 | 20 |  [flame](https://github.com/phoenixframework/flame) | Fleeting Lambda Application for Modular Execution: auto scale parts of your existing app with a single function call | phoenixframework | 1187 |
 | 21 |  [dns_cluster](https://github.com/phoenixframework/dns_cluster) | Simple DNS clustering for distributed Elixir nodes | phoenixframework | 248 |
 | 22 |  [live_view_native](https://github.com/liveview-native/live_view_native) | A framework for building native applications with Phoenix LiveView | liveview-native | 959 |
-| 23 |  [next-ls](https://github.com/elixir-tools/next-ls) | The language server for Elixir that just works. | elixir-tools | 724 |
+| 23 |  [next-ls](https://github.com/elixir-tools/next-ls) | The language server for Elixir that just works. | elixir-tools | 723 |
 | 24 |  [elixir-styler](https://github.com/adobe/elixir-styler) | An @elixir-lang code-style enforcer that will just FIFY instead of complaining | adobe | 808 |
-| 25 |  [firezone](https://github.com/firezone/firezone) | Blazing-fast remote access | firezone | 9222 |
+| 25 |  [firezone](https://github.com/firezone/firezone) | Blazing-fast remote access | firezone | 9221 |
 | 26 |  [cmp](https://github.com/sabiwara/cmp) | Semantic comparison and sorting for Elixir | sabiwara | 25 |
 | 27 |  [graphvix](https://github.com/mikowitz/graphvix) | Graphviz for Elixir | mikowitz | 63 |
 | 28 |  [todo_trek](https://github.com/chrismccord/todo_trek) |  | chrismccord | 414 |
 | 29 |  [axon_onnx](https://github.com/mortont/axon_onnx) | Easily convert models between ONNX and Axon | mortont | 104 |
-| 30 |  [lexical](https://github.com/lexical-lsp/lexical) | Lexical is a next-generation elixir language server | lexical-lsp | 946 |
+| 30 |  [lexical](https://github.com/lexical-lsp/lexical) | Lexical is a next-generation elixir language server | lexical-lsp | 945 |
 | 31 |  [image](https://github.com/elixir-image/image) | Image processing for Elixir | elixir-image | 460 |
-| 32 |  [manifold](https://github.com/discord/manifold) | Fast batch message passing between nodes for Erlang/Elixir. | discord | 1865 |
+| 32 |  [manifold](https://github.com/discord/manifold) | Fast batch message passing between nodes for Erlang/Elixir. | discord | 1866 |
 | 33 |  [bumblebee](https://github.com/elixir-nx/bumblebee) | Pre-trained Neural Network models in Axon (+ 🤗 Models integration) | elixir-nx | 1680 |
 | 34 |  [shun](https://github.com/evadne/shun) | Easy &amp; flexible traffic filtering with Elixir | evadne | 87 |
 | 35 |  [evision](https://github.com/cocoa-xu/evision) | Evision: An OpenCV-Erlang/Elixir binding | cocoa-xu | 393 |
@@ -375,8 +375,8 @@
 | 74 |  [db_connection](https://github.com/elixir-ecto/db_connection) | Database connection behaviour | elixir-ecto | 352 |
 | 75 |  [vega_lite](https://github.com/livebook-dev/vega_lite) | Elixir bindings for Vega-Lite | livebook-dev | 202 |
 | 76 |  [desktop](https://github.com/elixir-desktop/desktop) | Building Local-First apps for Windows, MacOS, Linux, iOS and Android using Phoenix LiveView &amp; Elixir! | elixir-desktop | 1816 |
-| 77 |  [livebook](https://github.com/livebook-dev/livebook) | Automate code &amp; data workflows with interactive Elixir notebooks | livebook-dev | 6018 |
-| 78 |  [papercups](https://github.com/papercups-io/papercups) | Open-source live customer chat | papercups-io | 6124 |
+| 77 |  [livebook](https://github.com/livebook-dev/livebook) | Automate code &amp; data workflows with interactive Elixir notebooks | livebook-dev | 6021 |
+| 78 |  [papercups](https://github.com/papercups-io/papercups) | Open-source live customer chat | papercups-io | 6125 |
 | 79 |  [axon](https://github.com/elixir-nx/axon) | Nx-powered Neural Networks | elixir-nx | 1697 |
 | 80 |  [castore](https://github.com/elixir-mint/castore) | Up-to-date certificate store for Elixir. 🔐 | elixir-mint | 178 |
 | 81 |  [remixdb](https://github.com/santosh79/remixdb) | Key/Value Store focussed on Concurrency and Distribution Primitives | santosh79 | 51 |
@@ -386,7 +386,7 @@
 | 85 |  [selectrix](https://github.com/ityonemo/selectrix) | Static Typechecker for Elixir | ityonemo | 85 |
 | 86 |  [prom_ex](https://github.com/akoutmos/prom_ex) | An Elixir Prometheus metrics collection library built on top of Telemetry with accompanying Grafana dashboards | akoutmos | 716 |
 | 87 |  [vantagex](https://github.com/sbacarob/vantagex) | Elixir wrapper for Alpha Vantage | sbacarob | 8 |
-| 88 |  [nx](https://github.com/elixir-nx/nx) | Multi-dimensional arrays (tensors) and numerical definitions for Elixir | elixir-nx | 2926 |
+| 88 |  [nx](https://github.com/elixir-nx/nx) | Multi-dimensional arrays (tensors) and numerical definitions for Elixir | elixir-nx | 2928 |
 | 89 |  [uplink](https://github.com/elixir-uplink/uplink) | A simple abstraction for standardized observability with telemetry and more in Elixir | elixir-uplink | 41 |
 | 90 |  [consul_config_provider](https://github.com/blueshift-labs/consul_config_provider) | A simple somewhat opinionated consul config provider for elixir 1.9+ releases | blueshift-labs | 8 |
 | 91 |  [doctor](https://github.com/akoutmos/doctor) | Ensure that your Elixir project documentation is healthy | akoutmos | 191 |
@@ -447,7 +447,7 @@
 | 146 |  [drizzle](https://github.com/drizzle-org/drizzle) | Drizzle is an advanced irrigation controller for Nerves-supported devices | drizzle-org | 25 |
 | 147 |  [circuits_gpio](https://github.com/elixir-circuits/circuits_gpio) | Use GPIOs from Elixir | elixir-circuits | 143 |
 | 148 |  [regulator](https://github.com/elixir-toniq/regulator) | Adaptive concurrency limits for elixir | elixir-toniq | 177 |
-| 149 |  [ex_rated](https://github.com/grempe/ex_rated) | ExRated, the Elixir OTP GenServer with the naughty name that allows you to rate-limit calls to any service that requires it. | grempe | 458 |
+| 149 |  [ex_rated](https://github.com/grempe/ex_rated) | ExRated, the Elixir OTP GenServer with the naughty name that allows you to rate-limit calls to any service that requires it. | grempe | 459 |
 | 150 |  [elixir-meet-rust](https://github.com/tyrchen/elixir-meet-rust) | my slides and demo for beijing elixir meetup 05/16/2020 | tyrchen | 18 |
 | 151 |  [phoenix_client](https://github.com/mobileoverlord/phoenix_client) | Elixir Phoenix Client for Channels | mobileoverlord | 216 |
 | 152 |  [ex_united](https://github.com/archan937/ex_united) | Easily spawn Elixir nodes (supervising, Mix configured, easy asserted / refuted) within ExUnit tests | archan937 | 43 |
@@ -501,7 +501,7 @@
 | 200 |  [tai](https://github.com/fremantle-industries/tai) | A composable, real time, market data and trade execution toolkit. Built with Elixir, runs on the Erlang virtual machine | fremantle-industries | 500 |
 | 201 |  [contex](https://github.com/mindok/contex) | Charting and graphing library for Elixir | mindok | 770 |
 | 202 |  [diff](https://github.com/hexpm/diff) | Website to display diffs between Hex package versions | hexpm | 73 |
-| 203 |  [teslamate](https://github.com/teslamate-org/teslamate) | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] | teslamate-org | 9404 |
+| 203 |  [teslamate](https://github.com/teslamate-org/teslamate) | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] | teslamate-org | 9407 |
 | 204 |  [blue_bird](https://github.com/rhazdon/blue_bird) | API Documentation Generator for the Phoenix Framework | rhazdon | 57 |
 | 205 |  [nimble_strftime](https://github.com/dashbitco/nimble_strftime) | A simple and fast strftime-based datetime formatter | dashbitco | 38 |
 | 206 |  [ink](https://github.com/ivx/ink) | A Logger backend that logs JSON | ivx | 66 |
@@ -512,8 +512,8 @@
 | 211 |  [elixir_git_hooks](https://github.com/qgadrian/elixir_git_hooks) | 🪝 Add git hooks to Elixir projects | qgadrian | 180 |
 | 212 |  [wormwood](https://github.com/wormwood-elixir/wormwood) | Wormwood is a tiny library to aid in testing GraphQL queries against an Absinthe schema. It allows you to test your query documents inside ExUnit test modules, and requires no HTTP requests to occur during testing. | wormwood-elixir | 92 |
 | 213 |  [realtime](https://github.com/supabase/realtime) | Broadcast, Presence, and Postgres Changes via WebSockets | supabase | 7710 |
-| 214 |  [analytics](https://github.com/plausible/analytics) | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | plausible | 30116 |
-| 215 |  [stream_data](https://github.com/whatyouhide/stream_data) | Data generation and property-based testing for Elixir. 🔮 | whatyouhide | 953 |
+| 214 |  [analytics](https://github.com/plausible/analytics) | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. | plausible | 30133 |
+| 215 |  [stream_data](https://github.com/whatyouhide/stream_data) | Data generation and property-based testing for Elixir. 🔮 | whatyouhide | 954 |
 | 216 |  [authorize](https://github.com/jfrolich/authorize) | Rule based authorization for Elixir | jfrolich | 101 |
 | 217 |  [ueberauth](https://github.com/ueberauth/ueberauth) | An Elixir Authentication System for Plug-based Web Applications | ueberauth | 1713 |
 | 218 |  [typo_killer](https://github.com/samuelpordeus/typo_killer) | qu&#39;est que ce 🎶  – Killing typos with style (and Elixir!) | samuelpordeus | 39 |
@@ -651,7 +651,7 @@
 | 350 |  [multiverse](https://github.com/Nebo15/multiverse) | Elixir package that allows to add compatibility layers via API gateways. | Nebo15 | 96 |
 | 351 |  [molasses](https://github.com/securingsincity/molasses) | Feature toggle library for elixir | securingsincity | 78 |
 | 352 |  [clickhousex](https://github.com/clickhouse-elixir/clickhousex) | Elixir lib to work with ClickHouse database | clickhouse-elixir | 91 |
-| 353 |  [asciinema-server](https://github.com/asciinema/asciinema-server) | Platform for hosting and sharing terminal session recordings | asciinema | 2511 |
+| 353 |  [asciinema-server](https://github.com/asciinema/asciinema-server) | Platform for hosting and sharing terminal session recordings | asciinema | 2512 |
 | 354 |  [hexpm](https://github.com/hexpm/hexpm) | API server and website for Hex | hexpm | 1175 |
 | 355 |  [avia](https://github.com/aviacommerce/avia) | open source e-commerce framework | aviacommerce | 536 |
 | 356 |  [elixir-koans](https://github.com/elixirkoans/elixir-koans) | Elixir learning exercises | elixirkoans | 2399 |
@@ -734,7 +734,7 @@
 | 433 |  [horde](https://github.com/elixir-horde/horde) | Horde is a distributed Supervisor and Registry backed by Postgres | elixir-horde | 1507 |
 | 434 |  [instream](https://github.com/mneudert/instream) | InfluxDB driver for Elixir | mneudert | 227 |
 | 435 |  [nerves_hub_web](https://github.com/nerves-hub/nerves_hub_web) | Manage your Nerves device fleet, including firmware updates, health reports, and interactive device consoles. | nerves-hub | 272 |
-| 436 |  [blockscout](https://github.com/blockscout/blockscout) | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains. | blockscout | 4797 |
+| 436 |  [blockscout](https://github.com/blockscout/blockscout) | Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains. | blockscout | 4796 |
 | 437 |  [mint](https://github.com/elixir-mint/mint) | Functional HTTP client for Elixir with support for HTTP/1 and HTTP/2 🌱 | elixir-mint | 1421 |
 | 438 |  [elixir-uuid](https://github.com/zyro/elixir-uuid) | UUID generator and utilities for Elixir | zyro | 368 |
 | 439 |  [assert_value_elixir](https://github.com/assert-value/assert_value_elixir) | ExUnit&#39;s assert on steroids that writes and updates tests for you | assert-value | 108 |
@@ -758,7 +758,7 @@
 | 457 |  [rihanna](https://github.com/samsondav/rihanna) | Rihanna is a high performance postgres-backed job queue for Elixir | samsondav | 455 |
 | 458 |  [periodic](https://github.com/pragdave/periodic) | Run Elixir functions periodically | pragdave | 45 |
 | 459 |  [kafka_ex](https://github.com/kafkaex/kafka_ex) | Kafka client library for Elixir | kafkaex | 612 |
-| 460 |  [floki](https://github.com/philss/floki) | Floki is a simple HTML parser that enables search for nodes using CSS selectors. | philss | 2153 |
+| 460 |  [floki](https://github.com/philss/floki) | Floki is a simple HTML parser that enables search for nodes using CSS selectors. | philss | 2152 |
 | 461 |  [vigilant](https://github.com/derekkraan/vigilant) | Vigilant keeps watch over your processes. | derekkraan | 14 |
 | 462 |  [plug_webhook](https://github.com/michalmuskala/plug_webhook) | Simple tool for building plugs that handle wehbooks and verify signature. | michalmuskala | 24 |
 | 463 |  [toml-elixir](https://github.com/bitwalker/toml-elixir) | An implementation of TOML for Elixir projects, compliant with the latest specification | bitwalker | 206 |
@@ -823,7 +823,7 @@
 | 522 |  [elixir_nsq](https://github.com/wistia/elixir_nsq) | An NSQ client for Elixir and Erlang, written in Elixir. | wistia | 92 |
 | 523 |  [crawlie](https://github.com/nietaki/crawlie) | A simple Elixir library for writing decently-performing crawlers with minimum effort. | nietaki | 90 |
 | 524 |  [briefly](https://github.com/CargoSense/briefly) | Simple, robust temporary file support for Elixir. | CargoSense | 302 |
-| 525 |  [money](https://github.com/ex-money/money) | Elixir implementation of Money with Currency | ex-money | 600 |
+| 525 |  [money](https://github.com/ex-money/money) | Elixir implementation of Money with Currency | ex-money | 602 |
 | 526 |  [SchedEx](https://github.com/SchedEx/SchedEx) | Simple scheduling for Elixir | SchedEx | 268 |
 | 527 |  [inch_ex](https://github.com/rrrene/inch_ex) | Provides a Mix task that gives you hints where to improve your inline docs. | rrrene | 212 |
 | 528 |  [postgrex](https://github.com/elixir-ecto/postgrex) | PostgreSQL driver for Elixir | elixir-ecto | 1213 |
@@ -856,13 +856,13 @@
 | 555 |  [cloak](https://github.com/danielberkompas/cloak) | Elixir encryption library designed for Ecto | danielberkompas | 631 |
 | 556 |  [immortal](https://github.com/danielberkompas/immortal) | Helper modules for OTP applications | danielberkompas | 175 |
 | 557 |  [event-sourcing-example](https://github.com/macabeus/event-sourcing-example) | A vanilla example app about event sourcing architecture using Elixir | macabeus | 14 |
-| 558 |  [magnetissimo](https://github.com/sergiotapia/magnetissimo) | Web application that indexes all popular torrent sites, and saves it to the local database. | sergiotapia | 3116 |
+| 558 |  [magnetissimo](https://github.com/sergiotapia/magnetissimo) | Web application that indexes all popular torrent sites, and saves it to the local database. | sergiotapia | 3117 |
 | 559 |  [amqp](https://github.com/pma/amqp) | Idiomatic Elixir client for RabbitMQ | pma | 689 |
 | 560 |  [poxa](https://github.com/edgurgel/poxa) | Pusher server implementation compatible with Pusher client libraries. | edgurgel | 1086 |
 | 561 |  [progress_bar](https://github.com/JustAman62/progress_bar) | Command-line progress bars and spinners for Elixir. | JustAman62 | 338 |
 | 562 |  [benchee_html](https://github.com/bencheeorg/benchee_html) | Draw pretty micro benchmarking charts in HTML and allow to export them as png for benchee | bencheeorg | 59 |
 | 563 |  [benchfella](https://github.com/alco/benchfella) | Microbenchmarking tool for Elixir | alco | 514 |
-| 564 |  [redix](https://github.com/whatyouhide/redix) | Fast, pipelined, resilient Redis driver for Elixir. 🛍 | whatyouhide | 1143 |
+| 564 |  [redix](https://github.com/whatyouhide/redix) | Fast, pipelined, resilient Redis driver for Elixir. 🛍 | whatyouhide | 1144 |
 | 565 |  [dotenv_elixir](https://github.com/avdi/dotenv_elixir) | A port of dotenv to Elixir | avdi | 241 |
 | 566 |  [sentry-elixir](https://github.com/getsentry/sentry-elixir) | The official Elixir SDK for Sentry (sentry.io) | getsentry | 694 |
 | 567 |  [rafute](https://github.com/mururu/rafute) | An implementation of Raft Consensus Algorithm in Elixir | mururu | 21 |
@@ -882,7 +882,7 @@
 | 581 |  [guardian](https://github.com/ueberauth/guardian) | Elixir Authentication | ueberauth | 3518 |
 | 582 |  [protobuf](https://github.com/elixir-protobuf/protobuf) | A pure Elixir implementation of Google Protobuf. | elixir-protobuf | 909 |
 | 583 |  [elixir-ls](https://github.com/JakeBecker/elixir-ls) | A frontend-independent IDE &#34;smartness&#34; server for Elixir. Implements the JSON-based &#34;Language Server Protocol&#34; standard and provides debugger support via VS Code&#39;s debugger protocol. | JakeBecker | 843 |
-| 584 |  [credo](https://github.com/rrrene/credo) | A static code analysis tool for the Elixir language with a focus on code consistency and teaching. | rrrene | 5241 |
+| 584 |  [credo](https://github.com/rrrene/credo) | A static code analysis tool for the Elixir language with a focus on code consistency and teaching. | rrrene | 5242 |
 | 585 |  [elixir-tensor](https://github.com/Qqwy/elixir-tensor) | The Tensor library adds support for Vectors, Matrixes and higher-dimension Tensors to Elixir. | Qqwy | 149 |
 | 586 |  [Numerix](https://github.com/safwank/Numerix) | A collection of useful mathematical functions in Elixir with a slant towards statistics, linear algebra and machine learning | safwank | 195 |
 | 587 |  [html_sanitize_ex](https://github.com/rrrene/html_sanitize_ex) | HTML sanitizer for Elixir | rrrene | 296 |
@@ -903,7 +903,7 @@
 | 602 |  [distillery](https://github.com/bitwalker/distillery) | Simplify deployments in Elixir with OTP releases! | bitwalker | 2955 |
 | 603 |  [dialyxir](https://github.com/jeremyjh/dialyxir) | Mix tasks to simplify use of Dialyzer in Elixir projects. | jeremyjh | 1795 |
 | 604 |  [changelog.com](https://github.com/thechangelog/changelog.com) | Changelog makes world-class developer pods. This is our open source platform. | thechangelog | 2776 |
-| 605 |  [bamboo](https://github.com/beam-community/bamboo) | Testable, composable, and adapter based Elixir email library for devs that love piping. | beam-community | 1959 |
+| 605 |  [bamboo](https://github.com/beam-community/bamboo) | Testable, composable, and adapter based Elixir email library for devs that love piping. | beam-community | 1960 |
 | 606 |  [arc](https://github.com/stavro/arc) | :paperclip: Flexible file upload and attachment library for Elixir | stavro | 1165 |
 | 607 |  [httpoison](https://github.com/edgurgel/httpoison) | Yet Another HTTP client for Elixir powered by hackney | edgurgel | 2285 |
 | 608 |  [bootleg](https://github.com/labzero/bootleg) | Simple deployment and server automation for Elixir. | labzero | 402 |
@@ -916,10 +916,10 @@
 | 615 |  [maru](https://github.com/elixir-maru/maru) | Elixir RESTful Framework | elixir-maru | 1312 |
 | 616 |  [maru_swagger](https://github.com/elixir-maru/maru_swagger) | Add swagger compliant documentation to your maru API | elixir-maru | 57 |
 | 617 |  [phoenix_swagger](https://github.com/xerions/phoenix_swagger) | Swagger integration to Phoenix framework | xerions | 709 |
-| 618 |  [awesome-elixir](https://github.com/h4cc/awesome-elixir) | A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates: | h4cc | 13158 |
-| 619 |  [elixir_style_guide](https://github.com/christopheradams/elixir_style_guide) | A community driven style guide for Elixir | christopheradams | 4425 |
-| 620 |  [phoenix](https://github.com/phoenixframework/phoenix) | Peace of mind from prototype to production | phoenixframework | 23241 |
-| 621 |  [elixir](https://github.com/elixir-lang/elixir) | Simple from zero to scale | elixir-lang | 26782 |
+| 618 |  [awesome-elixir](https://github.com/h4cc/awesome-elixir) | A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates: | h4cc | 13160 |
+| 619 |  [elixir_style_guide](https://github.com/christopheradams/elixir_style_guide) | A community driven style guide for Elixir | christopheradams | 4426 |
+| 620 |  [phoenix](https://github.com/phoenixframework/phoenix) | Peace of mind from prototype to production | phoenixframework | 23240 |
+| 621 |  [elixir](https://github.com/elixir-lang/elixir) | Simple from zero to scale | elixir-lang | 26784 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -970,8 +970,8 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [khepri](https://github.com/rabbitmq/khepri) | Khepri is a tree-like replicated on-disk database library for Erlang and Elixir. | rabbitmq | 499 |
-| 2 |  [otp](https://github.com/erlang/otp) | Erlang/OTP | erlang | 12349 |
-| 3 |  [emqx](https://github.com/emqx/emqx) | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles | emqx | 17015 |
+| 2 |  [otp](https://github.com/erlang/otp) | Erlang/OTP | erlang | 12348 |
+| 3 |  [emqx](https://github.com/emqx/emqx) | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles | emqx | 17017 |
 | 4 |  [erlfmt](https://github.com/WhatsApp/erlfmt) | An automated code formatter for Erlang | WhatsApp | 470 |
 | 5 |  [mnevis](https://github.com/rabbitmq/mnevis) | Raft-based, consensus oriented implementation of Mnesia transactions | rabbitmq | 49 |
 | 6 |  [telemetry_registry](https://github.com/beam-telemetry/telemetry_registry) | A library for declaration and discovery of telemetry events | beam-telemetry | 36 |
@@ -980,18 +980,18 @@
 | 9 |  [opentelemetry-erlang-api](https://github.com/open-telemetry/opentelemetry-erlang-api) | Erlang/Elixir OpenTelemetry API | open-telemetry | 60 |
 | 10 |  [pest](https://github.com/okeuday/pest) | :beetle:  Primitive Erlang Security Tool | okeuday | 104 |
 | 11 |  [sleeplocks](https://github.com/whitfin/sleeplocks) | BEAM friendly spinlocks for Elixir/Erlang | whitfin | 61 |
-| 12 |  [opentelemetry-erlang](https://github.com/open-telemetry/opentelemetry-erlang) | OpenTelemetry Erlang SDK | open-telemetry | 411 |
+| 12 |  [opentelemetry-erlang](https://github.com/open-telemetry/opentelemetry-erlang) | OpenTelemetry Erlang SDK | open-telemetry | 412 |
 | 13 |  [leveled](https://github.com/martinsumner/leveled) | A pure Erlang Key/Value store - based on a LSM-tree, optimised for HEAD requests | martinsumner | 363 |
 | 14 |  [telemetry_poller](https://github.com/beam-telemetry/telemetry_poller) | Periodically gather measurements and publish them as Telemetry events | beam-telemetry | 127 |
 | 15 |  [meck](https://github.com/eproxus/meck) | A mocking library for Erlang | eproxus | 840 |
-| 16 |  [observer_cli](https://github.com/zhongwencool/observer_cli) | Visualize Erlang/Elixir Nodes On The Command Line | zhongwencool | 1540 |
-| 17 |  [couchdb](https://github.com/apache/couchdb) | Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability | apache | 7024 |
-| 18 |  [AtomVM](https://github.com/atomvm/AtomVM) | Tiny Erlang VM | atomvm | 2278 |
+| 16 |  [observer_cli](https://github.com/zhongwencool/observer_cli) | Visualize Erlang/Elixir Nodes On The Command Line | zhongwencool | 1541 |
+| 17 |  [couchdb](https://github.com/apache/couchdb) | Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designed for reliability | apache | 7026 |
+| 18 |  [AtomVM](https://github.com/atomvm/AtomVM) | Tiny Erlang VM | atomvm | 2279 |
 | 19 |  [lashup](https://github.com/dcos/lashup) | A distributed CRDT store with multicast and failure detector capabilities | dcos | 210 |
 | 20 |  [havoc](https://github.com/ankhers/havoc) | ChaosMonkey style testing for the BEAM | ankhers | 55 |
 | 21 |  [ra](https://github.com/rabbitmq/ra) | A Multi-Raft implementation for Erlang and Elixir that strives to be efficient and make it easier to use multiple Raft clusters in a single system. | rabbitmq | 984 |
 | 22 |  [partisan](https://github.com/lasp-lang/partisan) | High-performance, high-scalability distributed computing for the BEAM. | lasp-lang | 1062 |
-| 23 |  [Concuerror](https://github.com/parapluu/Concuerror) | Concuerror is a stateless model checking tool for Erlang programs. | parapluu | 350 |
+| 23 |  [Concuerror](https://github.com/parapluu/Concuerror) | Concuerror is a stateless model checking tool for Erlang programs. | parapluu | 351 |
 | 24 |  [n2o](https://github.com/synrc/n2o) | ⭕ N2O: Distributed WebSocket Application Server ISO 20922 | synrc | 1341 |
 | 25 |  [erlware_commons](https://github.com/erlware/erlware_commons) | Erlware Commons is an Erlware project focused on all aspects of reusable Erlang components. | erlware | 225 |
 | 26 |  [brucke](https://github.com/klarna/brucke) | Brucke - Inter-cluster bridge of kafka topics | klarna | 44 |
@@ -1036,7 +1036,7 @@
 ## Fennel
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Fennel](https://github.com/bakpakin/Fennel) | Lua Lisp Language | bakpakin | 2777 |
+| 1 |  [Fennel](https://github.com/bakpakin/Fennel) | Lua Lisp Language | bakpakin | 2776 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1044,72 +1044,72 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [indie-blueprint](https://github.com/sempitern0/indie-blueprint) | Indie Blueprint is a comprehensive Godot project template designed to streamline your development process. It includes essential features, optimized settings, and best practices to help you create amazing indie game | sempitern0 | 411 |
-| 2 |  [scatter](https://github.com/HungryProton/scatter) | Godot engine addon to randomly fill an area with props or other scenes. Mirror of https://codeberg.org/hungryproton/proton_scatter | HungryProton | 3055 |
+| 2 |  [scatter](https://github.com/HungryProton/scatter) | Godot engine addon to randomly fill an area with props or other scenes. Mirror of https://codeberg.org/hungryproton/proton_scatter | HungryProton | 3056 |
 | 3 |  [Reia](https://github.com/Quaint-Studios/Reia) | RPG game action-adventure MMO built with Godot and Rust. | Quaint-Studios | 1031 |
-| 4 |  [godot_heightmap_plugin](https://github.com/Zylann/godot_heightmap_plugin) | HeightMap terrain for Godot implemented in GDScript | Zylann | 2316 |
+| 4 |  [godot_heightmap_plugin](https://github.com/Zylann/godot_heightmap_plugin) | HeightMap terrain for Godot implemented in GDScript | Zylann | 2318 |
 | 5 |  [Godello](https://github.com/alfredbaudisch/Godello) | Trello inspired kanban board made with the Godot Engine and GDScript, with a real-time collaborative backend (Elixir and Phoenix Channels) and a local backend for offline usage (Godot Custom Resources) | alfredbaudisch | 892 |
 | 6 |  [PankuConsole](https://github.com/Ark2000/PankuConsole) | Feature-packed real-time debugging toolkit for Godot Engine. | Ark2000 | 1438 |
-| 7 |  [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web! | Orama-Interactive | 11443 |
-| 8 |  [beehave](https://github.com/bitbrain/beehave) | 🐝 behavior tree AI for Godot Engine | bitbrain | 3350 |
+| 7 |  [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Unleash your creativity with Pixelorama, a powerful and accessible open-source pixel art multitool. Whether you want to create sprites, tiles, animations, or just express yourself in the language of pixel art, this software will realize your pixel-perfect dreams with a vast toolbox of features. Available on Windows, Linux, macOS and the Web! | Orama-Interactive | 11456 |
+| 8 |  [beehave](https://github.com/bitbrain/beehave) | 🐝 behavior tree AI for Godot Engine | bitbrain | 3351 |
 | 9 |  [SmartShape2D](https://github.com/SirRamEsq/SmartShape2D) | A 2D Terrain Tool for Godot | SirRamEsq | 1768 |
-| 10 |  [dialogic](https://github.com/dialogic-godot/dialogic) | 💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game! | dialogic-godot | 6234 |
+| 10 |  [dialogic](https://github.com/dialogic-godot/dialogic) | 💬 Create Dialogs, Visual Novels, RPGs, and manage Characters with Godot to create your Game! | dialogic-godot | 6242 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Gherkin
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [git-town](https://github.com/git-town/git-town) | Git branches made easy | git-town | 3416 |
+| 1 |  [git-town](https://github.com/git-town/git-town) | Git branches made easy | git-town | 3418 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Go
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [magpie](https://github.com/yetone/magpie) | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. | yetone | 49498 |
+| 1 |  [magpie](https://github.com/yetone/magpie) | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. | yetone | 49879 |
 | 2 |  [mainline](https://github.com/mainline-org/mainline) | Git-native memory for coding agents. Repo memory before the diff. | mainline-org | 208 |
 | 3 |  [packnplay](https://github.com/obra/packnplay) | Sandboxed execution of commands in Docker containers with automated worktree and dev container management | obra | 177 |
-| 4 |  [posting](https://github.com/darrenburns/posting) | The modern API client that lives in your terminal. | darrenburns | 12692 |
-| 5 |  [age](https://github.com/FiloSottile/age) | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. | FiloSottile | 24929 |
-| 6 |  [glance](https://github.com/glanceapp/glance) | A self-hosted dashboard that puts all your feeds in one place | glanceapp | 38682 |
-| 7 |  [wails](https://github.com/wailsapp/wails) | Create beautiful applications using Go | wailsapp | 37368 |
-| 8 |  [dagger](https://github.com/dagger/dagger) | Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud | dagger | 16702 |
+| 4 |  [posting](https://github.com/darrenburns/posting) | The modern API client that lives in your terminal. | darrenburns | 12694 |
+| 5 |  [age](https://github.com/FiloSottile/age) | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. | FiloSottile | 24946 |
+| 6 |  [glance](https://github.com/glanceapp/glance) | A self-hosted dashboard that puts all your feeds in one place | glanceapp | 38703 |
+| 7 |  [wails](https://github.com/wailsapp/wails) | Create beautiful applications using Go | wailsapp | 37376 |
+| 8 |  [dagger](https://github.com/dagger/dagger) | Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud | dagger | 16704 |
 | 9 |  [caddy-docker-proxy](https://github.com/lucaslorentz/caddy-docker-proxy) | Caddy as a reverse proxy for Docker | lucaslorentz | 4784 |
-| 10 |  [woodpecker](https://github.com/woodpecker-ci/woodpecker) | Woodpecker is a simple, yet powerful CI/CD engine with great extensibility. | woodpecker-ci | 8397 |
+| 10 |  [woodpecker](https://github.com/woodpecker-ci/woodpecker) | Woodpecker is a simple, yet powerful CI/CD engine with great extensibility. | woodpecker-ci | 8408 |
 | 11 |  [s3db](https://github.com/jrhy/s3db) | SQLite extension that stores tables in an S3-compatible object store | jrhy | 54 |
-| 12 |  [sq](https://github.com/neilotoole/sq) | sq data wrangler | neilotoole | 2585 |
+| 12 |  [sq](https://github.com/neilotoole/sq) | sq data wrangler | neilotoole | 2586 |
 | 13 |  [udecimal](https://github.com/quagmt/udecimal) | A high-performance, high precision, zero allocation fixed-point decimal library for financial applications | quagmt | 203 |
-| 14 |  [ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | infiniflow | 95609 |
-| 15 |  [ko](https://github.com/ko-build/ko) | Build and deploy Go applications | ko-build | 8605 |
-| 16 |  [plandex](https://github.com/plandex-ai/plandex) | Open source AI coding agent. Designed for large projects and real world tasks. | plandex-ai | 15942 |
-| 17 |  [rueidis](https://github.com/redis/rueidis) | A fast Golang Redis client that supports Client Side Caching, Auto Pipelining, RDMA, etc. | redis | 3000 |
+| 14 |  [ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. | infiniflow | 95644 |
+| 15 |  [ko](https://github.com/ko-build/ko) | Build and deploy Go applications | ko-build | 8607 |
+| 16 |  [plandex](https://github.com/plandex-ai/plandex) | Open source AI coding agent. Designed for large projects and real world tasks. | plandex-ai | 15943 |
+| 17 |  [rueidis](https://github.com/redis/rueidis) | A fast Golang Redis client that supports Client Side Caching, Auto Pipelining, RDMA, etc. | redis | 3001 |
 | 18 |  [templ](https://github.com/a-h/templ) | A language for writing HTML user interfaces in Go. | a-h | 10626 |
-| 19 |  [ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | ollama | 190398 |
-| 20 |  [opentofu](https://github.com/opentofu/opentofu) | OpenTofu lets you declaratively manage your cloud infrastructure. | opentofu | 31255 |
-| 21 |  [pocketbase](https://github.com/pocketbase/pocketbase) | Open Source realtime backend in 1 file | pocketbase | 61538 |
-| 22 |  [earthly](https://github.com/earthly/earthly) | Super simple build framework with fast, repeatable builds and an instantly familiar syntax – like Dockerfile and Makefile had a baby. | earthly | 12058 |
+| 19 |  [ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | ollama | 190523 |
+| 20 |  [opentofu](https://github.com/opentofu/opentofu) | OpenTofu lets you declaratively manage your cloud infrastructure. | opentofu | 31260 |
+| 21 |  [pocketbase](https://github.com/pocketbase/pocketbase) | Open Source realtime backend in 1 file | pocketbase | 61540 |
+| 22 |  [earthly](https://github.com/earthly/earthly) | Super simple build framework with fast, repeatable builds and an instantly familiar syntax – like Dockerfile and Makefile had a baby. | earthly | 12059 |
 | 23 |  [jet](https://github.com/go-jet/jet) | Type safe SQL builder with code generation and automatic query result data mapping | go-jet | 3845 |
 | 24 |  [ogen](https://github.com/ogen-go/ogen) | OpenAPI v3 code generator for go | ogen-go | 2181 |
 | 25 |  [entviz](https://github.com/ariga/entviz) | Visualize Ent schemas with beautiful ERDs on atlasgo.cloud | ariga | 32 |
 | 26 |  [relingo-desktop](https://github.com/bonaysoft/relingo-desktop) | 这是一个非官方的Relingo桌面客户端，主要用来背单词。 | bonaysoft | 74 |
-| 27 |  [badger](https://github.com/dgraph-io/badger) | Fast key-value DB in Go. | dgraph-io | 15902 |
+| 27 |  [badger](https://github.com/dgraph-io/badger) | Fast key-value DB in Go. | dgraph-io | 15904 |
 | 28 |  [pgrok](https://github.com/pgrok/pgrok) | Self-hosted, multi-tenant networking platform for exposing HTTP services and raw TCP connections | pgrok | 3662 |
 | 29 |  [xid](https://github.com/rs/xid) | xid is a globally unique id generator thought for the web | rs | 4280 |
-| 30 |  [atlas](https://github.com/ariga/atlas) | Declarative schema migrations with schema-as-code workflows | ariga | 8878 |
+| 30 |  [atlas](https://github.com/ariga/atlas) | Declarative schema migrations with schema-as-code workflows | ariga | 8876 |
 | 31 |  [stern](https://github.com/stern/stern) | ⎈ Multi pod and container log tailing for Kubernetes | stern | 4944 |
 | 32 |  [afero](https://github.com/spf13/afero) | The Universal Filesystem Abstraction for Go | spf13 | 6732 |
-| 33 |  [kiae](https://github.com/kiaedev/kiae) | Let&#39;s built an open-source cloud platform completely based on Kubernetes and Istio. alternative to Heroku / Vercel / Railway | kiaedev | 91 |
-| 34 |  [stash](https://github.com/stashapp/stash) | An organizer for your porn, written in Go.  Documentation:  https://docs.stashapp.cc | stashapp | 13589 |
-| 35 |  [lima](https://github.com/lima-vm/lima) | Linux virtual machines, with a focus on running containers | lima-vm | 22676 |
-| 36 |  [colima](https://github.com/abiosoft/colima) | Container runtimes on macOS (and Linux) with minimal setup | abiosoft | 32078 |
+| 33 |  [kiae](https://github.com/kiaedev/kiae) | Let&#39;s built an open-source cloud platform completely based on Kubernetes and Istio. alternative to Heroku / Vercel / Railway | kiaedev | 90 |
+| 34 |  [stash](https://github.com/stashapp/stash) | An organizer for your porn, written in Go.  Documentation:  https://docs.stashapp.cc | stashapp | 13597 |
+| 35 |  [lima](https://github.com/lima-vm/lima) | Linux virtual machines, with a focus on running containers | lima-vm | 22686 |
+| 36 |  [colima](https://github.com/abiosoft/colima) | Container runtimes on macOS (and Linux) with minimal setup | abiosoft | 32087 |
 | 37 |  [plumber](https://github.com/streamdal/plumber) | A swiss army knife CLI tool for interacting with Kafka, RabbitMQ and other messaging systems. | streamdal | 2152 |
-| 38 |  [carapace-bin](https://github.com/carapace-sh/carapace-bin) | A multi-shell completion binary. | carapace-sh | 2041 |
+| 38 |  [carapace-bin](https://github.com/carapace-sh/carapace-bin) | A multi-shell completion binary. | carapace-sh | 2042 |
 | 39 |  [mo](https://github.com/samber/mo) | 🦄  Monads and popular FP abstractions, powered by Go 1.18+ Generics (Option, Result, Either...) | samber | 3440 |
-| 40 |  [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | The most customisable and low-latency cross platform/shell prompt renderer | JanDeDobbeleer | 23882 |
-| 41 |  [gum](https://github.com/charmbracelet/gum) | A tool for glamorous shell scripts 🎀 | charmbracelet | 24795 |
-| 42 |  [headscale](https://github.com/juanfont/headscale) | An open source, self-hosted implementation of the Tailscale control server | juanfont | 46942 |
-| 43 |  [argo-workflows](https://github.com/argoproj/argo-workflows) | Workflow Engine for Kubernetes | argoproj | 17162 |
-| 44 |  [dagu](https://github.com/dagucloud/dagu) | Self-hostable workflow orchestrator for teams whose main work isn&#39;t orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler. | dagucloud | 4840 |
+| 40 |  [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | The most customisable and low-latency cross platform/shell prompt renderer | JanDeDobbeleer | 23887 |
+| 41 |  [gum](https://github.com/charmbracelet/gum) | A tool for glamorous shell scripts 🎀 | charmbracelet | 24797 |
+| 42 |  [headscale](https://github.com/juanfont/headscale) | An open source, self-hosted implementation of the Tailscale control server | juanfont | 46979 |
+| 43 |  [argo-workflows](https://github.com/argoproj/argo-workflows) | Workflow Engine for Kubernetes | argoproj | 17165 |
+| 44 |  [dagu](https://github.com/dagucloud/dagu) | Self-hostable workflow orchestrator for teams whose main work isn&#39;t orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler. | dagucloud | 4848 |
 | 45 |  [goproxy](https://github.com/elazarl/goproxy) | An HTTP proxy library for Go | elazarl | 6784 |
 | 46 |  [pg_timetable](https://github.com/cybertec-postgresql/pg_timetable) | pg_timetable: Advanced scheduling for PostgreSQL | cybertec-postgresql | 1409 |
 | 47 |  [anteon](https://github.com/getanteon/anteon) | Anteon (formerly Ddosify): eBPF-based Kubernetes Monitoring and Performance Testing | getanteon | 8507 |
@@ -1118,7 +1118,7 @@
 | 50 |  [gitmux](https://github.com/arl/gitmux) | :computer: Git in your tmux status bar | arl | 802 |
 | 51 |  [lo](https://github.com/samber/lo) | 💥  A Lodash-style Go library based on Go 1.18+ Generics (map, filter, contains, find...) | samber | 21458 |
 | 52 |  [request](https://github.com/monaco-io/request) | go request, go http client | monaco-io | 294 |
-| 53 |  [authelia](https://github.com/authelia/authelia) | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready. | authelia | 29946 |
+| 53 |  [authelia](https://github.com/authelia/authelia) | The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready. | authelia | 29953 |
 | 54 |  [goreleaser](https://github.com/goreleaser/goreleaser) | Release engineering, simplified | goreleaser | 16226 |
 | 55 |  [go-fsm](https://github.com/FingerLiu/go-fsm) | An ease to use finit state machine golang implementation.Turn any struct to a fsm with graphviz visualization supported. | FingerLiu | 6 |
 | 56 |  [sonic](https://github.com/bytedance/sonic) | A blazingly fast JSON serializing &amp; deserializing library | bytedance | 9688 |
@@ -1126,71 +1126,71 @@
 | 58 |  [dogs](https://github.com/genkami/dogs) | Make Go functional with dogs | genkami | 39 |
 | 59 |  [statsviz](https://github.com/arl/statsviz) | Visualise Go runtime metrics in real time | arl | 3648 |
 | 60 |  [singularity](https://github.com/sylabs/singularity) | SingularityCE is the Community Edition of Singularity, an open source container platform designed to be simple, fast, and secure. | sylabs | 996 |
-| 61 |  [traefik](https://github.com/traefik/traefik) | The Cloud Native Application Proxy | traefik | 65986 |
+| 61 |  [traefik](https://github.com/traefik/traefik) | The Cloud Native Application Proxy | traefik | 66004 |
 | 62 |  [prest](https://github.com/prest/prest) | Instant REST and MCP APIs for PostgreSQL and MySQL, on existing or new databases. CRUD, custom SQL routes, auth and ACL without writing a backend. Low-code, ⚡ realtime, high-performance. Native MySQL support since v2.5 | prest | 4643 |
 | 63 |  [ops](https://github.com/nanovms/ops) | ops - build and run nanos unikernels | nanovms | 1537 |
 | 64 |  [dbcore](https://github.com/eatonphil/dbcore) | Generate applications powered by your database. | eatonphil | 496 |
 | 65 |  [daptin](https://github.com/daptin/daptin) | Self-hosted application server for schema-driven APIs, identity, files, automation, integrations, realtime, metering, and protocols. | daptin | 1903 |
 | 66 |  [sealer](https://github.com/sealerio/sealer) | Build, Share and Run Both Your Kubernetes Cluster and Distributed Applications  (Project under CNCF) | sealerio | 2081 |
-| 67 |  [learngo](https://github.com/inancgumus/learngo) | ❤️ 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes. 🚀 Learn Go by fixing 1000+ tiny programs. | inancgumus | 20212 |
+| 67 |  [learngo](https://github.com/inancgumus/learngo) | ❤️ 1000+ Hand-Crafted Go Examples, Exercises, and Quizzes. 🚀 Learn Go by fixing 1000+ tiny programs. | inancgumus | 20214 |
 | 68 |  [watermill](https://github.com/ThreeDotsLabs/watermill) | Building event-driven applications the easy way in Go. | ThreeDotsLabs | 9990 |
 | 69 |  [flamego](https://github.com/flamego/flamego) | The modular Go framework for composable systems | flamego | 622 |
 | 70 |  [wuzz](https://github.com/asciimoo/wuzz) | Interactive cli tool for HTTP inspection | asciimoo | 10770 |
-| 71 |  [wire](https://github.com/google/wire) | Compile-time Dependency Injection for Go | google | 14370 |
+| 71 |  [wire](https://github.com/google/wire) | Compile-time Dependency Injection for Go | google | 14371 |
 | 72 |  [kubegres](https://github.com/reactive-tech/kubegres) | Kubegres is a Kubernetes operator allowing to deploy one or many clusters of PostgreSql instances and manage databases replication, failover and backup. | reactive-tech | 1348 |
-| 73 |  [ergo](https://github.com/ergo-services/ergo) | An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies. | ergo-services | 4718 |
+| 73 |  [ergo](https://github.com/ergo-services/ergo) | An actor-based Framework with network transparency for creating event-driven architecture in Golang. Inspired by Erlang. Zero dependencies. | ergo-services | 4719 |
 | 74 |  [go-spew](https://github.com/davecgh/go-spew) | Implements a deep pretty printer for Go data structures to aid in debugging | davecgh | 6423 |
 | 75 |  [hdfs](https://github.com/wgzhao/hdfs) | Native Go client and CLI for HDFS — no JVM or Hadoop install required. Kerberos, delegation tokens, encryption, snapshots. Works with Hadoop 2.2.x–3.x. | wgzhao | 1409 |
 | 76 |  [pgx](https://github.com/jackc/pgx) | PostgreSQL driver and toolkit for Go | jackc | 14572 |
 | 77 |  [watson](https://github.com/genkami/watson) | WATSON: Wasted but Amazing Turing-incomplete Stack-based Object Notation | genkami | 269 |
 | 78 |  [ants](https://github.com/panjf2000/ants) | 🐜🐜🐜 ants is the most powerful and reliable pooling solution for Go. | panjf2000 | 14525 |
-| 79 |  [night](https://github.com/talkgo/night) | Weekly Go Online Meetup via Bilibili｜Go 夜读｜通过 bilibili 在线直播的方式分享 Go 相关的技术话题，每天大家在微信/telegram/Slack 上及时沟通交流编程技术话题。 | talkgo | 12274 |
+| 79 |  [night](https://github.com/talkgo/night) | Weekly Go Online Meetup via Bilibili｜Go 夜读｜通过 bilibili 在线直播的方式分享 Go 相关的技术话题，每天大家在微信/telegram/Slack 上及时沟通交流编程技术话题。 | talkgo | 12276 |
 | 80 |  [go-plugin](https://github.com/hashicorp/go-plugin) | Golang plugin system over RPC. | hashicorp | 6144 |
-| 81 |  [sarama](https://github.com/IBM/sarama) | Sarama is a Go library for Apache Kafka. | IBM | 12526 |
-| 82 |  [buf](https://github.com/bufbuild/buf) | The best way of working with Protocol Buffers. | bufbuild | 11569 |
-| 83 |  [resty](https://github.com/go-resty/resty) | Simple HTTP, REST, and SSE client library for Go | go-resty | 11834 |
-| 84 |  [buildx](https://github.com/docker/buildx) | Docker CLI plugin for extended build capabilities with BuildKit | docker | 4560 |
-| 85 |  [golangci-lint](https://github.com/golangci/golangci-lint) | Fast linters runner for Go | golangci | 19602 |
+| 81 |  [sarama](https://github.com/IBM/sarama) | Sarama is a Go library for Apache Kafka. | IBM | 12527 |
+| 82 |  [buf](https://github.com/bufbuild/buf) | The best way of working with Protocol Buffers. | bufbuild | 11570 |
+| 83 |  [resty](https://github.com/go-resty/resty) | Simple HTTP, REST, and SSE client library for Go | go-resty | 11835 |
+| 84 |  [buildx](https://github.com/docker/buildx) | Docker CLI plugin for extended build capabilities with BuildKit | docker | 4561 |
+| 85 |  [golangci-lint](https://github.com/golangci/golangci-lint) | Fast linters runner for Go | golangci | 19604 |
 | 86 |  [waypoint](https://github.com/hashicorp/waypoint) | A tool to build, deploy, and release any application on any platform. | hashicorp | 4707 |
 | 87 |  [cel-go](https://github.com/cel-expr/cel-go) | Fast, portable, non-Turing complete expression evaluation with gradual typing (Go) | cel-expr | 3183 |
-| 88 |  [expr](https://github.com/expr-lang/expr) | Expression language and expression evaluation for Go | expr-lang | 8108 |
+| 88 |  [expr](https://github.com/expr-lang/expr) | Expression language and expression evaluation for Go | expr-lang | 8110 |
 | 89 |  [rapidash](https://github.com/blastrain/rapidash) | Go package for database record or other data caching | blastrain | 83 |
 | 90 |  [ozzo-validation](https://github.com/go-ozzo/ozzo-validation) | An idiomatic Go (golang) validation package. Supports configurable and extensible validation rules (validators) using normal language constructs instead of error-prone struct tags. | go-ozzo | 4163 |
-| 91 |  [go-json](https://github.com/goccy/go-json) | Fast JSON encoder/decoder compatible with encoding/json for Go | goccy | 3783 |
-| 92 |  [go-reflect](https://github.com/goccy/go-reflect) | Zero-allocation reflection library for Go | goccy | 591 |
+| 91 |  [go-json](https://github.com/goccy/go-json) | Fast JSON encoder/decoder compatible with encoding/json for Go | goccy | 3784 |
+| 92 |  [go-reflect](https://github.com/goccy/go-reflect) | Zero-allocation reflection library for Go | goccy | 592 |
 | 93 |  [covergates](https://github.com/covergates/covergates) | The portal gates to coverage reports | covergates | 61 |
-| 94 |  [LeetCode-Go](https://github.com/halfrost/LeetCode-Go) | ✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% \| LeetCode 题解 | halfrost | 33799 |
+| 94 |  [LeetCode-Go](https://github.com/halfrost/LeetCode-Go) | ✅ Solutions to LeetCode by Go, 100% test coverage, runtime beats 100% \| LeetCode 题解 | halfrost | 33800 |
 | 95 |  [ldetool](https://github.com/sirkon/ldetool) | Code generator for fast log file parsers | sirkon | 323 |
-| 96 |  [grpc-go](https://github.com/grpc/grpc-go) | The Go language implementation of gRPC. HTTP/2 based RPC | grpc | 23143 |
-| 97 |  [grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | gRPC to JSON proxy generator following the gRPC HTTP spec | grpc-ecosystem | 20019 |
+| 96 |  [grpc-go](https://github.com/grpc/grpc-go) | The Go language implementation of gRPC. HTTP/2 based RPC | grpc | 23144 |
+| 97 |  [grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | gRPC to JSON proxy generator following the gRPC HTTP spec | grpc-ecosystem | 20021 |
 | 98 |  [goa](https://github.com/goadesign/goa) | Design-first Go framework that generates API code, documentation, and clients. Define once in an elegant DSL, deploy as HTTP and gRPC services with zero drift between code and docs. | goadesign | 6123 |
 | 99 |  [testfixtures](https://github.com/go-testfixtures/testfixtures) | Ruby on Rails like test fixtures for Go. Write tests against a real database | go-testfixtures | 1240 |
 | 100 |  [testify](https://github.com/stretchr/testify) | A toolkit with common assertions and mocks that plays nicely with the standard library | stretchr | 26256 |
 | 101 |  [goconvey](https://github.com/smartystreets/goconvey) | Go testing in the browser. Integrates with `go test`. Write behavioral tests in Go. | smartystreets | 8391 |
 | 102 |  [ginkgo](https://github.com/onsi/ginkgo) | A Modern Testing Framework for Go | onsi | 9094 |
 | 103 |  [protoc-gen-twirpql](https://github.com/marwan-at-work/protoc-gen-twirpql) | Generate A GraphQL Layer from A Twirp Server | marwan-at-work | 50 |
-| 104 |  [fortio](https://github.com/fortio/fortio) | Fortio load testing library, command line tool, advanced echo server and web UI in go (golang). Allows to specify a set query-per-second load and record latency histograms and other useful stats. | fortio | 3747 |
+| 104 |  [fortio](https://github.com/fortio/fortio) | Fortio load testing library, command line tool, advanced echo server and web UI in go (golang). Allows to specify a set query-per-second load and record latency histograms and other useful stats. | fortio | 3748 |
 | 105 |  [ghz](https://github.com/bojand/ghz) | Simple gRPC benchmarking and load testing tool | bojand | 3362 |
-| 106 |  [v2](https://github.com/miniflux/v2) | Minimalist and opinionated feed reader | miniflux | 10042 |
-| 107 |  [act](https://github.com/nektos/act) | Run your GitHub Actions locally 🚀 | nektos | 72953 |
+| 106 |  [v2](https://github.com/miniflux/v2) | Minimalist and opinionated feed reader | miniflux | 10044 |
+| 107 |  [act](https://github.com/nektos/act) | Run your GitHub Actions locally 🚀 | nektos | 72956 |
 | 108 |  [go-semver](https://github.com/tj/go-semver) | Semver stuff | tj | 27 |
 | 109 |  [wazero](https://github.com/wazero/wazero) | wazero: the zero dependency WebAssembly runtime for Go developers | wazero | 6513 |
-| 110 |  [kratos](https://github.com/ory/kratos) | Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Firebase with better UX and DX. Passkeys, Social Sign In, OIDC, Magic Link, Multi-Factor Auth, SMS, SAML, TOTP, and more. Runs everywhere, runs best on Ory Network. | ory | 14049 |
-| 111 |  [esbuild](https://github.com/evanw/esbuild) | An extremely fast bundler for the web | evanw | 40263 |
+| 110 |  [kratos](https://github.com/ory/kratos) | Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Firebase with better UX and DX. Passkeys, Social Sign In, OIDC, Magic Link, Multi-Factor Auth, SMS, SAML, TOTP, and more. Runs everywhere, runs best on Ory Network. | ory | 14053 |
+| 111 |  [esbuild](https://github.com/evanw/esbuild) | An extremely fast bundler for the web | evanw | 40267 |
 | 112 |  [dgraph](https://github.com/dgraph-io/dgraph) | high-performance graph database for real-time use cases | dgraph-io | 21860 |
-| 113 |  [cadence](https://github.com/cadence-workflow/cadence) | Cadence is a distributed, scalable, durable, and highly available orchestration engine to execute asynchronous long-running business logic in a scalable and resilient way. | cadence-workflow | 9602 |
+| 113 |  [cadence](https://github.com/cadence-workflow/cadence) | Cadence is a distributed, scalable, durable, and highly available orchestration engine to execute asynchronous long-running business logic in a scalable and resilient way. | cadence-workflow | 9606 |
 | 114 |  [gobinaries](https://github.com/tj/gobinaries) | Golang binaries compiled on-demand for your system | tj | 828 |
-| 115 |  [dolt](https://github.com/dolthub/dolt) | Dolt – Git for Data | dolthub | 25145 |
+| 115 |  [dolt](https://github.com/dolthub/dolt) | Dolt – Git for Data | dolthub | 25158 |
 | 116 |  [sqlflow](https://github.com/sql-machine-learning/sqlflow) | Brings SQL and AI together. | sql-machine-learning | 5183 |
-| 117 |  [tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM. | tinygo-org | 18242 |
+| 117 |  [tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM. | tinygo-org | 18246 |
 | 118 |  [cue](https://github.com/cuelang/cue) | CUE has moved to https://github.com/cue-lang/cue | cuelang | 3049 |
 | 119 |  [validate](https://github.com/gobuffalo/validate) | This package provides a framework for writing validations for Go applications. | gobuffalo | 94 |
-| 120 |  [dapr](https://github.com/dapr/dapr) | Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted. | dapr | 26248 |
-| 121 |  [mgmt](https://github.com/purpleidea/mgmt) | Next generation distributed, event-driven, parallel config management! | purpleidea | 4365 |
+| 120 |  [dapr](https://github.com/dapr/dapr) | Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted. | dapr | 26251 |
+| 121 |  [mgmt](https://github.com/purpleidea/mgmt) | Next generation distributed, event-driven, parallel config management! | purpleidea | 4366 |
 | 122 |  [xlsx](https://github.com/tealeg/xlsx) | Go library for reading and writing XLSX files. | tealeg | 5989 |
-| 123 |  [quic-go](https://github.com/quic-go/quic-go) | A production-ready QUIC implementation in pure Go | quic-go | 11886 |
+| 123 |  [quic-go](https://github.com/quic-go/quic-go) | A production-ready QUIC implementation in pure Go | quic-go | 11887 |
 | 124 |  [protostructure](https://github.com/mitchellh/protostructure) | Encode and decode Go (golang) struct types via protocol buffers. | mitchellh | 178 |
-| 125 |  [fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go | gofiber | 40673 |
+| 125 |  [fiber](https://github.com/gofiber/fiber) | ⚡️ Express inspired web framework written in Go | gofiber | 40946 |
 | 126 |  [gh-ost](https://github.com/github/gh-ost) | GitHub&#39;s Online Schema-migration Tool for MySQL | github | 13686 |
 | 127 |  [gorums](https://github.com/relab/gorums) | Gorums simplify fault-tolerant quorum-based protocols | relab | 151 |
 | 128 |  [flaggy](https://github.com/integrii/flaggy) | Idiomatic Go input parsing with subcommands, positional values, and flags at any position. No required project or package layout and no external dependencies. | integrii | 954 |
@@ -1199,67 +1199,67 @@
 | 131 |  [dbmate](https://github.com/amacneil/dbmate) | 🚀 A lightweight, framework-agnostic database migration tool. | amacneil | 7598 |
 | 132 |  [eris](https://github.com/rotisserie/eris) | Error handling library with readable stack traces and flexible formatting support 🎆 | rotisserie | 1792 |
 | 133 |  [bigcache](https://github.com/allegro/bigcache) | Efficient cache for gigabytes of data written in Go. | allegro | 8171 |
-| 134 |  [ent](https://github.com/ent/ent) | An entity framework for Go | ent | 17258 |
-| 135 |  [sqlc](https://github.com/sqlc-dev/sqlc) | Generate type-safe code from SQL | sqlc-dev | 18616 |
-| 136 |  [slim](https://github.com/slimtoolkit/slim) | Slim(toolkit): Don&#39;t change anything in your container image and minify it by up to 30x (and for compiled languages even more) making it secure too! (free and open source) | slimtoolkit | 23553 |
+| 134 |  [ent](https://github.com/ent/ent) | An entity framework for Go | ent | 17259 |
+| 135 |  [sqlc](https://github.com/sqlc-dev/sqlc) | Generate type-safe code from SQL | sqlc-dev | 18621 |
+| 136 |  [slim](https://github.com/slimtoolkit/slim) | Slim(toolkit): Don&#39;t change anything in your container image and minify it by up to 30x (and for compiled languages even more) making it secure too! (free and open source) | slimtoolkit | 23555 |
 | 137 |  [mongo-go-driver](https://github.com/mongodb/mongo-go-driver) | The Official Golang driver for MongoDB | mongodb | 8551 |
 | 138 |  [concourse](https://github.com/concourse/concourse) | Concourse is a container-based automation system written in Go. It&#39;s mostly used for CI/CD. | concourse | 7948 |
 | 139 |  [expect](https://github.com/pkg/expect) | A simple assertion library that you probably shouldn&#39;t use. | pkg | 132 |
-| 140 |  [ctop](https://github.com/bcicen/ctop) | Top-like interface for container metrics | bcicen | 17856 |
-| 141 |  [casbin](https://github.com/apache/casbin) | Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC. | apache | 20556 |
+| 140 |  [ctop](https://github.com/bcicen/ctop) | Top-like interface for container metrics | bcicen | 17855 |
+| 141 |  [casbin](https://github.com/apache/casbin) | Apache Casbin: an authorization library that supports access control models like ACL, RBAC, ABAC. | apache | 20559 |
 | 142 |  [when](https://github.com/olebedev/when) | A natural language date/time parser with pluggable rules | olebedev | 1468 |
 | 143 |  [ristretto](https://github.com/dgraph-io/ristretto) | A high performance memory-bound Go cache | dgraph-io | 7020 |
-| 144 |  [loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | grafana | 29608 |
-| 145 |  [OpenDiablo2](https://github.com/OpenDiablo2/OpenDiablo2) | An open source re-implementation of Diablo 2 | OpenDiablo2 | 11114 |
+| 144 |  [loki](https://github.com/grafana/loki) | Like Prometheus, but for logs. | grafana | 29616 |
+| 145 |  [OpenDiablo2](https://github.com/OpenDiablo2/OpenDiablo2) | An open source re-implementation of Diablo 2 | OpenDiablo2 | 11117 |
 | 146 |  [go-tea](https://github.com/tj/go-tea) | Tea provides an Elm inspired functional framework for interactive command-line programs. | tj | 385 |
 | 147 |  [twirp](https://github.com/twitchtv/twirp) | A simple RPC framework with protobuf service definitions | twitchtv | 7533 |
 | 148 |  [vulcain](https://github.com/dunglas/vulcain) | 🔨 Fast and idiomatic client-driven REST APIs. | dunglas | 3594 |
 | 149 |  [jsonquery](https://github.com/antchfx/jsonquery) | JSON xpath query for Go. Golang XPath query for JSON query. | antchfx | 276 |
-| 150 |  [pulumi](https://github.com/pulumi/pulumi) | Pulumi - Infrastructure as Code in any programming language 🚀 | pulumi | 26009 |
-| 151 |  [minikube](https://github.com/kubernetes/minikube) | Run Kubernetes locally | kubernetes | 32306 |
-| 152 |  [kind](https://github.com/kubernetes-sigs/kind) | Kubernetes IN Docker - local clusters for testing Kubernetes | kubernetes-sigs | 15697 |
-| 153 |  [shiori](https://github.com/go-shiori/shiori) | Simple bookmark manager built with Go | go-shiori | 11894 |
+| 150 |  [pulumi](https://github.com/pulumi/pulumi) | Pulumi - Infrastructure as Code in any programming language 🚀 | pulumi | 26014 |
+| 151 |  [minikube](https://github.com/kubernetes/minikube) | Run Kubernetes locally | kubernetes | 32309 |
+| 152 |  [kind](https://github.com/kubernetes-sigs/kind) | Kubernetes IN Docker - local clusters for testing Kubernetes | kubernetes-sigs | 15701 |
+| 153 |  [shiori](https://github.com/go-shiori/shiori) | Simple bookmark manager built with Go | go-shiori | 11895 |
 | 154 |  [prose](https://github.com/jdkato/prose) | :book: A Golang library for text processing, including tokenization, part-of-speech tagging, and named-entity extraction. | jdkato | 3102 |
 | 155 |  [olric](https://github.com/olric-data/olric) | Distributed, in-memory key/value store and cache. It can be used as an embedded Go library and a language-independent service. | olric-data | 3507 |
 | 156 |  [go-systemd](https://github.com/coreos/go-systemd) | Go bindings to systemd socket activation, journal, D-Bus, and unit files | coreos | 2725 |
 | 157 |  [yaegi](https://github.com/traefik/yaegi) | Yaegi is Another Elegant Go Interpreter | traefik | 8512 |
 | 158 |  [go-patterns](https://github.com/bvwells/go-patterns) | Design patterns for the Go programming language | bvwells | 627 |
-| 159 |  [slim](https://github.com/openacid/slim) | Surprisingly space efficient trie in Golang(11 bits/key; 100 ns/get). | openacid | 1932 |
-| 160 |  [tidb](https://github.com/pingcap/tidb) | TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling. | pingcap | 40841 |
-| 161 |  [lazydocker](https://github.com/jesseduffield/lazydocker) | The lazier way to manage everything docker | jesseduffield | 53618 |
+| 159 |  [slim](https://github.com/openacid/slim) | Surprisingly space efficient trie in Golang(11 bits/key; 100 ns/get). | openacid | 1934 |
+| 160 |  [tidb](https://github.com/pingcap/tidb) | TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling. | pingcap | 40843 |
+| 161 |  [lazydocker](https://github.com/jesseduffield/lazydocker) | The lazier way to manage everything docker | jesseduffield | 53624 |
 | 162 |  [bombardier](https://github.com/codesenberg/bombardier) | Fast cross-platform HTTP benchmarking tool written in Go | codesenberg | 6861 |
-| 163 |  [clickhouse-go](https://github.com/ClickHouse/clickhouse-go) | Golang driver for ClickHouse | ClickHouse | 3365 |
+| 163 |  [clickhouse-go](https://github.com/ClickHouse/clickhouse-go) | Golang driver for ClickHouse | ClickHouse | 3366 |
 | 164 |  [unioffice](https://github.com/unidoc/unioffice) | Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents | unidoc | 4950 |
-| 165 |  [tview](https://github.com/rivo/tview) | Terminal UI library with rich, interactive widgets — written in Golang | rivo | 14184 |
+| 165 |  [tview](https://github.com/rivo/tview) | Terminal UI library with rich, interactive widgets — written in Golang | rivo | 14186 |
 | 166 |  [errors](https://github.com/pkg/errors) | Simple error handling primitives | pkg | 8260 |
-| 167 |  [trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more | aquasecurity | 40479 |
+| 167 |  [trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more | aquasecurity | 40789 |
 | 168 |  [resgate](https://github.com/resgateio/resgate) | A Realtime API Gateway used with NATS to build REST, real time, and RPC APIs, where all your clients are synchronized seamlessly. | resgateio | 739 |
 | 169 |  [dque](https://github.com/joncrlsn/dque) | dque is a fast, embedded, durable queue for Go | joncrlsn | 792 |
 | 170 |  [failpoint](https://github.com/pingcap/failpoint) | An implementation of failpoints for Golang. | pingcap | 900 |
 | 171 |  [is](https://github.com/matryer/is) | Professional lightweight testing mini-framework for Go. | matryer | 1982 |
-| 172 |  [sqlboiler](https://github.com/aarondl/sqlboiler) | Generate a Go ORM tailored to your database schema. | aarondl | 6973 |
+| 172 |  [sqlboiler](https://github.com/aarondl/sqlboiler) | Generate a Go ORM tailored to your database schema. | aarondl | 6974 |
 | 173 |  [jingo](https://github.com/bet365/jingo) | This package provides the ability to encode golang structs to a buffer as JSON very quickly. | bet365 | 732 |
 | 174 |  [heimdall](https://github.com/gojek/heimdall) | An enhanced HTTP client for Go | gojek | 2775 |
 | 175 |  [jennifer](https://github.com/dave/jennifer) | Jennifer is a code generator for Go | dave | 3642 |
-| 176 |  [yay](https://github.com/Jguer/yay) | Yet another Yogurt - An AUR Helper written in Go | Jguer | 13876 |
-| 177 |  [rclone](https://github.com/rclone/rclone) | &#34;rsync for cloud storage&#34; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | rclone | 61735 |
+| 176 |  [yay](https://github.com/Jguer/yay) | Yet another Yogurt - An AUR Helper written in Go | Jguer | 13878 |
+| 177 |  [rclone](https://github.com/rclone/rclone) | &#34;rsync for cloud storage&#34; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | rclone | 61757 |
 | 178 |  [go-flutter](https://github.com/go-flutter-desktop/go-flutter) | Flutter on Windows, MacOS and Linux - based on Flutter Embedding, Go and GLFW. | go-flutter-desktop | 5929 |
 | 179 |  [limiter](https://github.com/ulule/limiter) | Dead simple rate limit middleware for Go. | ulule | 2343 |
-| 180 |  [server](https://github.com/gotify/server) | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui) | gotify | 16559 |
+| 180 |  [server](https://github.com/gotify/server) | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui) | gotify | 16562 |
 | 181 |  [1m-go-websockets](https://github.com/eranyanay/1m-go-websockets) | handling 1M websockets connections in Go | eranyanay | 5991 |
 | 182 |  [mockery](https://github.com/vektra/mockery) | A mock code autogenerator for Go | vektra | 7185 |
 | 183 |  [go-clean-arch](https://github.com/bxcodec/go-clean-arch) | Go (Golang) Clean Architecture based on Reading Uncle Bob&#39;s Clean Architecture | bxcodec | 10185 |
 | 184 |  [ws](https://github.com/gobwas/ws) | A tiny WebSocket library for Go. | gobwas | 6495 |
 | 185 |  [sse](https://github.com/manucorporat/sse) | Server-Sent Events implementation in Go. Used by the Gin Framework. | manucorporat | 282 |
 | 186 |  [koding](https://github.com/koding/koding) | The Simplest Way to Manage Your Entire Dev Infrastructure! | koding | 2173 |
-| 187 |  [task](https://github.com/go-task/task) | A fast, cross-platform build tool inspired by Make, designed for modern workflows. | go-task | 16476 |
+| 187 |  [task](https://github.com/go-task/task) | A fast, cross-platform build tool inspired by Make, designed for modern workflows. | go-task | 16480 |
 | 188 |  [squirrel](https://github.com/Masterminds/squirrel) | Fluent SQL generation for golang | Masterminds | 7986 |
-| 189 |  [atlantis](https://github.com/runatlantis/atlantis) | Terraform Pull Request Automation | runatlantis | 9401 |
+| 189 |  [atlantis](https://github.com/runatlantis/atlantis) | Terraform Pull Request Automation | runatlantis | 9403 |
 | 190 |  [go-callvis](https://github.com/ondrajz/go-callvis) | Visualize call graph of a Go program using Graphviz | ondrajz | 6527 |
 | 191 |  [appdash](https://github.com/sourcegraph/appdash) | Application tracing system for Go, based on Google&#39;s Dapper. | sourcegraph | 1704 |
 | 192 |  [gomacro](https://github.com/cosmos72/gomacro) | Interactive Go interpreter and debugger with REPL, Eval, generics and Lisp-like macros | cosmos72 | 2303 |
 | 193 |  [git-chglog](https://github.com/git-chglog/git-chglog) | [DEPRECATED] CHANGELOG generator implemented in Go (Golang) -&amp;gt; Use now the actively maintained git-cliff | git-chglog | 2856 |
-| 194 |  [chezmoi](https://github.com/twpayne/chezmoi) | Manage your dotfiles across multiple diverse machines, securely. | twpayne | 22593 |
+| 194 |  [chezmoi](https://github.com/twpayne/chezmoi) | Manage your dotfiles across multiple diverse machines, securely. | twpayne | 22607 |
 | 195 |  [go-cty](https://github.com/zclconf/go-cty) | A type system for dynamic values in Go applications | zclconf | 407 |
 | 196 |  [yj](https://github.com/sclevine/yj) | CLI - Convert between YAML, TOML, JSON, and HCL. Preserves map order. | sclevine | 1058 |
 | 197 |  [athens](https://github.com/gomods/athens) | A Go module datastore and proxy | gomods | 4840 |
@@ -1267,20 +1267,20 @@
 | 199 |  [sqler](https://github.com/alash3al/sqler) | write APIs using direct SQL queries with no hassle, let&#39;s rethink about SQL | alash3al | 2065 |
 | 200 |  [gleam](https://github.com/chrislusf/gleam) | Fast, efficient, and scalable distributed map/reduce system, DAG execution, in memory or on disk, written in pure Go, runs standalone or distributedly. | chrislusf | 3570 |
 | 201 |  [dragonboat](https://github.com/lni/dragonboat) | A feature complete and high performance multi-group Raft library in Go. | lni | 5329 |
-| 202 |  [tilt](https://github.com/tilt-dev/tilt) | Define your dev environment as code. For microservice apps on Kubernetes. | tilt-dev | 10167 |
-| 203 |  [fyne](https://github.com/fyne-io/fyne) | Cross platform GUI toolkit in Go inspired by Material Design | fyne-io | 28918 |
+| 202 |  [tilt](https://github.com/tilt-dev/tilt) | Define your dev environment as code. For microservice apps on Kubernetes. | tilt-dev | 10168 |
+| 203 |  [fyne](https://github.com/fyne-io/fyne) | Cross platform GUI toolkit in Go inspired by Material Design | fyne-io | 28920 |
 | 204 |  [faktory](https://github.com/contribsys/faktory) | Language-agnostic persistent background job server | contribsys | 6156 |
 | 205 |  [krakend-ce](https://github.com/krakend/krakend-ce) | KrakenD Community Edition: High-performance, stateless, declarative, API Gateway written in Go. | krakend | 2715 |
 | 206 |  [krakend-examples](https://github.com/devopsfaith/krakend-examples) | Collection of examples for the KrakenD framework | devopsfaith | 73 |
-| 207 |  [excelize](https://github.com/qax-os/excelize) | Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets | qax-os | 21187 |
+| 207 |  [excelize](https://github.com/qax-os/excelize) | Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets | qax-os | 21189 |
 | 208 |  [gohack](https://github.com/rogpeppe/gohack) | Make temporary edits to your Go module dependencies | rogpeppe | 913 |
 | 209 |  [goreplay](https://github.com/probelabs/goreplay) | GoReplay is an open-source tool for capturing and replaying live HTTP traffic into a test environment in order to continuously test your system with real data. It can be used to increase confidence in code deployments, configuration changes and infrastructure changes. | probelabs | 19347 |
-| 210 |  [cockroach](https://github.com/cockroachdb/cockroach) | CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement. | cockroachdb | 32674 |
+| 210 |  [cockroach](https://github.com/cockroachdb/cockroach) | CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement. | cockroachdb | 32675 |
 | 211 |  [go-pry](https://github.com/d4l3k/go-pry) | An interactive REPL for Go that allows you to drop into your code at any point. | d4l3k | 2999 |
 | 212 |  [exp-httpclient](https://github.com/bradfitz/exp-httpclient) | experimental new HTTP client API for #golang (WIP) | bradfitz | 582 |
-| 213 |  [gotenberg](https://github.com/gotenberg/gotenberg) | A developer-friendly API for converting many document formats into PDF files, and more! | gotenberg | 13802 |
-| 214 |  [mobile](https://github.com/golang/mobile) | [mirror] Go on Mobile | golang | 6235 |
-| 215 |  [crossplane](https://github.com/crossplane/crossplane) | The Cloud Native Control Plane | crossplane | 12325 |
+| 213 |  [gotenberg](https://github.com/gotenberg/gotenberg) | A developer-friendly API for converting many document formats into PDF files, and more! | gotenberg | 13809 |
+| 214 |  [mobile](https://github.com/golang/mobile) | [mirror] Go on Mobile | golang | 6234 |
+| 215 |  [crossplane](https://github.com/crossplane/crossplane) | The Cloud Native Control Plane | crossplane | 12328 |
 | 216 |  [ethr](https://github.com/microsoft/ethr) | Ethr is a Comprehensive Network Measurement Tool for TCP, UDP &amp; ICMP. | microsoft | 5873 |
 | 217 |  [walk](https://github.com/lxn/walk) | A Windows GUI toolkit for the Go Programming Language | lxn | 7098 |
 | 218 |  [veneur](https://github.com/stripe/veneur) | A distributed, fault-tolerant pipeline for observability data | stripe | 1739 |
@@ -1288,47 +1288,47 @@
 | 220 |  [golua](https://github.com/Azure/golua) | A Lua 5.3 engine implemented in Go | Azure | 1816 |
 | 221 |  [dataframe-go](https://github.com/rocketlaunchr/dataframe-go) | DataFrames for Go: For statistics, machine-learning, and data manipulation/exploration | rocketlaunchr | 1293 |
 | 222 |  [gota](https://github.com/go-gota/gota) | Gota: DataFrames and data wrangling in Go (Golang) | go-gota | 3258 |
-| 223 |  [gjson](https://github.com/tidwall/gjson) | Get JSON values quickly - JSON parser for Go | tidwall | 15584 |
+| 223 |  [gjson](https://github.com/tidwall/gjson) | Get JSON values quickly - JSON parser for Go | tidwall | 15581 |
 | 224 |  [gocity](https://github.com/rodrigo-brito/gocity) | :bar_chart: Code City metaphor for visualizing Go source code in 3D | rodrigo-brito | 1808 |
-| 225 |  [telegraf](https://github.com/influxdata/telegraf) | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. | influxdata | 17958 |
-| 226 |  [gotestsum](https://github.com/gotestyourself/gotestsum) | &#39;go test&#39; runner with output optimized for humans, JUnit XML for CI integration, and a summary of the test results. | gotestyourself | 2750 |
-| 227 |  [dive](https://github.com/wagoodman/dive) | A tool for exploring each layer in a docker image | wagoodman | 54811 |
-| 228 |  [up](https://github.com/akavel/up) | Ultimate Plumber is a tool for writing Linux pipes with instant live preview | akavel | 8857 |
-| 229 |  [direnv](https://github.com/direnv/direnv) | unclutter your .profile | direnv | 15602 |
+| 225 |  [telegraf](https://github.com/influxdata/telegraf) | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. | influxdata | 17962 |
+| 226 |  [gotestsum](https://github.com/gotestyourself/gotestsum) | &#39;go test&#39; runner with output optimized for humans, JUnit XML for CI integration, and a summary of the test results. | gotestyourself | 2752 |
+| 227 |  [dive](https://github.com/wagoodman/dive) | A tool for exploring each layer in a docker image | wagoodman | 54813 |
+| 228 |  [up](https://github.com/akavel/up) | Ultimate Plumber is a tool for writing Linux pipes with instant live preview | akavel | 8856 |
+| 229 |  [direnv](https://github.com/direnv/direnv) | unclutter your .profile | direnv | 15608 |
 | 230 |  [dst](https://github.com/dave/dst) | Decorated Syntax Tree - manipulate Go source with perfect fidelity. | dave | 1453 |
-| 231 |  [chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Netflix | 17322 |
+| 231 |  [chaosmonkey](https://github.com/Netflix/chaosmonkey) | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. | Netflix | 17321 |
 | 232 |  [tableflip](https://github.com/cloudflare/tableflip) | Graceful process restarts in Go | cloudflare | 3229 |
-| 233 |  [ferret](https://github.com/MontFerret/ferret) | Declarative data automation language and Go runtime for structured extraction workflows. | MontFerret | 6024 |
+| 233 |  [ferret](https://github.com/MontFerret/ferret) | Declarative data automation language and Go runtime for structured extraction workflows. | MontFerret | 6025 |
 | 234 |  [genesis](https://github.com/benbjohnson/genesis) | A simple tool for embedding assets in a Go binary. | benbjohnson | 295 |
 | 235 |  [decimal](https://github.com/shopspring/decimal) | Arbitrary-precision fixed-point decimal numbers in Go | shopspring | 7543 |
 | 236 |  [go-is-not-good](https://github.com/ksimka/go-is-not-good) | A curated list of articles complaining that go (golang) isn&#39;t good enough | ksimka | 3828 |
 | 237 |  [gotty](https://github.com/yudai/gotty) | Share your terminal as a web application | yudai | 19554 |
 | 238 |  [life](https://github.com/perlin-network/life) | A secure WebAssembly VM catered for decentralized applications. | perlin-network | 1692 |
-| 239 |  [Go](https://github.com/TheAlgorithms/Go) | Algorithms and Data Structures implemented in Go for beginners, following best practices. | TheAlgorithms | 18301 |
-| 240 |  [lazygit](https://github.com/jesseduffield/lazygit) | simple terminal UI for git commands | jesseduffield | 84475 |
-| 241 |  [robotgo](https://github.com/go-vgo/robotgo) | RobotGo, Go Native cross-platform RPA, GUI automation, Auto test and Computer use  @vcaesar | go-vgo | 10918 |
+| 239 |  [Go](https://github.com/TheAlgorithms/Go) | Algorithms and Data Structures implemented in Go for beginners, following best practices. | TheAlgorithms | 18304 |
+| 240 |  [lazygit](https://github.com/jesseduffield/lazygit) | simple terminal UI for git commands | jesseduffield | 84505 |
+| 241 |  [robotgo](https://github.com/go-vgo/robotgo) | RobotGo, Go Native cross-platform RPA, GUI automation, Auto test and Computer use  @vcaesar | go-vgo | 10921 |
 | 242 |  [mmake](https://github.com/tj/mmake) | Modern Make | tj | 1736 |
-| 243 |  [advanced-go-programming-book](https://github.com/chai2010/advanced-go-programming-book) | :books: 《Go语言高级编程》开源图书，涵盖CGO、Go汇编语言、RPC实现、Protobuf插件实现、Web框架实现、分布式系统等高阶主题(完稿) | chai2010 | 20080 |
+| 243 |  [advanced-go-programming-book](https://github.com/chai2010/advanced-go-programming-book) | :books: 《Go语言高级编程》开源图书，涵盖CGO、Go汇编语言、RPC实现、Protobuf插件实现、Web框架实现、分布式系统等高阶主题(完稿) | chai2010 | 20079 |
 | 244 |  [atomic](https://github.com/uber-go/atomic) | Wrapper types for sync/atomic which enforce atomic access | uber-go | 1456 |
-| 245 |  [gobot](https://github.com/hybridgroup/gobot) | Golang framework for robotics, drones, and the Internet of Things (IoT) | hybridgroup | 9508 |
+| 245 |  [gobot](https://github.com/hybridgroup/gobot) | Golang framework for robotics, drones, and the Internet of Things (IoT) | hybridgroup | 9510 |
 | 246 |  [overmind](https://github.com/DarthSim/overmind) | Process manager for Procfile-based applications and tmux | DarthSim | 3773 |
-| 247 |  [asdf](https://github.com/asdf-vm/asdf) | Extendable version manager with support for Ruby, Node.js, Elixir, Erlang &amp; more | asdf-vm | 25643 |
+| 247 |  [asdf](https://github.com/asdf-vm/asdf) | Extendable version manager with support for Ruby, Node.js, Elixir, Erlang &amp; more | asdf-vm | 25646 |
 | 248 |  [goreman](https://github.com/mattn/goreman) | foreman clone written in go language | mattn | 2654 |
-| 249 |  [the-way-to-go_ZH_CN](https://github.com/unknwon/the-way-to-go_ZH_CN) | 《The Way to Go》中文译本，中文正式名《Go 入门指南》 | unknwon | 34973 |
-| 250 |  [harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. | goharbor | 30209 |
-| 251 |  [graphql](https://github.com/graphql-go/graphql) | An implementation of GraphQL for Go / Golang | graphql-go | 10138 |
+| 249 |  [the-way-to-go_ZH_CN](https://github.com/unknwon/the-way-to-go_ZH_CN) | 《The Way to Go》中文译本，中文正式名《Go 入门指南》 | unknwon | 34972 |
+| 250 |  [harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing. | goharbor | 30215 |
+| 251 |  [graphql](https://github.com/graphql-go/graphql) | An implementation of GraphQL for Go / Golang | graphql-go | 10137 |
 | 252 |  [pprof](https://github.com/google/pprof) | pprof is a tool for visualization and analysis of profiling data | google | 9343 |
 | 253 |  [chi](https://github.com/go-chi/chi) | lightweight, idiomatic and composable router for building Go HTTP services | go-chi | 23289 |
 | 254 |  [richgo](https://github.com/kyoh86/richgo) | Enrich `go test` outputs with text decorations. | kyoh86 | 856 |
 | 255 |  [go-chart](https://github.com/wcharczuk/go-chart) | go chart is a basic charting library in go. | wcharczuk | 3993 |
-| 256 |  [delve](https://github.com/go-delve/delve) | Delve is a debugger for the Go programming language. | go-delve | 24997 |
+| 256 |  [delve](https://github.com/go-delve/delve) | Delve is a debugger for the Go programming language. | go-delve | 24998 |
 | 257 |  [workshop](https://github.com/gravitational/workshop) | Docker, Kubernetes and Gravity Trainings by Gravitational | gravitational | 2030 |
-| 258 |  [grafana](https://github.com/grafana/grafana) | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. | grafana | 78571 |
+| 258 |  [grafana](https://github.com/grafana/grafana) | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. | grafana | 78595 |
 | 259 |  [gods](https://github.com/emirpasic/gods) | GoDS (Go Data Structures) - Sets, Lists, Stacks, Maps, Trees, Queues, and much more | emirpasic | 17450 |
 | 260 |  [go-datastructures](https://github.com/Workiva/go-datastructures) | A collection of useful, performant, and threadsafe Go datastructures. | Workiva | 7980 |
-| 261 |  [viper](https://github.com/spf13/viper) | Go configuration with fangs | spf13 | 30613 |
-| 262 |  [awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries and software | avelino | 199965 |
-| 263 |  [netdata](https://github.com/netdata/netdata) | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations | netdata | 81931 |
+| 261 |  [viper](https://github.com/spf13/viper) | Go configuration with fangs | spf13 | 30612 |
+| 262 |  [awesome-go](https://github.com/avelino/awesome-go) | A curated list of awesome Go frameworks, libraries and software | avelino | 200126 |
+| 263 |  [netdata](https://github.com/netdata/netdata) | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations | netdata | 81942 |
 | 264 |  [docker_practice](https://github.com/yeasy/docker_practice) | 容器领域开山之作，从入门到实战，全网破亿次阅读。\| Docker Practice, the first book to introduce container techniques, with real devops practices. Over 100 Million&#39;s reads! | yeasy | 26433 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1336,40 +1336,40 @@
 ## HTML
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [extensions](https://github.com/keiyoushi/extensions) | Extension repository for Mihon and variants | keiyoushi | 15854 |
+| 1 |  [extensions](https://github.com/keiyoushi/extensions) | Extension repository for Mihon and variants | keiyoushi | 15862 |
 | 2 |  [SummaryOfLoanSuspension](https://github.com/WeNeedHome/SummaryOfLoanSuspension) | 全国各省市停贷通知汇总 | WeNeedHome | 20286 |
-| 3 |  [ToolJet](https://github.com/ToolJet/ToolJet) | Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀 | ToolJet | 41390 |
+| 3 |  [ToolJet](https://github.com/ToolJet/ToolJet) | Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀 | ToolJet | 41394 |
 | 4 |  [school-of-sre](https://github.com/linkedin/school-of-sre) | At LinkedIn, we are using this curriculum for onboarding our entry-level talents into the SRE role. | linkedin | 8164 |
 | 5 |  [simply-jekyll](https://github.com/raghudotcc/simply-jekyll) | A simple yet highly functional jekyll theme with backlinks, wiki-style links, context menu, page preview, sidenote etc | raghudotcc | 208 |
 | 6 |  [david-ai](https://github.com/creativetimofficial/david-ai) | David AI is a free and open-source collection of customizable, production-ready UI components built with Tailwind CSS. | creativetimofficial | 6088 |
-| 7 |  [perfect-edition](https://github.com/robinsloan/perfect-edition) | A lightweight, responsive web e-book template | robinsloan | 1504 |
+| 7 |  [perfect-edition](https://github.com/robinsloan/perfect-edition) | A lightweight, responsive web e-book template | robinsloan | 1503 |
 | 8 |  [kit](https://github.com/HugoBlox/kit) | 🧱 Describe your site, AI builds it, you own it as Markdown. Snap together Tailwind blocks like Lego — landing pages, blogs, portfolios, docs &amp; more. No AI slop. Free to deploy anywhere 👇 | HugoBlox | 9823 |
 | 9 |  [ai-edu](https://github.com/microsoft/ai-edu) | AI education materials for Chinese students, teachers and IT professionals. | microsoft | 14152 |
 | 10 |  [PMLDC](https://github.com/cmeiklejohn/PMLDC) | Programming Models and Languages for Distributed Computation | cmeiklejohn | 241 |
 | 11 |  [bulmaswatch](https://github.com/jenil/bulmaswatch) | Themes for Bulma | jenil | 1640 |
-| 12 |  [minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) | :triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio. | mmistakes | 13616 |
+| 12 |  [minimal-mistakes](https://github.com/mmistakes/minimal-mistakes) | :triangular_ruler: Jekyll theme for building a personal site, blog, project documentation, or portfolio. | mmistakes | 13617 |
 | 13 |  [solid](https://github.com/solid/solid) | Solid - Re-decentralizing the web (project directory) | solid | 8075 |
-| 14 |  [klipse](https://github.com/viebel/klipse) | Klipse is a JavaScript plugin for embedding interactive code snippets in tech blogs. | viebel | 3127 |
+| 14 |  [klipse](https://github.com/viebel/klipse) | Klipse is a JavaScript plugin for embedding interactive code snippets in tech blogs. | viebel | 3126 |
 | 15 |  [ocap-demo](https://github.com/morrxy/ocap-demo) |  | morrxy | 1 |
 | 16 |  [minimo](https://github.com/MunifTanjim/minimo) | Minimo - Minimalist theme for Hugo | MunifTanjim | 548 |
-| 17 |  [computer-science](https://github.com/ossu/computer-science) | 🎓 Path to a free self-taught education in Computer Science! | ossu | 213613 |
+| 17 |  [computer-science](https://github.com/ossu/computer-science) | 🎓 Path to a free self-taught education in Computer Science! | ossu | 213672 |
 | 18 |  [jaxon](https://github.com/boudra/jaxon) | Streaming JSON parser for Elixir | boudra | 207 |
 | 19 |  [Awesome-Linux-Software](https://github.com/luong-komorebi/Awesome-Linux-Software) | 🐧 A list of awesome Linux softwares | luong-komorebi | 25690 |
-| 20 |  [SubtlePatterns](https://github.com/atlemo/SubtlePatterns) | All the patterns | atlemo | 4813 |
+| 20 |  [SubtlePatterns](https://github.com/atlemo/SubtlePatterns) | All the patterns | atlemo | 4812 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Haskell
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [fossa-cli](https://github.com/fossas/fossa-cli) | Fast, portable and reliable dependency analysis for any codebase.  Supports license &amp; vulnerability scanning for large monoliths.  Language-agnostic; integrates with 20+ build systems. | fossas | 1536 |
-| 2 |  [hadolint](https://github.com/hadolint/hadolint) | Dockerfile linter, validate inline bash, written in Haskell | hadolint | 12579 |
+| 1 |  [fossa-cli](https://github.com/fossas/fossa-cli) | Fast, portable and reliable dependency analysis for any codebase.  Supports license &amp; vulnerability scanning for large monoliths.  Language-agnostic; integrates with 20+ build systems. | fossas | 1537 |
+| 2 |  [hadolint](https://github.com/hadolint/hadolint) | Dockerfile linter, validate inline bash, written in Haskell | hadolint | 12581 |
 | 3 |  [emanote](https://github.com/srid/emanote) | Emanate a structured view of your plain-text notes | srid | 968 |
 | 4 |  [miso](https://github.com/dmjio/miso) | :ramen: A tasty Haskell web and mobile framework | dmjio | 2454 |
 | 5 |  [reflex-dom](https://github.com/reflex-frp/reflex-dom) | Web applications without callbacks or side-effects. Reflex-DOM brings the power of functional reactive programming (FRP) to the web. Build HTML and other Document Object Model (DOM) data with a pure functional interface. | reflex-frp | 376 |
-| 6 |  [izuna](https://github.com/matsumonkie/izuna) | Show Haskell type annotations when doing code review on Github | matsumonkie | 141 |
-| 7 |  [esqueleto](https://github.com/bitemyapp/esqueleto) | New home of Esqueleto, please file issues so we can get things caught up! | bitemyapp | 402 |
-| 8 |  [servant](https://github.com/haskell-servant/servant) | Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more! | haskell-servant | 1973 |
+| 6 |  [izuna](https://github.com/matsumonkie/izuna) | Show Haskell type annotations when doing code review on Github | matsumonkie | 140 |
+| 7 |  [esqueleto](https://github.com/bitemyapp/esqueleto) | New home of Esqueleto, please file issues so we can get things caught up! | bitemyapp | 403 |
+| 8 |  [servant](https://github.com/haskell-servant/servant) | Servant is a Haskell DSL for describing, serving, querying, mocking, documenting web applications and more! | haskell-servant | 1974 |
 | 9 |  [yesod](https://github.com/yesodweb/yesod) | A RESTful Haskell web framework built on WAI. | yesodweb | 2730 |
 | 10 |  [obelisk](https://github.com/obsidiansystems/obelisk) | Functional reactive web and mobile applications, with batteries included. | obsidiansystems | 1037 |
 | 11 |  [reflex](https://github.com/reflex-frp/reflex) | Interactive programs without callbacks or side-effects. Functional Reactive Programming (FRP) uses composable events and time-varying values to describe interactive systems as pure functions. Just like other pure functional code, functional reactive code is easier to get right on the first try, maintain, and reuse. | reflex-frp | 1117 |
@@ -1388,7 +1388,7 @@
 | 24 |  [gitit](https://github.com/jgm/gitit) | A wiki using HAppS, pandoc, and git | jgm | 2282 |
 | 25 |  [deli](https://github.com/github/deli) |  | github | 168 |
 | 26 |  [stylish-haskell](https://github.com/haskell/stylish-haskell) | Haskell code prettifier | haskell | 1026 |
-| 27 |  [brick](https://github.com/jtdaugherty/brick) | A declarative Unix terminal UI library written in Haskell | jtdaugherty | 1746 |
+| 27 |  [brick](https://github.com/jtdaugherty/brick) | A declarative Unix terminal UI library written in Haskell | jtdaugherty | 1747 |
 | 28 |  [taskell](https://github.com/smallhadroncollider/taskell) | Command-line Kanban board/task manager with support for Trello boards and GitHub projects | smallhadroncollider | 1779 |
 | 29 |  [cmt](https://github.com/smallhadroncollider/cmt) | Write consistent git commit messages based on a custom template | smallhadroncollider | 190 |
 | 30 |  [winter](https://github.com/dfinity-side-projects/winter) | Haskell port of the WebAssembly OCaml reference interpreter | dfinity-side-projects | 45 |
@@ -1404,8 +1404,8 @@
 | 40 |  [elm-beam](https://github.com/kofigumbs/elm-beam) | Exploring Elm on the Erlang VM | kofigumbs | 153 |
 | 41 |  [komposition](https://github.com/owickstrom/komposition) | The video editor built for screencasters | owickstrom | 430 |
 | 42 |  [duckling](https://github.com/meta/duckling) | Language, engine, and tooling for expressing, testing, and evaluating composable language rules on input strings. | meta | 4330 |
-| 43 |  [shellcheck](https://github.com/koalaman/shellcheck) | ShellCheck, a static analysis tool for shell scripts | koalaman | 40472 |
-| 44 |  [postgrest](https://github.com/PostgREST/postgrest) | REST API for any Postgres database | PostgREST | 27793 |
+| 43 |  [shellcheck](https://github.com/koalaman/shellcheck) | ShellCheck, a static analysis tool for shell scripts | koalaman | 40478 |
+| 44 |  [postgrest](https://github.com/PostgREST/postgrest) | REST API for any Postgres database | PostgREST | 27795 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1413,7 +1413,7 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [heaps](https://github.com/HeapsIO/heaps) | Heaps : Haxe Game Framework | HeapsIO | 3515 |
-| 2 |  [ldtk](https://github.com/deepnight/ldtk) | Modern, lightweight and efficient 2D level editor | deepnight | 5184 |
+| 2 |  [ldtk](https://github.com/deepnight/ldtk) | Modern, lightweight and efficient 2D level editor | deepnight | 5189 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1422,16 +1422,16 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [smile](https://github.com/haifengl/smile) | Statistical Machine Intelligence &amp; Learning Engine | haifengl | 6446 |
 | 2 |  [flink-tutorials](https://github.com/cloudera/flink-tutorials) |  | cloudera | 203 |
-| 3 |  [pulsar](https://github.com/apache/pulsar) | Apache Pulsar - distributed pub-sub messaging system | apache | 15389 |
-| 4 |  [Strata](https://github.com/tradingtechnologies/Strata) | Open source analytics and market risk library from OpenGamma | tradingtechnologies | 1016 |
-| 5 |  [debezium](https://github.com/debezium/debezium) | Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues. | debezium | 13441 |
-| 6 |  [smallrye-reactive-messaging](https://github.com/smallrye/smallrye-reactive-messaging) | SmallRye Reactive Messaging | smallrye | 282 |
+| 3 |  [pulsar](https://github.com/apache/pulsar) | Apache Pulsar - distributed pub-sub messaging system | apache | 15391 |
+| 4 |  [Strata](https://github.com/tradingtechnologies/Strata) | Open source analytics and market risk library from OpenGamma | tradingtechnologies | 1017 |
+| 5 |  [debezium](https://github.com/debezium/debezium) | Change data capture for a variety of databases. Please log issues at https://github.com/debezium/dbz/issues. | debezium | 13443 |
+| 6 |  [smallrye-reactive-messaging](https://github.com/smallrye/smallrye-reactive-messaging) | SmallRye Reactive Messaging | smallrye | 283 |
 | 7 |  [zeppelin](https://github.com/apache/zeppelin) | Web-based notebook that enables data-driven, interactive data analytics and collaborative documents with SQL, Scala and more. | apache | 6676 |
 | 8 |  [incubator-kie-optaplanner](https://github.com/apache/incubator-kie-optaplanner) | OplaPlanner has moved to https://github.com/apache/incubator-kie-drools. This repository is archived. OptaPlanner is an AI constraint solver in Java to optimize the vehicle routing problem, employee rostering, task assignment, maintenance scheduling, conference scheduling and other planning problems. | apache | 3511 |
-| 9 |  [flink](https://github.com/apache/flink) | Apache Flink | apache | 26525 |
+| 9 |  [flink](https://github.com/apache/flink) | Apache Flink | apache | 26527 |
 | 10 |  [graal](https://github.com/oracle/graal) | GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resources 🚀 | oracle | 21775 |
 | 11 |  [graylog2-server](https://github.com/Graylog2/graylog2-server) | Free and open log management | Graylog2 | 8196 |
-| 12 |  [LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com） | MisterBooo | 76712 |
+| 12 |  [LeetCodeAnimation](https://github.com/MisterBooo/LeetCodeAnimation) | Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步/回看/变速/语音讲解在 algomooc.com） | MisterBooo | 76715 |
 | 13 |  [zipkin](https://github.com/openzipkin/zipkin) | Zipkin is a distributed tracing system | openzipkin | 17476 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1439,29 +1439,29 @@
 ## JavaScript
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [get-shit-done](https://github.com/gsd-build/get-shit-done) | A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES. | gsd-build | 64034 |
-| 2 |  [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) | The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。 | chinese-poetry | 54764 |
+| 1 |  [get-shit-done](https://github.com/gsd-build/get-shit-done) | A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES. | gsd-build | 64029 |
+| 2 |  [chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) | The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。 | chinese-poetry | 54811 |
 | 3 |  [lotusdocs](https://github.com/colinwilson/lotusdocs) | 📖 A free, lightweight, modern documentation theme for Hugo | colinwilson | 700 |
 | 4 |  [ZSXQ-AI-Explainer](https://github.com/shijianzhiwai/ZSXQ-AI-Explainer) | 知识星球AI解释器 | shijianzhiwai | 8 |
 | 5 |  [bruno](https://github.com/usebruno/bruno) | Opensource IDE For Exploring and Testing API&#39;s (lightweight alternative to Postman/Insomnia) | usebruno | 48899 |
 | 6 |  [parser](https://github.com/postlight/parser) | 📜 Extract meaningful content from the chaos of a web page | postlight | 5781 |
-| 7 |  [pldb](https://github.com/breck7/pldb) | PLDB: a Programming Language DataBase | breck7 | 807 |
-| 8 |  [omni](https://github.com/alyssaxuu/omni) | The all-in-one tool to supercharge your productivity ⌨️ | alyssaxuu | 7908 |
-| 9 |  [Iosevka](https://github.com/be5invis/Iosevka) | Versatile typeface for code, from code. | be5invis | 23548 |
-| 10 |  [Sarasa-Gothic](https://github.com/be5invis/Sarasa-Gothic) | Sarasa Gothic / 更纱黑体 / 更紗黑體 / 更紗ゴシック / 사라사 고딕 | be5invis | 13154 |
+| 7 |  [pldb](https://github.com/breck7/pldb) | PLDB: a Programming Language DataBase | breck7 | 808 |
+| 8 |  [omni](https://github.com/alyssaxuu/omni) | The all-in-one tool to supercharge your productivity ⌨️ | alyssaxuu | 7907 |
+| 9 |  [Iosevka](https://github.com/be5invis/Iosevka) | Versatile typeface for code, from code. | be5invis | 23555 |
+| 10 |  [Sarasa-Gothic](https://github.com/be5invis/Sarasa-Gothic) | Sarasa Gothic / 更纱黑体 / 更紗黑體 / 更紗ゴシック / 사라사 고딕 | be5invis | 13158 |
 | 11 |  [rescript-in-korean](https://github.com/green-labs/rescript-in-korean) | 리스크립트 한국어 판 | green-labs | 106 |
-| 12 |  [Recoil](https://github.com/facebookexperimental/Recoil) | Recoil is an experimental state management library for React apps. It provides several capabilities that are difficult to achieve with React alone, while being compatible with the newest features of React. | facebookexperimental | 19377 |
+| 12 |  [Recoil](https://github.com/facebookexperimental/Recoil) | Recoil is an experimental state management library for React apps. It provides several capabilities that are difficult to achieve with React alone, while being compatible with the newest features of React. | facebookexperimental | 19376 |
 | 13 |  [gokrazy](https://github.com/gokrazy/gokrazy) | turn your Go program(s) into an appliance running on the Raspberry Pi 3, Pi 4, Pi 5, Pi Zero 2 W, or PCs (x86_64 or ARM64)! | gokrazy | 3518 |
 | 14 |  [Move-Camp](https://github.com/NonceGeek/Move-Camp) | Web3.0 Learning Camp | NonceGeek | 136 |
 | 15 |  [tailwindcss-jit-cdn](https://github.com/beyondcode/tailwindcss-jit-cdn) | Tailwind CSS JIT in your browser | beyondcode | 246 |
 | 16 |  [obsidian-annotator](https://github.com/elias-sundqvist/obsidian-annotator) | A plugin for reading and annotating PDFs and EPUBs in obsidian. | elias-sundqvist | 1790 |
-| 17 |  [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) | 24 Lessons, 12 Weeks, Get Started as a Web Developer | microsoft | 97342 |
-| 18 |  [ramda](https://github.com/ramda/ramda) | :ram: Practical functional Javascript | ramda | 24041 |
+| 17 |  [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) | 24 Lessons, 12 Weeks, Get Started as a Web Developer | microsoft | 97345 |
+| 18 |  [ramda](https://github.com/ramda/ramda) | :ram: Practical functional Javascript | ramda | 24042 |
 | 19 |  [kutty](https://github.com/praveenjuge/kutty) | Kutty is a tailwind plugin for building web applications. It has a set of accessible and reusable components that are commonly used in web applications. | praveenjuge | 867 |
 | 20 |  [react-leaflet-markercluster](https://github.com/yuzhva/react-leaflet-markercluster) | React wrapper of the official Leaflet.markercluster for react-leaflet | yuzhva | 329 |
-| 21 |  [chinese-programmer-wrong-pronunciation](https://github.com/shimohq/chinese-programmer-wrong-pronunciation) | 中国程序员容易发音错误的单词 | shimohq | 23383 |
+| 21 |  [chinese-programmer-wrong-pronunciation](https://github.com/shimohq/chinese-programmer-wrong-pronunciation) | 中国程序员容易发音错误的单词 | shimohq | 23384 |
 | 22 |  [setup-beam](https://github.com/erlef/setup-beam) | Set up your BEAM-based GitHub Actions workflow (Erlang, Elixir, Gleam, ...) | erlef | 461 |
-| 23 |  [OmniDB](https://github.com/OmniDB/OmniDB) | Web tool for database management | OmniDB | 3275 |
+| 23 |  [OmniDB](https://github.com/OmniDB/OmniDB) | Web tool for database management | OmniDB | 3274 |
 | 24 |  [web-skills](https://github.com/andreasbm/web-skills) | A visual overview of useful skills to learn as a web developer | andreasbm | 7692 |
 | 25 |  [setup-elixir](https://github.com/actions/setup-elixir) | Set up your GitHub Actions workflow with OTP and Elixir | actions | 157 |
 | 26 |  [axios-hooks](https://github.com/simoneb/axios-hooks) | 🦆 React hooks for axios | simoneb | 1887 |
@@ -1470,49 +1470,49 @@
 | 29 |  [create-release](https://github.com/actions/create-release) | An Action to create releases via the GitHub Release API | actions | 1385 |
 | 30 |  [falcon](https://github.com/plotly/falcon) | Free, open-source SQL client for Windows and Mac 🦅 | plotly | 5088 |
 | 31 |  [matx-react](https://github.com/uilibrary/matx-react) | Matx -Free and open-source  React Material UI  Admin Dashboard Template | uilibrary | 970 |
-| 32 |  [material-ui](https://github.com/mui/material-ui) | Material UI: Comprehensive React component library that implements Google&#39;s Material Design. Free forever. | mui | 99498 |
-| 33 |  [uPlot](https://github.com/leeoniya/uPlot) | 📈 A small, fast chart for time series, lines, areas, ohlc &amp; bars | leeoniya | 10724 |
-| 34 |  [tabler-icons](https://github.com/tabler/tabler-icons) | A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects. | tabler | 23048 |
+| 32 |  [material-ui](https://github.com/mui/material-ui) | Material UI: Comprehensive React component library that implements Google&#39;s Material Design. Free forever. | mui | 99502 |
+| 33 |  [uPlot](https://github.com/leeoniya/uPlot) | 📈 A small, fast chart for time series, lines, areas, ohlc &amp; bars | leeoniya | 10727 |
+| 34 |  [tabler-icons](https://github.com/tabler/tabler-icons) | A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects. | tabler | 23058 |
 | 35 |  [statusfy](https://github.com/juliomrqz/statusfy) | A Marvelous Open Source Status Page System | juliomrqz | 2616 |
 | 36 |  [tailwind-rn](https://github.com/vadimdemedes/tailwind-rn) | 🦎 Use Tailwind CSS in React Native projects | vadimdemedes | 4261 |
-| 37 |  [css.gg](https://github.com/astrit/css.gg) | 700+ Pure CSS, SVG &amp; Figma UI Icons, 6000+ glyphs, patterns, colors and layouts. | astrit | 10058 |
-| 38 |  [heroicons](https://github.com/tailwindlabs/heroicons) | A set of free MIT-licensed high-quality SVG icons for UI development. | tailwindlabs | 23955 |
+| 37 |  [css.gg](https://github.com/astrit/css.gg) | 700+ Pure CSS, SVG &amp; Figma UI Icons, 6000+ glyphs, patterns, colors and layouts. | astrit | 10059 |
+| 38 |  [heroicons](https://github.com/tailwindlabs/heroicons) | A set of free MIT-licensed high-quality SVG icons for UI development. | tailwindlabs | 23959 |
 | 39 |  [flickity](https://github.com/metafizzy/flickity) | :leaves: Touch, responsive, flickable carousels | metafizzy | 7554 |
-| 40 |  [create-issue-branch](https://github.com/robvanderleek/create-issue-branch) | Boost your GitHub workflow 🚀 | robvanderleek | 354 |
+| 40 |  [create-issue-branch](https://github.com/robvanderleek/create-issue-branch) | Boost your GitHub workflow 🚀 | robvanderleek | 355 |
 | 41 |  [book_next](https://github.com/tyrchen/book_next) | wechat docs organized with the new makefile | tyrchen | 120 |
-| 42 |  [decap-cms](https://github.com/decaporg/decap-cms) | A Git-based CMS for static site generators (formerly Netlify CMS) | decaporg | 19513 |
-| 43 |  [dbml](https://github.com/holistics/dbml) | Database Markup Language (DBML), designed to define and document database structures | holistics | 3736 |
-| 44 |  [next.js](https://github.com/vercel/next.js) | The React Framework | vercel | 144051 |
+| 42 |  [decap-cms](https://github.com/decaporg/decap-cms) | A Git-based CMS for static site generators (formerly Netlify CMS) | decaporg | 19514 |
+| 43 |  [dbml](https://github.com/holistics/dbml) | Database Markup Language (DBML), designed to define and document database structures | holistics | 3737 |
+| 44 |  [next.js](https://github.com/vercel/next.js) | The React Framework | vercel | 144071 |
 | 45 |  [razzle](https://github.com/jaredpalmer/razzle) | ✨ Create server-rendered universal JavaScript applications with no configuration | jaredpalmer | 11018 |
-| 46 |  [p5.js](https://github.com/processing/p5.js) | p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 1.x? https://v1.p5js.org | processing | 24544 |
+| 46 |  [p5.js](https://github.com/processing/p5.js) | p5.js is a client-side JS platform that empowers artists, designers, students, and anyone to learn to code and express themselves creatively on the web. It is based on the core principles of Processing. Looking for p5.js 1.x? https://v1.p5js.org | processing | 24549 |
 | 47 |  [draqula](https://github.com/vadimdemedes/draqula) | 🧛 GraphQL client for minimalistic React apps | vadimdemedes | 761 |
 | 48 |  [tongjian](https://github.com/guoxue-study/tongjian) | 资治通鉴易读版 | guoxue-study | 367 |
 | 49 |  [haskell-resources](https://github.com/cohomolo-gy/haskell-resources) | A List of Foundational Haskell Papers | cohomolo-gy | 895 |
 | 50 |  [waka-box](https://github.com/matchai/waka-box) | 📊 Update a pinned gist to contain your weekly WakaTime stats | matchai | 1434 |
-| 51 |  [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) | The best design tools and plugins for everything 👉 | goabstract | 42239 |
+| 51 |  [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) | The best design tools and plugins for everything 👉 | goabstract | 42247 |
 | 52 |  [mostly-adequate-guide-example](https://github.com/morrxy/mostly-adequate-guide-example) |  | morrxy | 1 |
 | 53 |  [emotion](https://github.com/emotion-js/emotion) | 👩‍🎤 CSS-in-JS library designed for high performance style composition | emotion-js | 18040 |
-| 54 |  [react](https://github.com/react/react) | The library for web and native user interfaces. | react | 251439 |
+| 54 |  [react](https://github.com/react/react) | The library for web and native user interfaces. | react | 251475 |
 | 55 |  [algernon](https://github.com/xyproto/algernon) | Small self-contained pure-Go web server with Lua, Teal, Markdown, HTTP/2, QUIC, Redis, TypeScript, npm-less React 19, SQLite, and PostgreSQL support ++ | xyproto | 3031 |
-| 56 |  [cz-cli](https://github.com/commitizen/cz-cli) | The commitizen command line utility. #BlackLivesMatter | commitizen | 17499 |
+| 56 |  [cz-cli](https://github.com/commitizen/cz-cli) | The commitizen command line utility. #BlackLivesMatter | commitizen | 17498 |
 | 57 |  [sanctuary](https://github.com/sanctuary-js/sanctuary) | :see_no_evil: Refuge from unsafe JavaScript | sanctuary-js | 3044 |
-| 58 |  [fantasy-land](https://github.com/fantasyland/fantasy-land) | Specification for interoperability of common algebraic structures in JavaScript | fantasyland | 10243 |
+| 58 |  [fantasy-land](https://github.com/fantasyland/fantasy-land) | Specification for interoperability of common algebraic structures in JavaScript | fantasyland | 10242 |
 | 59 |  [codesandbox-client](https://github.com/codesandbox/codesandbox-client) | An online IDE for rapid web development | codesandbox | 13668 |
-| 60 |  [codelf](https://github.com/unbug/codelf) | A search tool helps dev to solve the naming things problem. | unbug | 14107 |
-| 61 |  [mdx-deck](https://github.com/jxnblk/mdx-deck) | ♠️ React MDX-based presentation decks | jxnblk | 11496 |
+| 60 |  [codelf](https://github.com/unbug/codelf) | A search tool helps dev to solve the naming things problem. | unbug | 14105 |
+| 61 |  [mdx-deck](https://github.com/jxnblk/mdx-deck) | ♠️ React MDX-based presentation decks | jxnblk | 11497 |
 | 62 |  [lint-staged](https://github.com/lint-staged/lint-staged) | 🚫💩 — Run tasks like formatters and linters against files staged in Git | lint-staged | 14767 |
-| 63 |  [edex-ui](https://github.com/GitSquared/edex-ui) | A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support. | GitSquared | 45031 |
-| 64 |  [browsh](https://github.com/browsh-org/browsh) | A fully-modern text-based browser, rendering to TTY and browsers | browsh-org | 19148 |
+| 63 |  [edex-ui](https://github.com/GitSquared/edex-ui) | A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support. | GitSquared | 45032 |
+| 64 |  [browsh](https://github.com/browsh-org/browsh) | A fully-modern text-based browser, rendering to TTY and browsers | browsh-org | 19149 |
 | 65 |  [gatsby](https://github.com/gatsbyjs/gatsby) | React-based framework with performance, scalability, and security built in. | gatsbyjs | 55907 |
-| 66 |  [awesome-vscode](https://github.com/viatsko/awesome-vscode) | 🎨 A curated list of delightful VS Code packages and resources. | viatsko | 29312 |
-| 67 |  [apidoc](https://github.com/apidoc/apidoc) | RESTful web API Documentation Generator. | apidoc | 9621 |
+| 66 |  [awesome-vscode](https://github.com/viatsko/awesome-vscode) | 🎨 A curated list of delightful VS Code packages and resources. | viatsko | 29311 |
+| 67 |  [apidoc](https://github.com/apidoc/apidoc) | RESTful web API Documentation Generator. | apidoc | 9620 |
 | 68 |  [percollate](https://github.com/danburzo/percollate) | A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs. | danburzo | 4705 |
 | 69 |  [coverex](https://github.com/alfert/coverex) | Coverage Reports for Elixir | alfert | 102 |
-| 70 |  [marko](https://github.com/marko-js/marko) | A declarative, HTML-based language that makes building web apps fun | marko-js | 14487 |
-| 71 |  [up](https://github.com/byoungd/up) | 中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。 | byoungd | 71508 |
+| 70 |  [marko](https://github.com/marko-js/marko) | A declarative, HTML-based language that makes building web apps fun | marko-js | 14488 |
+| 71 |  [up](https://github.com/byoungd/up) | 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。 | byoungd | 71528 |
 | 72 |  [awesome-blockchain-cn](https://github.com/chaozh/awesome-blockchain-cn) | 收集所有区块链(BlockChain)技术开发相关资料，包括Fabric和Ethereum开发资料 | chaozh | 18933 |
-| 73 |  [axios](https://github.com/axios/axios) | Promise based HTTP client for the browser and node.js | axios | 109438 |
-| 74 |  [webpack](https://github.com/webpack/webpack) | A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &#34;loaders&#34;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff. | webpack | 66006 |
+| 73 |  [axios](https://github.com/axios/axios) | Promise based HTTP client for the browser and node.js | axios | 109459 |
+| 74 |  [webpack](https://github.com/webpack/webpack) | A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through &#34;loaders&#34;, modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff. | webpack | 66007 |
 | 75 |  [hexo-theme-next](https://github.com/iissnan/hexo-theme-next) | Elegant theme for Hexo. | iissnan | 15735 |
 | 76 |  [Semantic-UI](https://github.com/Semantic-Org/Semantic-UI) | Semantic is a UI component framework based around useful principles from natural language. | Semantic-Org | 50974 |
 | 77 |  [octotree](https://github.com/ovity/octotree) | GitHub on steroids | ovity | 23343 |
@@ -1522,26 +1522,26 @@
 ## Jupyter Notebook
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Book3_Elements-of-Mathematics](https://github.com/Visualize-ML/Book3_Elements-of-Mathematics) | Book_3_《数学要素》 \|   鸢尾花书：从加减乘除到机器学习；上架；欢迎继续纠错，纠错多的同学还会有赠书！ | Visualize-ML | 7749 |
-| 2 |  [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 21 Lessons, Get Started Building with Generative AI | microsoft | 125535 |
+| 1 |  [Book3_Elements-of-Mathematics](https://github.com/Visualize-ML/Book3_Elements-of-Mathematics) | Book_3_《数学要素》 \|   鸢尾花书：从加减乘除到机器学习；上架；欢迎继续纠错，纠错多的同学还会有赠书！ | Visualize-ML | 7750 |
+| 2 |  [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 21 Lessons, Get Started Building with Generative AI | microsoft | 125594 |
 | 3 |  [PhotoMaker](https://github.com/TencentARC/PhotoMaker) | PhotoMaker [CVPR 2024] | TencentARC | 10083 |
-| 4 |  [segment-anything](https://github.com/facebookresearch/segment-anything) | The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model. | facebookresearch | 55252 |
+| 4 |  [segment-anything](https://github.com/facebookresearch/segment-anything) | The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model. | facebookresearch | 55256 |
 | 5 |  [lora](https://github.com/cloneofsimo/lora) | Using Low-rank adaptation to quickly fine-tune diffusion models. | cloneofsimo | 7554 |
-| 6 |  [alpaca-lora](https://github.com/tloen/alpaca-lora) | Instruct-tune LLaMA on consumer hardware | tloen | 18861 |
+| 6 |  [alpaca-lora](https://github.com/tloen/alpaca-lora) | Instruct-tune LLaMA on consumer hardware | tloen | 18860 |
 | 7 |  [fastpages](https://github.com/fastai/fastpages) | An easy to use blogging platform, with enhanced support for Jupyter Notebooks. | fastai | 3538 |
 | 8 |  [Financial-Knowledge-Graphs](https://github.com/jm199504/Financial-Knowledge-Graphs) | 小型金融知识图谱构建流程（neo4j / python / cypher / KG） | jm199504 | 3139 |
-| 9 |  [first-order-model](https://github.com/AliaksandrSiarohin/first-order-model) | This repository contains the source code for the paper First Order Motion Model for Image Animation | AliaksandrSiarohin | 14981 |
-| 10 |  [Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | Learn how to develop, deploy and iterate on production-grade ML applications. | GokuMohandas | 50437 |
-| 11 |  [Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Python - 100天从新手到大师 | jackfrued | 188215 |
+| 9 |  [first-order-model](https://github.com/AliaksandrSiarohin/first-order-model) | This repository contains the source code for the paper First Order Motion Model for Image Animation | AliaksandrSiarohin | 14982 |
+| 10 |  [Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | Learn how to develop, deploy and iterate on production-grade ML applications. | GokuMohandas | 50444 |
+| 11 |  [Python-100-Days](https://github.com/jackfrued/Python-100-Days) | Python - 100天从新手到大师 | jackfrued | 188218 |
 | 12 |  [polynote](https://github.com/polynote/polynote) | A better notebook for Scala (and more) | polynote | 4594 |
 | 13 |  [c9-python-getting-started](https://github.com/microsoft/c9-python-getting-started) | Sample code for Channel 9 Python for Beginners course | microsoft | 8024 |
-| 14 |  [the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching) | One has no future if one couldn&#39;t teach themself. | xiaolai | 19668 |
+| 14 |  [the-craft-of-selfteaching](https://github.com/xiaolai/the-craft-of-selfteaching) | One has no future if one couldn&#39;t teach themself. | xiaolai | 19669 |
 | 15 |  [IHaskell](https://github.com/IHaskell/IHaskell) | A Haskell kernel for the Jupyter project. | IHaskell | 2670 |
 | 16 |  [lihang-code](https://github.com/fengdu78/lihang-code) | 《统计学习方法》的代码实现 | fengdu78 | 19604 |
 | 17 |  [IElixir](https://github.com/pprzetacznik/IElixir) | Jupyter&#39;s kernel for Elixir programming language | pprzetacznik | 368 |
-| 18 |  [pyfolio](https://github.com/quantopian/pyfolio) | Portfolio and risk analytics in Python | quantopian | 6450 |
+| 18 |  [pyfolio](https://github.com/quantopian/pyfolio) | Portfolio and risk analytics in Python | quantopian | 6451 |
 | 19 |  [pytudes](https://github.com/norvig/pytudes) | Python programs, usually short, of considerable difficulty, to perfect particular skills. | norvig | 24458 |
-| 20 |  [fastai](https://github.com/fastai/fastai) | The fastai deep learning library | fastai | 28293 |
+| 20 |  [fastai](https://github.com/fastai/fastai) | The fastai deep learning library | fastai | 28294 |
 | 21 |  [100days](https://github.com/coells/100days) | 100 days of algorithms | coells | 7466 |
 | 22 |  [python3-in-one-pic](https://github.com/rainyear/python3-in-one-pic) | Learn python3 in one picture. | rainyear | 5004 |
 
@@ -1550,10 +1550,10 @@
 ## Kotlin
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [quarkdown](https://github.com/iamgio/quarkdown) | 🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases. | iamgio | 16439 |
-| 2 |  [mihon](https://github.com/mihonapp/mihon) | Free and open source manga reader for Android | mihonapp | 26254 |
-| 3 |  [extensions-source](https://github.com/keiyoushi/extensions-source) | Source code of extensions in https://github.com/keiyoushi/extensions | keiyoushi | 4990 |
-| 4 |  [Magisk](https://github.com/topjohnwu/Magisk) | The Magic Mask for Android | topjohnwu | 64858 |
+| 1 |  [quarkdown](https://github.com/iamgio/quarkdown) | 🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases. | iamgio | 16441 |
+| 2 |  [mihon](https://github.com/mihonapp/mihon) | Free and open source manga reader for Android | mihonapp | 26280 |
+| 3 |  [extensions-source](https://github.com/keiyoushi/extensions-source) | Source code of extensions in https://github.com/keiyoushi/extensions | keiyoushi | 4992 |
+| 4 |  [Magisk](https://github.com/topjohnwu/Magisk) | The Magic Mask for Android | topjohnwu | 64888 |
 | 5 |  [android-example-app](https://github.com/elixir-desktop/android-example-app) | Android Studio project wrapper around the Elixir TodoApp Desktop app to run on Android including the Erlang runtime | elixir-desktop | 112 |
 | 6 |  [kotlin-native](https://github.com/JetBrains/kotlin-native) | Kotlin/Native infrastructure | JetBrains | 6964 |
 | 7 |  [JavaPhoenixClient](https://github.com/dsrees/JavaPhoenixClient) | Phoenix client for the JVM built with Kotlin | dsrees | 76 |
@@ -1572,25 +1572,25 @@
 ## Lua
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [druid](https://github.com/Insality/druid) | Powerful Defold UI component framework | Insality | 621 |
+| 1 |  [druid](https://github.com/Insality/druid) | Powerful Defold UI component framework | Insality | 622 |
 | 2 |  [coerce.nvim](https://github.com/gregorias/coerce.nvim) | A Neovim plugin for changing keyword case. | gregorias | 181 |
-| 3 |  [blink.cmp](https://github.com/saghen/blink.cmp) | Performant, batteries-included completion plugin for Neovim | saghen | 6710 |
+| 3 |  [blink.cmp](https://github.com/saghen/blink.cmp) | Performant, batteries-included completion plugin for Neovim | saghen | 6711 |
 | 4 |  [supermaven-nvim](https://github.com/supermaven-inc/supermaven-nvim) | The official Neovim plugin for Supermaven | supermaven-inc | 1453 |
-| 5 |  [avante.nvim](https://github.com/avante-corp/avante.nvim) | Use your Neovim like using Cursor AI IDE! | avante-corp | 18220 |
-| 6 |  [AstroNvim](https://github.com/AstroNvim/AstroNvim) | AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins | AstroNvim | 14495 |
-| 7 |  [LazyVim](https://github.com/LazyVim/LazyVim) | Neovim config for the lazy | LazyVim | 28005 |
-| 8 |  [NvChad](https://github.com/NvChad/NvChad) | Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. | NvChad | 28586 |
-| 9 |  [lazy.nvim](https://github.com/folke/lazy.nvim) | 💤 A modern plugin manager for Neovim | folke | 21880 |
-| 10 |  [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | A launch point for your personal nvim configuration | nvim-lua | 31743 |
-| 11 |  [neovim](https://github.com/rose-pine/neovim) | Soho vibes for Neovim | rose-pine | 3119 |
+| 5 |  [avante.nvim](https://github.com/avante-corp/avante.nvim) | Use your Neovim like using Cursor AI IDE! | avante-corp | 18221 |
+| 6 |  [AstroNvim](https://github.com/AstroNvim/AstroNvim) | AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins | AstroNvim | 14498 |
+| 7 |  [LazyVim](https://github.com/LazyVim/LazyVim) | Neovim config for the lazy | LazyVim | 28009 |
+| 8 |  [NvChad](https://github.com/NvChad/NvChad) | Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience. | NvChad | 28590 |
+| 9 |  [lazy.nvim](https://github.com/folke/lazy.nvim) | 💤 A modern plugin manager for Neovim | folke | 21881 |
+| 10 |  [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | A launch point for your personal nvim configuration | nvim-lua | 31747 |
+| 11 |  [neovim](https://github.com/rose-pine/neovim) | Soho vibes for Neovim | rose-pine | 3120 |
 | 12 |  [lush.nvim](https://github.com/rktjmp/lush.nvim) | Create Neovim themes with real-time feedback, export anywhere. | rktjmp | 1787 |
 | 13 |  [neorg](https://github.com/nvim-neorg/neorg) | Modernity meets insane extensibility. The future of organizing your life in Neovim. | nvim-neorg | 7518 |
-| 14 |  [mason.nvim](https://github.com/mason-org/mason.nvim) | Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters. | mason-org | 10627 |
+| 14 |  [mason.nvim](https://github.com/mason-org/mason.nvim) | Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters. | mason-org | 10626 |
 | 15 |  [KwesomeDE](https://github.com/Kasper24/KwesomeDE) | A desktop environment made in AwesomeWM | Kasper24 | 376 |
 | 16 |  [github-nvim-theme](https://github.com/projekt0n/github-nvim-theme) | GitHub&#39;s Neovim themes | projekt0n | 2478 |
 | 17 |  [nvim](https://github.com/catppuccin/nvim) | 🍨 Soothing pastel theme for Neovim | catppuccin | 7682 |
 | 18 |  [lspsaga.nvim](https://github.com/nvimdev/lspsaga.nvim) | improve neovim lsp experience | nvimdev | 3800 |
-| 19 |  [lite](https://github.com/rxi/lite) | A lightweight text editor written in Lua | rxi | 8250 |
+| 19 |  [lite](https://github.com/rxi/lite) | A lightweight text editor written in Lua | rxi | 8251 |
 | 20 |  [PoorRemover](https://github.com/morrxy/PoorRemover) |  | morrxy | 1 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1598,8 +1598,8 @@
 ## MDX
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. | dair-ai | 80860 |
-| 2 |  [prompts.chat](https://github.com/f/prompts.chat) | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. | f | 180161 |
+| 1 |  [Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. | dair-ai | 80883 |
+| 2 |  [prompts.chat](https://github.com/f/prompts.chat) | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. | f | 180233 |
 | 3 |  [raspibolt](https://github.com/raspibolt/raspibolt) | RaspiBolt v3: Bitcoin &amp; Lightning full node on a Raspberry Pi | raspibolt | 1257 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1616,10 +1616,10 @@
 ## Markdown
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [missing-semester-cn.github.io](https://github.com/missing-semester-cn/missing-semester-cn.github.io) | the CS missing semester Chinese version | missing-semester-cn | 7502 |
-| 2 |  [fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | Crack LeetCode, not only how, but also why. | labuladong | 136150 |
-| 3 |  [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | codecrafters-io | 569582 |
-| 4 |  [awesomo](https://github.com/lk-geimfari/awesomo) | Cool open source projects. Choose your project and get involved in Open Source development now. | lk-geimfari | 9988 |
+| 1 |  [missing-semester-cn.github.io](https://github.com/missing-semester-cn/missing-semester-cn.github.io) | the CS missing semester Chinese version | missing-semester-cn | 7503 |
+| 2 |  [fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | Crack LeetCode, not only how, but also why. | labuladong | 136155 |
+| 3 |  [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Master programming by recreating your favorite technologies from scratch. | codecrafters-io | 569760 |
+| 4 |  [awesomo](https://github.com/lk-geimfari/awesomo) | Cool open source projects. Choose your project and get involved in Open Source development now. | lk-geimfari | 9987 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1633,20 +1633,20 @@
 ## Nix
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [microvm.nix](https://github.com/microvm-nix/microvm.nix) | NixOS MicroVMs | microvm-nix | 3156 |
+| 1 |  [microvm.nix](https://github.com/microvm-nix/microvm.nix) | NixOS MicroVMs | microvm-nix | 3159 |
 | 2 |  [nix-flatpak](https://github.com/gmodena/nix-flatpak) | Install flatpaks declaratively | gmodena | 996 |
 | 3 |  [denix](https://github.com/yunfachi/denix) | Extensible Nix library for creating scalable NixOS, Home Manager, and Nix-Darwin configurations with modules, hosts, and rices | yunfachi | 233 |
 | 4 |  [flakey-profile](https://github.com/lf-/flakey-profile) | Declarative profiles with nix flakes | lf- | 121 |
-| 5 |  [sops-nix](https://github.com/Mic92/sops-nix) | Atomic secret provisioning for NixOS based on sops | Mic92 | 3345 |
+| 5 |  [sops-nix](https://github.com/Mic92/sops-nix) | Atomic secret provisioning for NixOS based on sops | Mic92 | 3347 |
 | 6 |  [lib](https://github.com/snowfallorg/lib) | Unified configuration for systems, packages, modules, shells, templates, and more with Nix Flakes. | snowfallorg | 631 |
 | 7 |  [alejandra](https://github.com/kamadorueda/alejandra) | Format and lint your Nix code | kamadorueda | 1436 |
-| 8 |  [system-manager](https://github.com/numtide/system-manager) | Manage system config using nix on any distro | numtide | 1846 |
+| 8 |  [system-manager](https://github.com/numtide/system-manager) | Manage system config using nix on any distro | numtide | 1847 |
 | 9 |  [NixThePlanet](https://github.com/MatthewCroughan/NixThePlanet) | Run macOS, Windows and more via a single Nix command, or simple nixosModules | MatthewCroughan | 716 |
-| 10 |  [nix-config](https://github.com/gvolpe/nix-config) | :space_invader: NixOS configuration :space_invader: | gvolpe | 1131 |
+| 10 |  [nix-config](https://github.com/gvolpe/nix-config) | :space_invader: NixOS configuration :space_invader: | gvolpe | 1132 |
 | 11 |  [nix-darwin](https://github.com/nix-darwin/nix-darwin) | Manage your macOS using Nix | nix-darwin | 6148 |
 | 12 |  [terranix](https://github.com/terranix/terranix) | terranix is a Nix-based Terraform JSON generator [maintainer=@sshine] | terranix | 562 |
 | 13 |  [nixos-config](https://github.com/srid/nixos-config) | KISS NixOS configuration based on Flakes &amp; flake-parts (supports macOS too) | srid | 591 |
-| 14 |  [home-manager](https://github.com/nix-community/home-manager) | Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] | nix-community | 10621 |
+| 14 |  [home-manager](https://github.com/nix-community/home-manager) | Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] | nix-community | 10622 |
 | 15 |  [haskell.nix](https://github.com/ican-group/haskell.nix) | Alternative Haskell Infrastructure for Nixpkgs | ican-group | 636 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1659,7 +1659,7 @@
 | 3 |  [textbook](https://github.com/cs3110/textbook) | The CS 3110 Textbook, &#34;OCaml Programming: Correct + Efficient + Beautiful&#34; | cs3110 | 952 |
 | 4 |  [irmin](https://github.com/mirage/irmin) | Irmin is a distributed database that follows the same design principles as Git | mirage | 1974 |
 | 5 |  [datasino](https://github.com/rixed/datasino) | Random Data Generator for arbitrary data types | rixed | 29 |
-| 6 |  [rescript](https://github.com/rescript-lang/rescript) | ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript. | rescript-lang | 7493 |
+| 6 |  [rescript](https://github.com/rescript-lang/rescript) | ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript. | rescript-lang | 7494 |
 | 7 |  [reanalyze](https://github.com/rescript-lang/reanalyze) | Experimental analyses for ReScript and OCaml: globally dead values/types, exception analysis, and termination analysis. | rescript-lang | 282 |
 | 8 |  [caramel](https://github.com/leostera/caramel) | :candy: a functional language for building type-safe, scalable, and maintainable applications | leostera | 1106 |
 | 9 |  [brisk](https://github.com/briskml/brisk) | ✨Cross-platform set of tools for building native UIs with Reason/OCaml | briskml | 554 |
@@ -1669,8 +1669,8 @@
 ## Objective-C
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [hammerspoon](https://github.com/Hammerspoon/hammerspoon) | Staggeringly powerful macOS desktop automation with Lua | Hammerspoon | 16567 |
-| 2 |  [uebersicht](https://github.com/felixhageloh/uebersicht) | ˈyːbɐˌzɪçt | felixhageloh | 5033 |
+| 1 |  [hammerspoon](https://github.com/Hammerspoon/hammerspoon) | Staggeringly powerful macOS desktop automation with Lua | Hammerspoon | 16569 |
+| 2 |  [uebersicht](https://github.com/felixhageloh/uebersicht) | ˈyːbɐˌzɪçt | felixhageloh | 5035 |
 | 3 |  [Itsycal](https://github.com/sfsam/Itsycal) | Itsycal is a tiny calendar for your Mac&#39;s menu bar. http://www.mowglii.com/itsycal | sfsam | 4075 |
 
 **[⬆ Back to Index](#-contents)**
@@ -1685,31 +1685,31 @@
 ## Others
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia &amp; v0. (And other Open Sourced) System Prompts, Internal Tools &amp; AI Models | x1xhlol | 145198 |
-| 2 |  [godot-minimal-theme](https://github.com/passivestar/godot-minimal-theme) | Godot Minimal Theme | passivestar | 3760 |
-| 3 |  [awesome-godot](https://github.com/Calinou/awesome-godot) | A curated list of free/libre plugins, scripts and add-ons for Godot | Calinou | 11105 |
-| 4 |  [GodotSteam](https://github.com/GodotSteam/GodotSteam) | An ecosystem of tools for Godot Engine and Valve&#39;s Steam. For Linux, Mac, and Windows. | GodotSteam | 3781 |
-| 5 |  [AnimateAnyone](https://github.com/HumanAIGC/AnimateAnyone) | Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation | HumanAIGC | 14779 |
-| 6 |  [Bob](https://github.com/ripperhe/Bob) | Bob 是一款 macOS 平台的翻译和 OCR 软件。 | ripperhe | 9770 |
-| 7 |  [nostr](https://github.com/nostr-protocol/nostr) | a truly censorship-resistant alternative to Twitter that has a chance of working | nostr-protocol | 12178 |
-| 8 |  [awesome-nix](https://github.com/nix-community/awesome-nix) | 😎 A curated list of the best resources in the Nix community [maintainer=@cyntheticfox] | nix-community | 5582 |
-| 9 |  [Tvlist-awesome-m3u-m3u8](https://github.com/imDazui/Tvlist-awesome-m3u-m3u8) | 直播源相关资源汇总 📺 💯 IPTV、M3U —— 勤洗手、戴口罩，祝愿所有人百毒不侵 | imDazui | 30665 |
+| 1 |  [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia &amp; v0. (And other Open Sourced) System Prompts, Internal Tools &amp; AI Models | x1xhlol | 145216 |
+| 2 |  [godot-minimal-theme](https://github.com/passivestar/godot-minimal-theme) | Godot Minimal Theme | passivestar | 3759 |
+| 3 |  [awesome-godot](https://github.com/Calinou/awesome-godot) | A curated list of free/libre plugins, scripts and add-ons for Godot | Calinou | 11111 |
+| 4 |  [GodotSteam](https://github.com/GodotSteam/GodotSteam) | An ecosystem of tools for Godot Engine and Valve&#39;s Steam. For Linux, Mac, and Windows. | GodotSteam | 3780 |
+| 5 |  [AnimateAnyone](https://github.com/HumanAIGC/AnimateAnyone) | Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation | HumanAIGC | 14781 |
+| 6 |  [Bob](https://github.com/ripperhe/Bob) | Bob 是一款 macOS 平台的翻译和 OCR 软件。 | ripperhe | 9771 |
+| 7 |  [nostr](https://github.com/nostr-protocol/nostr) | a truly censorship-resistant alternative to Twitter that has a chance of working | nostr-protocol | 12179 |
+| 8 |  [awesome-nix](https://github.com/nix-community/awesome-nix) | 😎 A curated list of the best resources in the Nix community [maintainer=@cyntheticfox] | nix-community | 5585 |
+| 9 |  [Tvlist-awesome-m3u-m3u8](https://github.com/imDazui/Tvlist-awesome-m3u-m3u8) | 直播源相关资源汇总 📺 💯 IPTV、M3U —— 勤洗手、戴口罩，祝愿所有人百毒不侵 | imDazui | 30669 |
 | 10 |  [leap.nvim](https://github.com/ggandor/leap.nvim) | Neovim&#39;s answer to the mouse 🦘 | ggandor | 5022 |
 | 11 |  [fly-kong](https://github.com/hbagdi/fly-kong) | Deploy Kong to fly.io using Kong Konnect | hbagdi | 9 |
 | 12 |  [safe-ecto-migrations](https://github.com/fly-apps/safe-ecto-migrations) | Guide to Safe Ecto Migrations | fly-apps | 387 |
-| 13 |  [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | List of Computer Science courses with video lectures. | Developer-Y | 85187 |
-| 14 |  [gitignore](https://github.com/github/gitignore) | A collection of useful .gitignore templates | github | 176545 |
-| 15 |  [Best-README-Template](https://github.com/othneildrew/Best-README-Template) | An awesome README template to jumpstart your projects! | othneildrew | 16522 |
-| 16 |  [learning](https://github.com/amitness/learning) | A log of things I&#39;m learning | amitness | 7013 |
-| 17 |  [paper-reading](https://github.com/mli/paper-reading) | 深度学习经典、新论文逐段精读 | mli | 34202 |
-| 18 |  [modern-unix](https://github.com/ibraheemdev/modern-unix) | A collection of modern/faster/saner alternatives to common unix commands. | ibraheemdev | 33043 |
-| 19 |  [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugins list, theme list, and releases of Obsidian. | obsidianmd | 24240 |
+| 13 |  [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | List of Computer Science courses with video lectures. | Developer-Y | 85198 |
+| 14 |  [gitignore](https://github.com/github/gitignore) | A collection of useful .gitignore templates | github | 176563 |
+| 15 |  [Best-README-Template](https://github.com/othneildrew/Best-README-Template) | An awesome README template to jumpstart your projects! | othneildrew | 16523 |
+| 16 |  [learning](https://github.com/amitness/learning) | A log of things I&#39;m learning | amitness | 7014 |
+| 17 |  [paper-reading](https://github.com/mli/paper-reading) | 深度学习经典、新论文逐段精读 | mli | 34206 |
+| 18 |  [modern-unix](https://github.com/ibraheemdev/modern-unix) | A collection of modern/faster/saner alternatives to common unix commands. | ibraheemdev | 33041 |
+| 19 |  [obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | Community plugins list, theme list, and releases of Obsidian. | obsidianmd | 24267 |
 | 20 |  [HEAD](https://github.com/joshbuchea/HEAD) | A simple guide to HTML &amp;lt;head&amp;gt; elements | joshbuchea | 30267 |
 | 21 |  [shades-of-purple-vscode](https://github.com/ahmadawais/shades-of-purple-vscode) | 🦄 Shades of Purple offers a hand-picked selection of bold and vibrant shades of purple that will transform your code into a visually stunning masterpiece. With its carefully crafted color palette, this theme brings a sense of style, elegance, and whimsy to your favorite code editor, making your coding sessions a delightful journey of creativity. | ahmadawais | 794 |
-| 22 |  [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | 🔬 A curated list of awesome LLMs &amp; deep learning strategies &amp; tools in financial market. | georgezouq | 6826 |
+| 22 |  [awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | 🔬 A curated list of awesome LLMs &amp; deep learning strategies &amp; tools in financial market. | georgezouq | 6828 |
 | 23 |  [real-time-phoenix-notes](https://github.com/albertlee/real-time-phoenix-notes) |  | albertlee | 28 |
 | 24 |  [tpp_feedback](https://github.com/cloudwu/tpp_feedback) | 《程序员修炼之道》第二版中译反馈 | cloudwu | 113 |
-| 25 |  [COVID-19](https://github.com/CSSEGISandData/COVID-19) | Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE | CSSEGISandData | 28847 |
+| 25 |  [COVID-19](https://github.com/CSSEGISandData/COVID-19) | Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE | CSSEGISandData | 28845 |
 | 26 |  [ddd-dynamic](https://github.com/valignatev/ddd-dynamic) | Domain Driven Design in Python, Ruby and other dynamic languages resources | valignatev | 1399 |
 | 27 |  [react-basic](https://github.com/reactjs/react-basic) | A description of the conceptual model of React without implementation burden. | reactjs | 4436 |
 | 28 |  [kkndme_tianya](https://github.com/kkndmetianya/kkndme_tianya) | 天涯 kkndme 神贴聊房价 | kkndmetianya | 19500 |
@@ -1721,55 +1721,55 @@
 | 34 |  [eng-practices](https://github.com/google/eng-practices) | Google&#39;s Engineering Practices documentation | google | 23269 |
 | 35 |  [free-books](https://github.com/ruanyf/free-books) | 互联网上的免费书籍 | ruanyf | 16114 |
 | 36 |  [rust-learning](https://github.com/ctjhoa/rust-learning) | A bunch of links to blog posts, articles, videos, etc for learning Rust | ctjhoa | 12304 |
-| 37 |  [photopea](https://github.com/photopea/photopea) | Photopea is online image editor | photopea | 8561 |
+| 37 |  [photopea](https://github.com/photopea/photopea) | Photopea is online image editor | photopea | 8562 |
 | 38 |  [lego-lang](https://github.com/josevalim/lego-lang) | A kernel language specification | josevalim | 61 |
 | 39 |  [unixbar](https://github.com/valpackett/unixbar) | Rust library for creating output for UNIX-style desktop bars like i3bar/swaybar, dzen2, lemonbar \| now on https://codeberg.org/valpackett/unixbar | valpackett | 117 |
-| 40 |  [notable](https://github.com/notable/notable) | The Markdown-based note-taking app that doesn&#39;t suck. | notable | 23476 |
-| 41 |  [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. | trimstray | 266516 |
+| 40 |  [notable](https://github.com/notable/notable) | The Markdown-based note-taking app that doesn&#39;t suck. | notable | 23477 |
+| 41 |  [the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. | trimstray | 266738 |
 | 42 |  [beam-dashboards](https://github.com/prometheus-erl/beam-dashboards) | BEAM :heart: Prometheus :heart: Grafana | prometheus-erl | 289 |
-| 43 |  [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) | 😱 Falsehoods Programmers Believe in | kdeldycke | 27954 |
+| 43 |  [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) | 😱 Falsehoods Programmers Believe in | kdeldycke | 27958 |
 | 44 |  [slate](https://github.com/slatedocs/slate) | Beautiful static documentation for your API | slatedocs | 35957 |
-| 45 |  [awesome-actions](https://github.com/sdras/awesome-actions) | A curated list of awesome actions to use on GitHub | sdras | 28528 |
+| 45 |  [awesome-actions](https://github.com/sdras/awesome-actions) | A curated list of awesome actions to use on GitHub | sdras | 28533 |
 | 46 |  [elixirconf-2018](https://github.com/sabondano/elixirconf-2018) | A collection of links that cover what happened during ElixirConf 2018 :hatched_chick: :fire:. Please feel free to submit a PR! | sabondano | 58 |
-| 47 |  [pwc](https://github.com/zziz/pwc) | This repository is no longer maintained. | zziz | 15289 |
-| 48 |  [awesome-tmux](https://github.com/rothgar/awesome-tmux) | A list of awesome resources for tmux | rothgar | 10507 |
+| 47 |  [pwc](https://github.com/zziz/pwc) | This repository is no longer maintained. | zziz | 15290 |
+| 48 |  [awesome-tmux](https://github.com/rothgar/awesome-tmux) | A list of awesome resources for tmux | rothgar | 10511 |
 | 49 |  [specifications](https://github.com/hexpm/specifications) | Specifications for using and implementing Hex protocols | hexpm | 54 |
-| 50 |  [EliteQuant](https://github.com/EliteQuant/EliteQuant) | A list of online resources for quantitative modeling, trading, portfolio management | EliteQuant | 4307 |
+| 50 |  [EliteQuant](https://github.com/EliteQuant/EliteQuant) | A list of online resources for quantitative modeling, trading, portfolio management | EliteQuant | 4308 |
 | 51 |  [protocol](https://github.com/firmata/protocol) | Documentation of the Firmata protocol. | firmata | 1023 |
 | 52 |  [awesome-resources](https://github.com/tyrchen/awesome-resources) | books, videos, online classes and other resources which helped me. | tyrchen | 28 |
 | 53 |  [beam-wisdoms](https://github.com/kvakvs/beam-wisdoms) | Wiki containing pieces of information and knowledge about BEAM Virtual machine (which runs Erlang/OTP and other BEAM-based languages). | kvakvs | 541 |
 | 54 |  [elixir-style-guide](https://github.com/lexmag/elixir-style-guide) | An opinionated Elixir style guide | lexmag | 528 |
 | 55 |  [the-zen-of-elixir](https://github.com/tony612/the-zen-of-elixir) | Collection of top articles reflecting the Zen of Elixir | tony612 | 157 |
-| 56 |  [exercism](https://github.com/exercism/exercism) | Crowd-sourced code mentorship. Practice having thoughtful conversations about code. | exercism | 7610 |
-| 57 |  [awesome-podcasts](https://github.com/rShetty/awesome-podcasts) | Collection of awesome podcasts | rShetty | 13177 |
+| 56 |  [exercism](https://github.com/exercism/exercism) | Crowd-sourced code mentorship. Practice having thoughtful conversations about code. | exercism | 7611 |
+| 57 |  [awesome-podcasts](https://github.com/rShetty/awesome-podcasts) | Collection of awesome podcasts | rShetty | 13178 |
 | 58 |  [vscode-tips-and-tricks](https://github.com/microsoft/vscode-tips-and-tricks) | Collection of helpful tips and tricks for VS Code. | microsoft | 9012 |
 | 59 |  [awesome-erlang](https://github.com/drobakowski/awesome-erlang) | A curated list of awesome Erlang libraries, resources and shiny things. | drobakowski | 1709 |
 | 60 |  [gopher-reading-list](https://github.com/enocom/gopher-reading-list) | A curated selection of blog posts on Go | enocom | 8026 |
 | 61 |  [elixir_guide_cn](https://github.com/elixir-lang-china/elixir_guide_cn) | Elixir入门文档中文（简体）翻译计划 | elixir-lang-china | 287 |
-| 62 |  [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | The Patterns of Scalable, Reliable, and Performant Large-Scale Systems | binhnguyennus | 76532 |
+| 62 |  [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | The Patterns of Scalable, Reliable, and Performant Large-Scale Systems | binhnguyennus | 76561 |
 | 63 |  [hi-blockchain](https://github.com/KleeTaurus/hi-blockchain) | Awesome blockchain resources | KleeTaurus | 14 |
 | 64 |  [awesome-elm](https://github.com/sporto/awesome-elm) | A curated list of useful Elm tutorials, libraries and software. Inspired by awesome list. Feel free to contribute. :rocket: | sporto | 3695 |
 | 65 |  [awesome-parcel](https://github.com/parcel-bundler/awesome-parcel) | 🔗 A curated list of awesome Parcel resources, libraries, tools and boilerplates | parcel-bundler | 1391 |
 | 66 |  [go-perfbook](https://github.com/dgryski/go-perfbook) | Thoughts on Go performance optimization | dgryski | 10894 |
-| 67 |  [awesome-wasm-langs](https://github.com/appcypher/awesome-wasm-langs) | 😎 A curated list of languages that compile directly to or have their VMs in WebAssembly | appcypher | 4452 |
-| 68 |  [coding-interview-university](https://github.com/jwasham/coding-interview-university) | A complete computer science study plan to become a software engineer. | jwasham | 365811 |
-| 69 |  [git-flight-rules](https://github.com/k88hudson/git-flight-rules) | Flight rules for git | k88hudson | 42564 |
-| 70 |  [every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) | A collection of (mostly) technical things every software developer should know about | mtdvio | 100700 |
+| 67 |  [awesome-wasm-langs](https://github.com/appcypher/awesome-wasm-langs) | 😎 A curated list of languages that compile directly to or have their VMs in WebAssembly | appcypher | 4453 |
+| 68 |  [coding-interview-university](https://github.com/jwasham/coding-interview-university) | A complete computer science study plan to become a software engineer. | jwasham | 365839 |
+| 69 |  [git-flight-rules](https://github.com/k88hudson/git-flight-rules) | Flight rules for git | k88hudson | 42567 |
+| 70 |  [every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know) | A collection of (mostly) technical things every software developer should know about | mtdvio | 100703 |
 | 71 |  [golang-notes](https://github.com/luciotato/golang-notes) | Notes to understand golang | luciotato | 1492 |
-| 72 |  [design-patterns-for-humans](https://github.com/nilbuild/design-patterns-for-humans) | An ultra-simplified explanation to design patterns | nilbuild | 48998 |
+| 72 |  [design-patterns-for-humans](https://github.com/nilbuild/design-patterns-for-humans) | An ultra-simplified explanation to design patterns | nilbuild | 48996 |
 | 73 |  [awesome-recursion-schemes](https://github.com/passy/awesome-recursion-schemes) | Resources for learning and using recursion schemes. | passy | 1318 |
-| 74 |  [api-cheat-sheet](https://github.com/RestCheatSheet/api-cheat-sheet) | API Design Guidelines and Best Practices Cheat Sheet | RestCheatSheet | 1163 |
+| 74 |  [api-cheat-sheet](https://github.com/RestCheatSheet/api-cheat-sheet) | API Design Guidelines and Best Practices Cheat Sheet | RestCheatSheet | 1164 |
 | 75 |  [pointers-for-software-engineers](https://github.com/vicoyeh/pointers-for-software-engineers) | A curated list of topics to start learning software engineering | vicoyeh | 5737 |
 | 76 |  [docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet) | Docker Cheat Sheet | wsargent | 22550 |
 | 77 |  [HowToBeAProgrammer](https://github.com/braydie/HowToBeAProgrammer) | A guide on how to be a Programmer - originally published by Robert L Read | braydie | 16332 |
-| 78 |  [mastering-emacs-in-one-year-guide](https://github.com/redguardtoo/mastering-emacs-in-one-year-guide) | Be great at emacs in one year | redguardtoo | 6451 |
+| 78 |  [mastering-emacs-in-one-year-guide](https://github.com/redguardtoo/mastering-emacs-in-one-year-guide) | Be great at emacs in one year | redguardtoo | 6450 |
 | 79 |  [spacemacs-logo](https://github.com/nashamri/spacemacs-logo) | A logo for spacemacs | nashamri | 57 |
 | 80 |  [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | Master the command line, in one page | jlevy | 162972 |
 | 81 |  [js-must-watch](https://github.com/bolshchikov/js-must-watch) | Must-watch videos about javascript | bolshchikov | 13668 |
-| 82 |  [free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | :books: 免费的计算机编程类中文书籍，欢迎投稿 | justjavac | 119841 |
-| 83 |  [material-design-icons](https://github.com/google/material-design-icons) | Material Design icons by Google (Material Symbols) | google | 54513 |
+| 82 |  [free-programming-books-zh_CN](https://github.com/justjavac/free-programming-books-zh_CN) | :books: 免费的计算机编程类中文书籍，欢迎投稿 | justjavac | 119850 |
+| 83 |  [material-design-icons](https://github.com/google/material-design-icons) | Material Design icons by Google (Material Symbols) | google | 54522 |
 | 84 |  [fig-standards](https://github.com/php-fig/fig-standards) | Standards either proposed or approved by the Framework Interop Group | php-fig | 12509 |
-| 85 |  [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) | A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP. | kahun | 24363 |
+| 85 |  [awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) | A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP. | kahun | 24365 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1779,7 +1779,7 @@
 | 1 |  [php-pm](https://github.com/php-pm/php-pm) | PPM is a process manager, supercharger and load balancer for modern PHP applications. | php-pm | 6531 |
 | 2 |  [psysh](https://github.com/bobthecow/psysh) | A REPL for PHP | bobthecow | 9827 |
 | 3 |  [fractal](https://github.com/thephpleague/fractal) | Output complex, flexible, AJAX/RESTful data structures. | thephpleague | 3533 |
-| 4 |  [DesignPatternsPHP](https://github.com/DesignPatternsPHP/DesignPatternsPHP) | Sample code for several design patterns in PHP 8.x | DesignPatternsPHP | 22170 |
+| 4 |  [DesignPatternsPHP](https://github.com/DesignPatternsPHP/DesignPatternsPHP) | Sample code for several design patterns in PHP 8.x | DesignPatternsPHP | 22169 |
 | 5 |  [Carbon](https://github.com/briannesbitt/Carbon) | A simple PHP API extension for DateTime. | briannesbitt | 16581 |
 | 6 |  [framework](https://github.com/laravel/framework) | Laravel is a web application framework with expressive, elegant syntax. | laravel | 35424 |
 
@@ -1803,7 +1803,7 @@
 ## Pony
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [ponyc](https://github.com/ponylang/ponyc) | Pony is an open-source, actor-model, capabilities-secure, high performance programming language | ponylang | 6244 |
+| 1 |  [ponyc](https://github.com/ponylang/ponyc) | Pony is an open-source, actor-model, capabilities-secure, high performance programming language | ponylang | 6245 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1811,7 +1811,7 @@
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
 | 1 |  [statistics](https://github.com/CrumpLab/statistics) | An open statistics textbook for Psychology undergraduates | CrumpLab | 166 |
-| 2 |  [The-Art-of-Linear-Algebra](https://github.com/kenjihiranabe/The-Art-of-Linear-Algebra) | Graphic notes on Gilbert Strang&#39;s &#34;Linear Algebra for Everyone&#34; | kenjihiranabe | 21942 |
+| 2 |  [The-Art-of-Linear-Algebra](https://github.com/kenjihiranabe/The-Art-of-Linear-Algebra) | Graphic notes on Gilbert Strang&#39;s &#34;Linear Algebra for Everyone&#34; | kenjihiranabe | 21944 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1827,79 +1827,79 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [vollib](https://github.com/vollib/vollib) | Fundamentally a swig/python wrapper around Peter Jaeckel&#39;s lets_be_rational.  lets_be_rational focuses exclusively on Black76, while Vollib extends this to add support for Black-Scholes and Black-Scholes-Merton. | vollib | 1051 |
 | 2 |  [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. | marimo-team | 24002 |
-| 3 |  [spec-kit](https://github.com/github/spec-kit) | 💫 Toolkit to help you get started with SDD or any other process! | github | 155907 |
-| 4 |  [PocketFlow](https://github.com/The-Pocket/PocketFlow) | Pocket Flow: 100-line LLM framework. Let Agents build Agents! | The-Pocket | 11423 |
+| 3 |  [spec-kit](https://github.com/github/spec-kit) | 💫 Toolkit to help you get started with SDD or any other process! | github | 156052 |
+| 4 |  [PocketFlow](https://github.com/The-Pocket/PocketFlow) | Pocket Flow: 100-line LLM framework. Let Agents build Agents! | The-Pocket | 11429 |
 | 5 |  [unstract](https://github.com/Zipstack/unstract) | LLM-Driven Extraction of Unstructured Data — Built for API Deployments &amp; ETL Pipeline Workflows | Zipstack | 7515 |
-| 6 |  [data-formulator](https://github.com/microsoft/data-formulator) | 🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data. | microsoft | 17770 |
-| 7 |  [unsloth](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. | unslothai | 84378 |
-| 8 |  [web-ui](https://github.com/browser-use/web-ui) | 🖥️ Run AI Agent in your browser. | browser-use | 16695 |
-| 9 |  [WrenAI](https://github.com/Canner/WrenAI) | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more. | Canner | 18567 |
-| 10 |  [Robyn](https://github.com/sparckles/Robyn) | Robyn is a Super Fast Async Python Web Framework with a Rust runtime. | sparckles | 7427 |
-| 11 |  [browser-use](https://github.com/browser-use/browser-use) | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. | browser-use | 123697 |
-| 12 |  [MarS](https://github.com/microsoft/MarS) | MarS: a Financial Market Simulation Engine Powered by Generative Foundation Model | microsoft | 1900 |
-| 13 |  [ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) | Xiaomi Home Integration for Home Assistant | XiaoMi | 22449 |
+| 6 |  [data-formulator](https://github.com/microsoft/data-formulator) | 🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data. | microsoft | 17772 |
+| 7 |  [unsloth](https://github.com/unslothai/unsloth) | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more. | unslothai | 84485 |
+| 8 |  [web-ui](https://github.com/browser-use/web-ui) | 🖥️ Run AI Agent in your browser. | browser-use | 16696 |
+| 9 |  [WrenAI](https://github.com/Canner/WrenAI) | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more. | Canner | 18578 |
+| 10 |  [Robyn](https://github.com/sparckles/Robyn) | Robyn is a Super Fast Async Python Web Framework with a Rust runtime. | sparckles | 7428 |
+| 11 |  [browser-use](https://github.com/browser-use/browser-use) | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. | browser-use | 123767 |
+| 12 |  [MarS](https://github.com/microsoft/MarS) | MarS: a Financial Market Simulation Engine Powered by Generative Foundation Model | microsoft | 1901 |
+| 13 |  [ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) | Xiaomi Home Integration for Home Assistant | XiaoMi | 22454 |
 | 14 |  [chdb](https://github.com/chdb-io/chdb) | chDB is an in-process OLAP SQL Engine 🚀 powered by ClickHouse | chdb-io | 2940 |
-| 15 |  [stock](https://github.com/myhhub/stock) | stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。 | myhhub | 15674 |
-| 16 |  [samurai](https://github.com/yangchris11/samurai) | Official repository of &#34;SAMURAI: Adapting Segment Anything Model for Zero-Shot Visual Tracking with Motion-Aware Memory&#34; | yangchris11 | 7129 |
+| 15 |  [stock](https://github.com/myhhub/stock) | stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。 | myhhub | 15676 |
+| 16 |  [samurai](https://github.com/yangchris11/samurai) | Official repository of &#34;SAMURAI: Adapting Segment Anything Model for Zero-Shot Visual Tracking with Motion-Aware Memory&#34; | yangchris11 | 7130 |
 | 17 |  [beancount](https://github.com/beancount/beancount) | Beancount: Double-Entry Accounting from Text Files. | beancount | 6318 |
-| 18 |  [fish-ai](https://github.com/Realiserad/fish-ai) | Supercharge your command line with LLMs and get shell scripting assistance in Fish. 💪 | Realiserad | 578 |
-| 19 |  [mem0](https://github.com/mem0ai/mem0) | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. | mem0ai | 70592 |
-| 20 |  [litellm](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] | BerriAI | 65157 |
-| 21 |  [grok-1](https://github.com/xai-org/grok-1) | Grok open release | xai-org | 52266 |
-| 22 |  [ccxt](https://github.com/ccxt/ccxt) | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust | ccxt | 45245 |
-| 23 |  [freqtrade](https://github.com/freqtrade/freqtrade) | Free, open source crypto trading bot | freqtrade | 58005 |
-| 24 |  [hello-algo](https://github.com/krahets/hello-algo) | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 | krahets | 133275 |
-| 25 |  [OpenLLM](https://github.com/bentoml/OpenLLM) | Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. | bentoml | 12632 |
+| 18 |  [fish-ai](https://github.com/Realiserad/fish-ai) | Supercharge your command line with LLMs and get shell scripting assistance in Fish. 💪 | Realiserad | 579 |
+| 19 |  [mem0](https://github.com/mem0ai/mem0) | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. | mem0ai | 70643 |
+| 20 |  [litellm](https://github.com/BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] | BerriAI | 65232 |
+| 21 |  [grok-1](https://github.com/xai-org/grok-1) | Grok open release | xai-org | 52263 |
+| 22 |  [ccxt](https://github.com/ccxt/ccxt) | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust | ccxt | 45250 |
+| 23 |  [freqtrade](https://github.com/freqtrade/freqtrade) | Free, open source crypto trading bot | freqtrade | 58039 |
+| 24 |  [hello-algo](https://github.com/krahets/hello-algo) | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 | krahets | 133278 |
+| 25 |  [OpenLLM](https://github.com/bentoml/OpenLLM) | Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. | bentoml | 12633 |
 | 26 |  [text2config](https://github.com/FingerLiu/text2config) | Convert natural language text to configuration files(yaml/ini/conf/json) of various projects(docker/kubernetes/vim/nginx/postgres/terraform) with the power of Pre-Trained models. | FingerLiu | 5 |
-| 27 |  [DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. | deepspeedai | 43446 |
-| 28 |  [langchain](https://github.com/langchain-ai/langchain) | The agent engineering platform. | langchain-ai | 150880 |
-| 29 |  [ColossalAI](https://github.com/hpcaitech/ColossalAI) | Making large AI models cheaper, faster and more accessible | hpcaitech | 41425 |
-| 30 |  [streamlit](https://github.com/streamlit/streamlit) | Streamlit — The agent-native framework for data apps and dashboards. | streamlit | 46798 |
-| 31 |  [nixops](https://github.com/NixOS/nixops) | NixOps is a tool for deploying to NixOS machines in a network or cloud. | NixOS | 2227 |
-| 32 |  [transformers](https://github.com/huggingface/transformers) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. | huggingface | 169915 |
-| 33 |  [awesome-scala](https://github.com/lauris/awesome-scala) | A community driven list of useful Scala libraries, frameworks and software. | lauris | 9269 |
-| 34 |  [flet](https://github.com/flet-dev/flet) | Build realtime web, mobile and desktop apps in Python only. No frontend experience required. | flet-dev | 17629 |
-| 35 |  [LxgwWenKai](https://github.com/lxgw/LxgwWenKai) | An open-source Chinese font derived from Fontworks&#39; Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。 | lxgw | 27548 |
-| 36 |  [mihomo](https://github.com/MetaCubeX/mihomo) | A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. | MetaCubeX | 36726 |
-| 37 |  [activitywatch](https://github.com/ActivityWatch/activitywatch) | The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. | ActivityWatch | 20110 |
-| 38 |  [awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) | Awesome list of open-source startup alternatives to well-known SaaS products 🚀 | RunaCapital | 19956 |
-| 39 |  [yadm](https://github.com/yadm-dev/yadm) | Yet Another Dotfiles Manager | yadm-dev | 6498 |
-| 40 |  [posthog](https://github.com/PostHog/posthog) | :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP. | PostHog | 41597 |
-| 41 |  [dagster](https://github.com/dagster-io/dagster) | An orchestration platform for the development, production, and observation of data assets. | dagster-io | 16554 |
-| 42 |  [openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. | commaai | 64838 |
-| 43 |  [blind_watermark](https://github.com/guofei9987/blind_watermark) | Blind&amp;Invisible Watermark ，图片盲水印，提取水印无须原图！ | guofei9987 | 14935 |
+| 27 |  [DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. | deepspeedai | 43448 |
+| 28 |  [langchain](https://github.com/langchain-ai/langchain) | The agent engineering platform. | langchain-ai | 150917 |
+| 29 |  [ColossalAI](https://github.com/hpcaitech/ColossalAI) | Making large AI models cheaper, faster and more accessible | hpcaitech | 41424 |
+| 30 |  [streamlit](https://github.com/streamlit/streamlit) | Streamlit — The agent-native framework for data apps and dashboards. | streamlit | 46812 |
+| 31 |  [nixops](https://github.com/NixOS/nixops) | NixOps is a tool for deploying to NixOS machines in a network or cloud. | NixOS | 2228 |
+| 32 |  [transformers](https://github.com/huggingface/transformers) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. | huggingface | 169971 |
+| 33 |  [awesome-scala](https://github.com/lauris/awesome-scala) | A community driven list of useful Scala libraries, frameworks and software. | lauris | 9270 |
+| 34 |  [flet](https://github.com/flet-dev/flet) | Build realtime web, mobile and desktop apps in Python only. No frontend experience required. | flet-dev | 17631 |
+| 35 |  [LxgwWenKai](https://github.com/lxgw/LxgwWenKai) | An open-source Chinese font derived from Fontworks&#39; Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。 | lxgw | 27567 |
+| 36 |  [mihomo](https://github.com/MetaCubeX/mihomo) | A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. | MetaCubeX | 36749 |
+| 37 |  [activitywatch](https://github.com/ActivityWatch/activitywatch) | The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. | ActivityWatch | 20117 |
+| 38 |  [awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives) | Awesome list of open-source startup alternatives to well-known SaaS products 🚀 | RunaCapital | 19960 |
+| 39 |  [yadm](https://github.com/yadm-dev/yadm) | Yet Another Dotfiles Manager | yadm-dev | 6501 |
+| 40 |  [posthog](https://github.com/PostHog/posthog) | :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP. | PostHog | 41616 |
+| 41 |  [dagster](https://github.com/dagster-io/dagster) | An orchestration platform for the development, production, and observation of data assets. | dagster-io | 16557 |
+| 42 |  [openpilot](https://github.com/commaai/openpilot) | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. | commaai | 65263 |
+| 43 |  [blind_watermark](https://github.com/guofei9987/blind_watermark) | Blind&amp;Invisible Watermark ，图片盲水印，提取水印无须原图！ | guofei9987 | 14932 |
 | 44 |  [jqfactor_analyzer](https://github.com/JoinQuant/jqfactor_analyzer) | 聚宽单因子分析工具 | JoinQuant | 717 |
-| 45 |  [professional-programming](https://github.com/charlax/professional-programming) | A collection of learning resources for curious software engineers | charlax | 51739 |
+| 45 |  [professional-programming](https://github.com/charlax/professional-programming) | A collection of learning resources for curious software engineers | charlax | 51741 |
 | 46 |  [alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | A python wrapper for Alpha Vantage API for financial data. | RomelTorres | 4950 |
 | 47 |  [seaborn](https://github.com/mwaskom/seaborn) | Statistical data visualization in Python | mwaskom | 14151 |
-| 48 |  [yfinance](https://github.com/ranaroussi/yfinance) | Download market data from Yahoo! Finance&#39;s API | ranaroussi | 26177 |
-| 49 |  [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance) | wilsonfreitas | 31322 |
-| 50 |  [zipline](https://github.com/quantopian/zipline) | Zipline, a Pythonic Algorithmic Trading Library | quantopian | 20325 |
-| 51 |  [prefect](https://github.com/PrefectHQ/prefect) | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. | PrefectHQ | 24338 |
-| 52 |  [gallery-dl](https://github.com/mikf/gallery-dl) | Command-line program to download image galleries and collections from several image hosting sites | mikf | 20907 |
-| 53 |  [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. | ray-project | 44545 |
+| 48 |  [yfinance](https://github.com/ranaroussi/yfinance) | Download market data from Yahoo! Finance&#39;s API | ranaroussi | 26188 |
+| 49 |  [awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance) | wilsonfreitas | 31345 |
+| 50 |  [zipline](https://github.com/quantopian/zipline) | Zipline, a Pythonic Algorithmic Trading Library | quantopian | 20324 |
+| 51 |  [prefect](https://github.com/PrefectHQ/prefect) | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. | PrefectHQ | 24344 |
+| 52 |  [gallery-dl](https://github.com/mikf/gallery-dl) | Command-line program to download image galleries and collections from several image hosting sites | mikf | 20918 |
+| 53 |  [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. | ray-project | 44555 |
 | 54 |  [knowledge-repo](https://github.com/airbnb/knowledge-repo) | A next-generation curated knowledge sharing platform for data scientists and other technical professions. | airbnb | 5535 |
 | 55 |  [iredis](https://github.com/laixintao/iredis) | Interactive Redis: A Terminal Client for Redis with AutoCompletion and Syntax Highlighting. | laixintao | 2763 |
-| 56 |  [quay](https://github.com/quay/quay) | Build, Store, and Distribute your Applications and Containers | quay | 2857 |
-| 57 |  [BentoML](https://github.com/bentoml/BentoML) | The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more! | bentoml | 8979 |
-| 58 |  [Cookbook](https://github.com/andkret/Cookbook) | The Data Engineering Cookbook | andkret | 15632 |
+| 56 |  [quay](https://github.com/quay/quay) | Build, Store, and Distribute your Applications and Containers | quay | 2858 |
+| 57 |  [BentoML](https://github.com/bentoml/BentoML) | The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more! | bentoml | 8980 |
+| 58 |  [Cookbook](https://github.com/andkret/Cookbook) | The Data Engineering Cookbook | andkret | 15635 |
 | 59 |  [epr](https://github.com/wustho/epr) | CLI Epub Reader | wustho | 1422 |
-| 60 |  [ipwndfu](https://github.com/axi0mX/ipwndfu) | open-source jailbreaking tool for many iOS devices | axi0mX | 7475 |
-| 61 |  [system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | donnemartin | 380617 |
-| 62 |  [PySnooper](https://github.com/cool-RR/PySnooper) | Never use print for debugging again | cool-RR | 16575 |
+| 60 |  [ipwndfu](https://github.com/axi0mX/ipwndfu) | open-source jailbreaking tool for many iOS devices | axi0mX | 7477 |
+| 61 |  [system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. | donnemartin | 380704 |
+| 62 |  [PySnooper](https://github.com/cool-RR/PySnooper) | Never use print for debugging again | cool-RR | 16574 |
 | 63 |  [service-flow-conductor](https://github.com/FingerLiu/service-flow-conductor) | service-flow-conductor(SFC) is a service management system in microservice arch. | FingerLiu | 5 |
 | 64 |  [ddia](https://github.com/Vonng/ddia) | 《Designing Data-Intensive Application》DDIA 第一版 / 第二版 中文翻译 | Vonng | 24062 |
 | 65 |  [anti-996](https://github.com/anti-996/anti-996) | anti 996 association | anti-996 | 10 |
 | 66 |  [docker-stacks](https://github.com/jupyter/docker-stacks) | Ready-to-run Docker images containing Jupyter applications | jupyter | 8484 |
 | 67 |  [stocks_rnn](https://github.com/tencia/stocks_rnn) | Stock price prediction with LSTMs in TensorFlow | tencia | 447 |
 | 68 |  [Theano](https://github.com/Theano/Theano) | Theano was a Python library that allows you to define, optimize, and evaluate mathematical expressions involving multi-dimensional arrays efficiently. It is being continued as PyTensor: www.github.com/pymc-devs/pytensor | Theano | 10017 |
-| 69 |  [buku](https://github.com/jarun/buku) | :bookmark: Personal mini-web in text | jarun | 7267 |
-| 70 |  [onnx](https://github.com/onnx/onnx) | Open standard for machine learning interoperability | onnx | 21858 |
-| 71 |  [sshuttle](https://github.com/sshuttle/sshuttle) | Transparent proxy server that works as a poor man&#39;s VPN.  Forwards over ssh.  Doesn&#39;t require admin.  Works with Linux and MacOS.  Supports DNS tunneling. | sshuttle | 13712 |
-| 72 |  [vaex](https://github.com/vaexio/vaex) | Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀 | vaexio | 8527 |
+| 69 |  [buku](https://github.com/jarun/buku) | :bookmark: Personal mini-web in text | jarun | 7268 |
+| 70 |  [onnx](https://github.com/onnx/onnx) | Open standard for machine learning interoperability | onnx | 21859 |
+| 71 |  [sshuttle](https://github.com/sshuttle/sshuttle) | Transparent proxy server that works as a poor man&#39;s VPN.  Forwards over ssh.  Doesn&#39;t require admin.  Works with Linux and MacOS.  Supports DNS tunneling. | sshuttle | 13714 |
+| 72 |  [vaex](https://github.com/vaexio/vaex) | Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀 | vaexio | 8528 |
 | 73 |  [Pyrlang](https://github.com/Pyrlang/Pyrlang) | Erlang node implemented in Python 3.5+ (Asyncio-based) supports Erlang distribution protocol OTP 25 to 29 | Pyrlang | 638 |
-| 74 |  [mkdocs-material](https://github.com/squidfunk/mkdocs-material) | Documentation that simply works | squidfunk | 27685 |
-| 75 |  [cheat.sh](https://github.com/chubin/cheat.sh) | the only cheat sheet you need | chubin | 41921 |
+| 74 |  [mkdocs-material](https://github.com/squidfunk/mkdocs-material) | Documentation that simply works | squidfunk | 27683 |
+| 75 |  [cheat.sh](https://github.com/chubin/cheat.sh) | the only cheat sheet you need | chubin | 41923 |
 | 76 |  [pywal](https://github.com/dylanaraps/pywal) | 🎨 Generate and change color-schemes on the fly. | dylanaraps | 9051 |
 | 77 |  [wechatircd](https://github.com/MaskRay/wechatircd) | ㊙用IRC客户端控制微信网页版 | MaskRay | 408 |
 | 78 |  [Data_Structures_and_Algorithm_Analysis_in_C](https://github.com/yagggi/Data_Structures_and_Algorithm_Analysis_in_C) | Implementation of ADT and algorithms in &amp;lt;&amp;lt;Data Structures and Algorithm Analysis in C (Second Edition)&amp;gt;&amp;gt; | yagggi | 1 |
@@ -1908,11 +1908,11 @@
 | 81 |  [honcho](https://github.com/nickstenning/honcho) | Honcho: a python clone of Foreman. For managing Procfile-based applications. | nickstenning | 1717 |
 | 82 |  [learn-regex](https://github.com/ziishaned/learn-regex) | Learn regex the easy way | ziishaned | 46018 |
 | 83 |  [jupyterhub](https://github.com/jupyterhub/jupyterhub) | Multi-user server for Jupyter notebooks | jupyterhub | 8370 |
-| 84 |  [algorithms](https://github.com/keon/algorithms) | Minimal examples of data structures and algorithms in Python | keon | 25596 |
-| 85 |  [mitmproxy](https://github.com/mitmproxy/mitmproxy) | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. | mitmproxy | 47703 |
+| 84 |  [algorithms](https://github.com/keon/algorithms) | Minimal examples of data structures and algorithms in Python | keon | 25598 |
+| 85 |  [mitmproxy](https://github.com/mitmproxy/mitmproxy) | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. | mitmproxy | 47727 |
 | 86 |  [python-patterns](https://github.com/faif/python-patterns) | A collection of design patterns/idioms in Python | faif | 43146 |
-| 87 |  [certbot](https://github.com/certbot/certbot) | Certbot is EFF&#39;s tool to obtain certs from Let&#39;s Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | certbot | 33388 |
-| 88 |  [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | :books: Freely available programming books | EbookFoundation | 403887 |
+| 87 |  [certbot](https://github.com/certbot/certbot) | Certbot is EFF&#39;s tool to obtain certs from Let&#39;s Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | certbot | 33390 |
+| 88 |  [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | :books: Freely available programming books | EbookFoundation | 403941 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -1954,157 +1954,157 @@
 | 1 |  [blazer](https://github.com/ankane/blazer) | Business intelligence made simple | ankane | 4811 |
 | 2 |  [petal](https://github.com/siaflab/petal) | A small language on Sonic Pi with similar syntax to TidalCycles | siaflab | 96 |
 | 3 |  [vim-elixir](https://github.com/elixir-editors/vim-elixir) | Vim configuration files for Elixir | elixir-editors | 1325 |
-| 4 |  [postal](https://github.com/postalserver/postal) | 📮 A fully featured open source mail delivery platform for incoming &amp; outgoing e-mail | postalserver | 17042 |
-| 5 |  [devdocs](https://github.com/freeCodeCamp/devdocs) | API Documentation Browser | freeCodeCamp | 39727 |
+| 4 |  [postal](https://github.com/postalserver/postal) | 📮 A fully featured open source mail delivery platform for incoming &amp; outgoing e-mail | postalserver | 17041 |
+| 5 |  [devdocs](https://github.com/freeCodeCamp/devdocs) | API Documentation Browser | freeCodeCamp | 39729 |
 | 6 |  [Portus](https://github.com/SUSE/Portus) | Authorization service and frontend for Docker registry (v2) | SUSE | 2972 |
-| 7 |  [discourse](https://github.com/discourse/discourse) | A platform for community discussion. Free, open, simple. | discourse | 48199 |
+| 7 |  [discourse](https://github.com/discourse/discourse) | A platform for community discussion. Free, open, simple. | discourse | 48204 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Rust
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [ralph-orchestrator](https://github.com/mikeyobrien/ralph-orchestrator) | An improved implementation of the Ralph Wiggum technique for autonomous AI agent orchestration | mikeyobrien | 3231 |
-| 2 |  [rtk](https://github.com/rtk-ai/rtk) | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies | rtk-ai | 90120 |
-| 3 |  [litebox](https://github.com/microsoft/litebox) | A security-focused library OS supporting kernel- and user-mode execution | microsoft | 3316 |
-| 4 |  [difftastic](https://github.com/Wilfred/difftastic) | a structural diff that understands syntax 🟥🟩 | Wilfred | 26395 |
-| 5 |  [workmux](https://github.com/raine/workmux) | git worktrees + tmux windows for zero-friction parallel dev | raine | 3120 |
-| 6 |  [agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | vercel-labs | 56406 |
-| 7 |  [yaak](https://github.com/mountain-loop/yaak) | The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬 | mountain-loop | 19642 |
-| 8 |  [zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | zed-industries | 97042 |
-| 9 |  [forgecode](https://github.com/tailcallhq/forgecode) | AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models | tailcallhq | 7640 |
-| 10 |  [Graphite](https://github.com/GraphiteEditor/Graphite) | Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine | GraphiteEditor | 28269 |
-| 11 |  [bevy](https://github.com/bevyengine/bevy) | A refreshingly simple data-driven game engine built in Rust | bevyengine | 50528 |
-| 12 |  [localdesktop.github.io](https://github.com/localdesktop/localdesktop.github.io) | Local Desktop helps you run a desktop Linux environment on your Android device. | localdesktop | 1745 |
+| 1 |  [ralph-orchestrator](https://github.com/mikeyobrien/ralph-orchestrator) | An improved implementation of the Ralph Wiggum technique for autonomous AI agent orchestration | mikeyobrien | 3232 |
+| 2 |  [rtk](https://github.com/rtk-ai/rtk) | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies | rtk-ai | 90200 |
+| 3 |  [litebox](https://github.com/microsoft/litebox) | A security-focused library OS supporting kernel- and user-mode execution | microsoft | 3317 |
+| 4 |  [difftastic](https://github.com/Wilfred/difftastic) | a structural diff that understands syntax 🟥🟩 | Wilfred | 26398 |
+| 5 |  [workmux](https://github.com/raine/workmux) | git worktrees + tmux windows for zero-friction parallel dev | raine | 3123 |
+| 6 |  [agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for AI agents | vercel-labs | 56465 |
+| 7 |  [yaak](https://github.com/mountain-loop/yaak) | The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬 | mountain-loop | 19647 |
+| 8 |  [zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | zed-industries | 97117 |
+| 9 |  [forgecode](https://github.com/tailcallhq/forgecode) | AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models | tailcallhq | 7641 |
+| 10 |  [Graphite](https://github.com/GraphiteEditor/Graphite) | Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine | GraphiteEditor | 28277 |
+| 11 |  [bevy](https://github.com/bevyengine/bevy) | A refreshingly simple data-driven game engine built in Rust | bevyengine | 50550 |
+| 12 |  [localdesktop.github.io](https://github.com/localdesktop/localdesktop.github.io) | Local Desktop helps you run a desktop Linux environment on your Android device. | localdesktop | 1747 |
 | 13 |  [home-mangler](https://github.com/home-mangler/home-mangler) | A friendly Nix profile manager | home-mangler | 34 |
 | 14 |  [memvid](https://github.com/memvid/memvid) | Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory. | memvid | 17460 |
-| 15 |  [mise](https://github.com/jdx/mise) | dev tools, env vars, task runner | jdx | 37119 |
-| 16 |  [sniffnet](https://github.com/GyulyVGC/sniffnet) | Comfortably monitor your network traffic 🕵️‍♂️ | GyulyVGC | 43918 |
-| 17 |  [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | Production-grade Rust-native trading engine with deterministic event-driven architecture | nautechsystems | 32386 |
-| 18 |  [niri](https://github.com/niri-wm/niri) | A scrollable-tiling Wayland compositor. | niri-wm | 29596 |
-| 19 |  [zoxide](https://github.com/ajeetdsouza/zoxide) | A smarter cd command. Supports all major shells. | ajeetdsouza | 41079 |
+| 15 |  [mise](https://github.com/jdx/mise) | dev tools, env vars, task runner | jdx | 37150 |
+| 16 |  [sniffnet](https://github.com/GyulyVGC/sniffnet) | Comfortably monitor your network traffic 🕵️‍♂️ | GyulyVGC | 43965 |
+| 17 |  [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) | Production-grade Rust-native trading engine with deterministic event-driven architecture | nautechsystems | 32398 |
+| 18 |  [niri](https://github.com/niri-wm/niri) | A scrollable-tiling Wayland compositor. | niri-wm | 29609 |
+| 19 |  [zoxide](https://github.com/ajeetdsouza/zoxide) | A smarter cd command. Supports all major shells. | ajeetdsouza | 41091 |
 | 20 |  [fastforge](https://github.com/fastforgedev/fastforge) | Ship every app faster to your users — Build, package, and publish with one clear configuration. Target popular distribution formats and app stores while fitting naturally into your CI/CD pipeline. | fastforgedev | 1157 |
-| 21 |  [gdext](https://github.com/godot-rust/gdext) | Rust bindings for Godot 4 | godot-rust | 5498 |
-| 22 |  [tabby](https://github.com/TabbyML/tabby) | Self-hosted AI coding assistant | TabbyML | 33927 |
-| 23 |  [flox](https://github.com/flox/flox) | The Deterministic Foundation for your SDLC | flox | 4231 |
-| 24 |  [skim](https://github.com/skim-rs/skim) | Fuzzy Finder in rust! | skim-rs | 7038 |
-| 25 |  [colmena](https://github.com/nix-community/colmena) | A simple, stateless NixOS deployment tool [maintainer=@stepbrobd, @NickCao, @zhaofengli] | nix-community | 2508 |
-| 26 |  [ladybird](https://github.com/LadybirdBrowser/ladybird) | Truly independent web browser | LadybirdBrowser | 71981 |
+| 21 |  [gdext](https://github.com/godot-rust/gdext) | Rust bindings for Godot 4 | godot-rust | 5502 |
+| 22 |  [tabby](https://github.com/TabbyML/tabby) | Self-hosted AI coding assistant | TabbyML | 33926 |
+| 23 |  [flox](https://github.com/flox/flox) | The Deterministic Foundation for your SDLC | flox | 4232 |
+| 24 |  [skim](https://github.com/skim-rs/skim) | Fuzzy Finder in rust! | skim-rs | 7041 |
+| 25 |  [colmena](https://github.com/nix-community/colmena) | A simple, stateless NixOS deployment tool [maintainer=@stepbrobd, @NickCao, @zhaofengli] | nix-community | 2510 |
+| 26 |  [ladybird](https://github.com/LadybirdBrowser/ladybird) | Truly independent web browser | LadybirdBrowser | 72080 |
 | 27 |  [SeekStorm](https://github.com/SeekStorm/SeekStorm) | SeekStorm: vector &amp; lexical search - in-process library &amp; multi-tenancy server, in Rust. | SeekStorm | 1945 |
-| 28 |  [sail](https://github.com/lakehq/sail) | Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads. | lakehq | 3561 |
-| 29 |  [automerge](https://github.com/automerge/automerge) | A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically. | automerge | 6797 |
+| 28 |  [sail](https://github.com/lakehq/sail) | Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads. | lakehq | 3564 |
+| 29 |  [automerge](https://github.com/automerge/automerge) | A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically. | automerge | 6798 |
 | 30 |  [unbug](https://github.com/greymattergames/unbug) | Debug breakpoint assertions for Rust | greymattergames | 224 |
-| 31 |  [stalwart](https://github.com/stalwartlabs/stalwart) | All-in-one Mail &amp; Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV). | stalwartlabs | 16969 |
-| 32 |  [jan](https://github.com/janhq/jan) | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. | janhq | 46695 |
-| 33 |  [komorebi](https://github.com/LGUG2Z/komorebi) | A tiling window manager for Windows 🍉 | LGUG2Z | 15478 |
-| 34 |  [comprehensive-rust](https://github.com/google/comprehensive-rust) | This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust. | google | 33744 |
+| 31 |  [stalwart](https://github.com/stalwartlabs/stalwart) | All-in-one Mail &amp; Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV). | stalwartlabs | 16980 |
+| 32 |  [jan](https://github.com/janhq/jan) | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. | janhq | 46710 |
+| 33 |  [komorebi](https://github.com/LGUG2Z/komorebi) | A tiling window manager for Windows 🍉 | LGUG2Z | 15476 |
+| 34 |  [comprehensive-rust](https://github.com/google/comprehensive-rust) | This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust. | google | 33748 |
 | 35 |  [beamup](https://github.com/tsloughter/beamup) | Install and control active BEAM languages and components | tsloughter | 80 |
-| 36 |  [surrealdb](https://github.com/surrealdb/surrealdb) | A scalable, distributed, collaborative, document-graph database, for the realtime web | surrealdb | 33435 |
-| 37 |  [slatedb](https://github.com/slatedb/slatedb) | A cloud native embedded storage engine built on object storage. | slatedb | 3915 |
-| 38 |  [spacedrive](https://github.com/spacedriveapp/spacedrive) | Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. | spacedriveapp | 39844 |
-| 39 |  [gitbutler](https://github.com/gitbutlerapp/gitbutler) | The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte | gitbutlerapp | 22106 |
-| 40 |  [compio](https://github.com/compio-rs/compio) | A thread-per-core async Rust runtime with IOCP/io_uring/polling. | compio-rs | 1997 |
-| 41 |  [monoio](https://github.com/monoio-rs/monoio) | Rust async runtime based on io-uring. | monoio-rs | 5150 |
+| 36 |  [surrealdb](https://github.com/surrealdb/surrealdb) | A scalable, distributed, collaborative, document-graph database, for the realtime web | surrealdb | 33445 |
+| 37 |  [slatedb](https://github.com/slatedb/slatedb) | A cloud native embedded storage engine built on object storage. | slatedb | 3916 |
+| 38 |  [spacedrive](https://github.com/spacedriveapp/spacedrive) | Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust. | spacedriveapp | 39851 |
+| 39 |  [gitbutler](https://github.com/gitbutlerapp/gitbutler) | The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte | gitbutlerapp | 22110 |
+| 40 |  [compio](https://github.com/compio-rs/compio) | A thread-per-core async Rust runtime with IOCP/io_uring/polling. | compio-rs | 1998 |
+| 41 |  [monoio](https://github.com/monoio-rs/monoio) | Rust async runtime based on io-uring. | monoio-rs | 5151 |
 | 42 |  [maturin](https://github.com/PyO3/maturin) | Build and publish crates with pyo3, cffi and uniffi bindings as well as rust binaries as python packages | PyO3 | 5987 |
-| 43 |  [pyo3](https://github.com/PyO3/pyo3) | Rust bindings for the Python interpreter | PyO3 | 16492 |
-| 44 |  [qdrant](https://github.com/qdrant/qdrant) | Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/ | qdrant | 36064 |
+| 43 |  [pyo3](https://github.com/PyO3/pyo3) | Rust bindings for the Python interpreter | PyO3 | 16493 |
+| 44 |  [qdrant](https://github.com/qdrant/qdrant) | Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/ | qdrant | 36073 |
 | 45 |  [duct.rs](https://github.com/oconnor663/duct.rs) | a Rust library for running child processes | oconnor663 | 1047 |
 | 46 |  [openapi-tui](https://github.com/zaghaghi/openapi-tui) | Terminal UI to list, browse and run APIs defined with openapi spec. | zaghaghi | 1375 |
-| 47 |  [ratatui](https://github.com/ratatui/ratatui) | A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs | ratatui | 23610 |
+| 47 |  [ratatui](https://github.com/ratatui/ratatui) | A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs | ratatui | 23617 |
 | 48 |  [nix-installer](https://github.com/DeterminateSystems/nix-installer) | Install Nix and flakes with the fast and reliable Determinate Nix Installer, with over 7 million installs. | DeterminateSystems | 3738 |
-| 49 |  [leptos](https://github.com/leptos-rs/leptos) | Build fast web applications with Rust. | leptos-rs | 21637 |
-| 50 |  [comma](https://github.com/nix-community/comma) | Comma runs software without installing it. [maintainers=@Artturin,@burke,@DavHau] | nix-community | 1844 |
+| 49 |  [leptos](https://github.com/leptos-rs/leptos) | Build fast web applications with Rust. | leptos-rs | 21645 |
+| 50 |  [comma](https://github.com/nix-community/comma) | Comma runs software without installing it. [maintainers=@Artturin,@burke,@DavHau] | nix-community | 1846 |
 | 51 |  [mfio](https://github.com/memflow/mfio) | memflow I/O primitives | memflow | 82 |
-| 52 |  [typst](https://github.com/typst/typst) | A markup-based typesetting system that is powerful and easy to learn. | typst | 57906 |
-| 53 |  [postgresml](https://github.com/postgresml/postgresml) | Postgres with GPUs for ML/AI apps. | postgresml | 6839 |
-| 54 |  [pgcat](https://github.com/postgresml/pgcat) | PostgreSQL pooler with sharding, load balancing and failover support. | postgresml | 4046 |
-| 55 |  [lightningcss](https://github.com/parcel-bundler/lightningcss) | An extremely fast CSS parser, transformer, bundler, and minifier written in Rust. | parcel-bundler | 7753 |
-| 56 |  [eza](https://github.com/eza-community/eza) | A modern alternative to ls | eza-community | 24268 |
-| 57 |  [ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter and code formatter, written in Rust. | astral-sh | 51954 |
-| 58 |  [rustls](https://github.com/rustls/rustls) | A modern TLS library in Rust | rustls | 7943 |
-| 59 |  [lance](https://github.com/lance-format/lance) | Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and PyTorch with more integrations coming.. | lance-format | 7459 |
-| 60 |  [meilisearch](https://github.com/meilisearch/meilisearch) | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. | meilisearch | 60231 |
-| 61 |  [carbonyl](https://github.com/fathyb/carbonyl) | Chromium running inside your terminal | fathyb | 19633 |
+| 52 |  [typst](https://github.com/typst/typst) | A markup-based typesetting system that is powerful and easy to learn. | typst | 57925 |
+| 53 |  [postgresml](https://github.com/postgresml/postgresml) | Postgres with GPUs for ML/AI apps. | postgresml | 6838 |
+| 54 |  [pgcat](https://github.com/postgresml/pgcat) | PostgreSQL pooler with sharding, load balancing and failover support. | postgresml | 4047 |
+| 55 |  [lightningcss](https://github.com/parcel-bundler/lightningcss) | An extremely fast CSS parser, transformer, bundler, and minifier written in Rust. | parcel-bundler | 7754 |
+| 56 |  [eza](https://github.com/eza-community/eza) | A modern alternative to ls | eza-community | 24282 |
+| 57 |  [ruff](https://github.com/astral-sh/ruff) | An extremely fast Python linter and code formatter, written in Rust. | astral-sh | 51981 |
+| 58 |  [rustls](https://github.com/rustls/rustls) | A modern TLS library in Rust | rustls | 7945 |
+| 59 |  [lance](https://github.com/lance-format/lance) | Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and PyTorch with more integrations coming.. | lance-format | 7463 |
+| 60 |  [meilisearch](https://github.com/meilisearch/meilisearch) | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. | meilisearch | 60242 |
+| 61 |  [carbonyl](https://github.com/fathyb/carbonyl) | Chromium running inside your terminal | fathyb | 19631 |
 | 62 |  [trybuild](https://github.com/dtolnay/trybuild) | Test harness for ui tests of compiler diagnostics | dtolnay | 1019 |
 | 63 |  [tremor-runtime](https://github.com/tremor-rs/tremor-runtime) | Main Tremor Project Rust Codebase | tremor-rs | 931 |
-| 64 |  [devenv](https://github.com/cachix/devenv) | Fast, Declarative, Reproducible, and Composable Developer Environments using Nix | cachix | 7895 |
-| 65 |  [espanso](https://github.com/espanso/espanso) | A Privacy-first, Cross-platform Text Expander written in Rust | espanso | 14946 |
-| 66 |  [atuin](https://github.com/atuinsh/atuin) | ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines | atuinsh | 32991 |
+| 64 |  [devenv](https://github.com/cachix/devenv) | Fast, Declarative, Reproducible, and Composable Developer Environments using Nix | cachix | 7896 |
+| 65 |  [espanso](https://github.com/espanso/espanso) | A Privacy-first, Cross-platform Text Expander written in Rust | espanso | 14958 |
+| 66 |  [atuin](https://github.com/atuinsh/atuin) | ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines | atuinsh | 33010 |
 | 67 |  [kanal](https://github.com/fereidani/kanal) | The fast sync and async channel that Rust deserves | fereidani | 1775 |
-| 68 |  [rustpad](https://github.com/ekzhang/rustpad) | Efficient and minimal collaborative code editor, self-hosted, no database required | ekzhang | 4092 |
-| 69 |  [pgrx](https://github.com/pgcentralfoundation/pgrx) | Build Postgres Extensions with Rust! | pgcentralfoundation | 4850 |
+| 68 |  [rustpad](https://github.com/ekzhang/rustpad) | Efficient and minimal collaborative code editor, self-hosted, no database required | ekzhang | 4093 |
+| 69 |  [pgrx](https://github.com/pgcentralfoundation/pgrx) | Build Postgres Extensions with Rust! | pgcentralfoundation | 4855 |
 | 70 |  [poem](https://github.com/poem-web/poem) | A full-featured and easy-to-use web framework with the Rust programming language. | poem-web | 4471 |
-| 71 |  [warpgate](https://github.com/warp-tech/warpgate) | Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn&#39;t need additional client-side software | warp-tech | 8522 |
+| 71 |  [warpgate](https://github.com/warp-tech/warpgate) | Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn&#39;t need additional client-side software | warp-tech | 8535 |
 | 72 |  [rustle](https://github.com/pintariching/rustle) | Svelte compiler rewritten in Rust | pintariching | 1337 |
 | 73 |  [playwright-rust](https://github.com/octaltree/playwright-rust) | Playwright port to Rust | octaltree | 457 |
 | 74 |  [riff](https://github.com/DeterminateSystems/riff) | Riff automatically provides external dependencies for Rust projects, with support for other languages coming soon. | DeterminateSystems | 485 |
 | 75 |  [flavours](https://github.com/Misterio77/flavours) | 🎨💧 An easy to use base16 scheme manager that integrates with any workflow. | Misterio77 | 588 |
 | 76 |  [rust-lightning](https://github.com/lightningdevkit/rust-lightning) | Active development happens on git.rust-bitcoin.org, this repo is a mirror of https://git.rust-bitcoin.org/lightningdevkit/rust-lightning | lightningdevkit | 1377 |
-| 77 |  [nixpacks](https://github.com/railwayapp/nixpacks) | App source + Nix packages + Docker = Image | railwayapp | 3561 |
+| 77 |  [nixpacks](https://github.com/railwayapp/nixpacks) | App source + Nix packages + Docker = Image | railwayapp | 3560 |
 | 78 |  [materialize](https://github.com/MaterializeInc/materialize) | The live data layer for apps and AI agents. Create up-to-the-second views into your business, just using SQL | MaterializeInc | 6426 |
-| 79 |  [cross](https://github.com/cross-rs/cross) | “Zero setup” cross compilation and “cross testing” of Rust crates | cross-rs | 8376 |
+| 79 |  [cross](https://github.com/cross-rs/cross) | “Zero setup” cross compilation and “cross testing” of Rust crates | cross-rs | 8375 |
 | 80 |  [blueboat](https://github.com/losfair/blueboat) | All-in-one, multi-tenant serverless JavaScript runtime. | losfair | 1916 |
-| 81 |  [risingwave](https://github.com/risingwavelabs/risingwave) | Event streaming platform for agentic AI. Continuously ingest, transform, and serve event streams in real time, at scale. | risingwavelabs | 9463 |
-| 82 |  [neon](https://github.com/neondatabase/neon) | Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero. | neondatabase | 23520 |
-| 83 |  [encore](https://github.com/encoredev/encore) | Encore lets AI agents ship to production safely, at scale, in your own cloud. | encoredev | 12854 |
-| 84 |  [shuttle](https://github.com/shuttle-hq/shuttle) | Build &amp; ship backends without writing any infrastructure files. | shuttle-hq | 6898 |
-| 85 |  [OpenSK](https://github.com/google/OpenSK) | OpenSK is an open-source implementation for security keys written in Rust that supports both FIDO U2F and FIDO2 standards. | google | 3509 |
+| 81 |  [risingwave](https://github.com/risingwavelabs/risingwave) | Event streaming platform for agentic AI. Continuously ingest, transform, and serve event streams in real time, at scale. | risingwavelabs | 9464 |
+| 82 |  [neon](https://github.com/neondatabase/neon) | Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero. | neondatabase | 23528 |
+| 83 |  [encore](https://github.com/encoredev/encore) | Encore lets AI agents ship to production safely, at scale, in your own cloud. | encoredev | 12859 |
+| 84 |  [shuttle](https://github.com/shuttle-hq/shuttle) | Build &amp; ship backends without writing any infrastructure files. | shuttle-hq | 6897 |
+| 85 |  [OpenSK](https://github.com/google/OpenSK) | OpenSK is an open-source implementation for security keys written in Rust that supports both FIDO U2F and FIDO2 standards. | google | 3510 |
 | 86 |  [erldash](https://github.com/sile/erldash) | A simple, terminal-based Erlang dashboard written in Rust | sile | 177 |
-| 87 |  [swc](https://github.com/swc-project/swc) | Rust-based platform for the Web | swc-project | 34228 |
-| 88 |  [jj](https://github.com/jj-vcs/jj) | A Git-compatible VCS that is both simple and powerful | jj-vcs | 32921 |
-| 89 |  [polars](https://github.com/pola-rs/polars) | Extremely fast Query Engine for DataFrames, written in Rust | pola-rs | 40794 |
+| 87 |  [swc](https://github.com/swc-project/swc) | Rust-based platform for the Web | swc-project | 34229 |
+| 88 |  [jj](https://github.com/jj-vcs/jj) | A Git-compatible VCS that is both simple and powerful | jj-vcs | 32931 |
+| 89 |  [polars](https://github.com/pola-rs/polars) | Extremely fast Query Engine for DataFrames, written in Rust | pola-rs | 40799 |
 | 90 |  [skytable](https://github.com/skytable/skytable) | Skytable is a modern scalable NoSQL database with BlueQL, designed for performance, scalability and flexibility. Skytable gives you spaces, models, data types, complex collections and more to build powerful experiences | skytable | 2663 |
-| 91 |  [dioxus](https://github.com/DioxusLabs/dioxus) | Fullstack app framework for web, desktop, and mobile. | DioxusLabs | 40174 |
-| 92 |  [fish-shell](https://github.com/fish-shell/fish-shell) | The user-friendly command line shell. | fish-shell | 34667 |
-| 93 |  [databend](https://github.com/databendlabs/databend) | Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3. | databendlabs | 9532 |
-| 94 |  [git-cliff](https://github.com/orhun/git-cliff) | A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️ | orhun | 12484 |
+| 91 |  [dioxus](https://github.com/DioxusLabs/dioxus) | Fullstack app framework for web, desktop, and mobile. | DioxusLabs | 40182 |
+| 92 |  [fish-shell](https://github.com/fish-shell/fish-shell) | The user-friendly command line shell. | fish-shell | 34672 |
+| 93 |  [databend](https://github.com/databendlabs/databend) | Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3. | databendlabs | 9531 |
+| 94 |  [git-cliff](https://github.com/orhun/git-cliff) | A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️ | orhun | 12486 |
 | 95 |  [bonsaidb](https://github.com/khonsulabs/bonsaidb) | A developer-friendly document database that grows with you, written in Rust | khonsulabs | 1060 |
-| 96 |  [warp](https://github.com/warpdotdev/warp) | Warp is an agentic development environment, born out of the terminal. | warpdotdev | 66337 |
+| 96 |  [warp](https://github.com/warpdotdev/warp) | Warp is an agentic development environment, born out of the terminal. | warpdotdev | 66347 |
 | 97 |  [xunmi](https://github.com/tyrchen/xunmi) |  | tyrchen | 13 |
-| 98 |  [hurl](https://github.com/Orange-OpenSource/hurl) | Hurl, run and test HTTP requests with plain text. | Orange-OpenSource | 19453 |
-| 99 |  [below](https://github.com/facebookincubator/below) | A time traveling resource monitor for modern Linux systems | facebookincubator | 2555 |
+| 98 |  [hurl](https://github.com/Orange-OpenSource/hurl) | Hurl, run and test HTTP requests with plain text. | Orange-OpenSource | 19461 |
+| 99 |  [below](https://github.com/facebookincubator/below) | A time traveling resource monitor for modern Linux systems | facebookincubator | 2556 |
 | 100 |  [flowistry](https://github.com/willcrichton/flowistry) | Flowistry is an IDE plugin for Rust that helps you focus on relevant code. | willcrichton | 3081 |
 | 101 |  [gobang](https://github.com/TaKO8Ki/gobang) | A cross-platform TUI database management tool written in Rust | TaKO8Ki | 3327 |
 | 102 |  [rust-bert](https://github.com/guillaume-be/rust-bert) | Rust native ready-to-use NLP pipelines and transformer-based models (BERT, DistilBERT, GPT2,...) | guillaume-be | 3092 |
 | 103 |  [console](https://github.com/tokio-rs/console) | a debugger for async rust! | tokio-rs | 4626 |
 | 104 |  [geektime-rust](https://github.com/tyrchen/geektime-rust) | 我的极客时间 Rust 课程的代码仓库，随课程更新 | tyrchen | 1447 |
-| 105 |  [axum](https://github.com/tokio-rs/axum) | HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity | tokio-rs | 28240 |
+| 105 |  [axum](https://github.com/tokio-rs/axum) | HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity | tokio-rs | 28252 |
 | 106 |  [chromiumoxide](https://github.com/mattsse/chromiumoxide) | Chrome Devtools Protocol rust API | mattsse | 1459 |
-| 107 |  [gitui](https://github.com/gitui-org/gitui) | Blazing 💥 fast terminal-ui for git written in rust 🦀 | gitui-org | 22719 |
-| 108 |  [zellij](https://github.com/zellij-org/zellij) | A terminal workspace with batteries included | zellij-org | 36646 |
+| 107 |  [gitui](https://github.com/gitui-org/gitui) | Blazing 💥 fast terminal-ui for git written in rust 🦀 | gitui-org | 22728 |
+| 108 |  [zellij](https://github.com/zellij-org/zellij) | A terminal workspace with batteries included | zellij-org | 36665 |
 | 109 |  [franz](https://github.com/scrogson/franz) | A Kafka client library for Erlang/Elixir based on librdkafka implemented as a safe Rust NIF. | scrogson | 37 |
 | 110 |  [gluon](https://github.com/gluon-lang/gluon) | A static, type inferred and embeddable language written in Rust. | gluon-lang | 3473 |
 | 111 |  [redbpf](https://github.com/foniod/redbpf) | Rust library for building and running BPF/eBPF modules | foniod | 1718 |
-| 112 |  [cxx](https://github.com/dtolnay/cxx) | Safe interop between Rust and C++ | dtolnay | 6966 |
-| 113 |  [tokenizers](https://github.com/huggingface/tokenizers) | 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production | huggingface | 11402 |
-| 114 |  [cursive](https://github.com/gyscos/cursive) | A Text User Interface library for the Rust programming language | gyscos | 4873 |
+| 112 |  [cxx](https://github.com/dtolnay/cxx) | Safe interop between Rust and C++ | dtolnay | 6967 |
+| 113 |  [tokenizers](https://github.com/huggingface/tokenizers) | 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production | huggingface | 11417 |
+| 114 |  [cursive](https://github.com/gyscos/cursive) | A Text User Interface library for the Rust programming language | gyscos | 4874 |
 | 115 |  [ernie](https://github.com/hauleth/ernie) | Efficient binary encoding for your data (based on Erlang&#39;s External Terms Format) | hauleth | 37 |
-| 116 |  [tickrs](https://github.com/tarkah/tickrs) | Realtime ticker data in your terminal 📈 | tarkah | 1717 |
-| 117 |  [amethyst](https://github.com/amethyst/amethyst) | Data-oriented and data-driven game engine written in Rust | amethyst | 8038 |
+| 116 |  [tickrs](https://github.com/tarkah/tickrs) | Realtime ticker data in your terminal 📈 | tarkah | 1718 |
+| 117 |  [amethyst](https://github.com/amethyst/amethyst) | Data-oriented and data-driven game engine written in Rust | amethyst | 8039 |
 | 118 |  [calamine](https://github.com/tafia/calamine) | A pure Rust Excel/OpenDocument SpreadSheets file reader: rust on metal sheets | tafia | 2495 |
-| 119 |  [druid](https://github.com/linebender/druid) | A data-first Rust-native UI design toolkit. | linebender | 9695 |
-| 120 |  [oha](https://github.com/hatoo/oha) | Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation. | hatoo | 10816 |
+| 119 |  [druid](https://github.com/linebender/druid) | A data-first Rust-native UI design toolkit. | linebender | 9694 |
+| 120 |  [oha](https://github.com/hatoo/oha) | Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation. | hatoo | 10817 |
 | 121 |  [toydb](https://github.com/erikgrinaker/toydb) | Distributed SQL database in Rust, written as an educational project | erikgrinaker | 7317 |
-| 122 |  [tauri](https://github.com/tauri-apps/tauri) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | tauri-apps | 113725 |
-| 123 |  [deno](https://github.com/denoland/deno) | A modern runtime for JavaScript and TypeScript. | denoland | 109143 |
-| 124 |  [volta](https://github.com/volta-cli/volta) | Volta: JS Toolchains as Code. ⚡ | volta-cli | 13053 |
+| 122 |  [tauri](https://github.com/tauri-apps/tauri) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | tauri-apps | 113775 |
+| 123 |  [deno](https://github.com/denoland/deno) | A modern runtime for JavaScript and TypeScript. | denoland | 109146 |
+| 124 |  [volta](https://github.com/volta-cli/volta) | Volta: JS Toolchains as Code. ⚡ | volta-cli | 13052 |
 | 125 |  [flutter-rs](https://github.com/flutter-rs/flutter-rs) | Build beautiful desktop apps with flutter and rust. 🌠 (wip) | flutter-rs | 2111 |
-| 126 |  [evcxr](https://github.com/evcxr/evcxr) |  | evcxr | 6547 |
-| 127 |  [awesome-rust](https://github.com/rust-unofficial/awesome-rust) | A curated list of Rust code and resources. | rust-unofficial | 61537 |
+| 126 |  [evcxr](https://github.com/evcxr/evcxr) |  | evcxr | 6548 |
+| 127 |  [awesome-rust](https://github.com/rust-unofficial/awesome-rust) | A curated list of Rust code and resources. | rust-unofficial | 61573 |
 | 128 |  [dodrio](https://github.com/fitzgen/dodrio) | A fast, bump-allocated virtual DOM library for Rust and WebAssembly. | fitzgen | 1234 |
 | 129 |  [open_cl_elixir](https://github.com/elbow-jason/open_cl_elixir) | OpenCL bindings in Elixir | elbow-jason | 8 |
-| 130 |  [Rust](https://github.com/TheAlgorithms/Rust) | All Algorithms implemented in Rust | TheAlgorithms | 26274 |
-| 131 |  [pueue](https://github.com/Nukesor/pueue) | :stars: Manage your shell commands. | Nukesor | 6500 |
-| 132 |  [sqlx](https://github.com/transact-rs/sqlx) | 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite. | transact-rs | 17883 |
+| 130 |  [Rust](https://github.com/TheAlgorithms/Rust) | All Algorithms implemented in Rust | TheAlgorithms | 26279 |
+| 131 |  [pueue](https://github.com/Nukesor/pueue) | :stars: Manage your shell commands. | Nukesor | 6504 |
+| 132 |  [sqlx](https://github.com/transact-rs/sqlx) | 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite. | transact-rs | 17884 |
 | 133 |  [quaint](https://github.com/prisma/quaint) | SQL Query AST and Visitor for Rust | prisma | 573 |
 | 134 |  [webapp.rs](https://github.com/saschagrunert/webapp.rs) | A web application completely written in Rust. 🌍 | saschagrunert | 2255 |
-| 135 |  [lemmy](https://github.com/LemmyNet/lemmy) | 🐀 A decentralised discussion platform for communities. | LemmyNet | 14715 |
-| 136 |  [iced](https://github.com/iced-rs/iced) | A cross-platform GUI library for Rust, inspired by Elm | iced-rs | 32304 |
+| 135 |  [lemmy](https://github.com/LemmyNet/lemmy) | 🐀 A decentralised discussion platform for communities. | LemmyNet | 14717 |
+| 136 |  [iced](https://github.com/iced-rs/iced) | A cross-platform GUI library for Rust, inspired by Elm | iced-rs | 32318 |
 | 137 |  [path-tree](https://github.com/viz-rs/path-tree) | path-tree is a lightweight high performance HTTP request router for Rust | viz-rs | 135 |
-| 138 |  [just](https://github.com/casey/just) | 🤖 Just a command runner | casey | 37120 |
+| 138 |  [just](https://github.com/casey/just) | 🤖 Just a command runner | casey | 37128 |
 | 139 |  [hashbrown](https://github.com/rust-lang/hashbrown) | Rust port of Google&#39;s SwissTable hash map | rust-lang | 3033 |
-| 140 |  [navi](https://github.com/denisidoro/navi) | An interactive cheatsheet tool for the command-line | denisidoro | 17937 |
-| 141 |  [starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | starship | 61186 |
+| 140 |  [navi](https://github.com/denisidoro/navi) | An interactive cheatsheet tool for the command-line | denisidoro | 17940 |
+| 141 |  [starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | starship | 61197 |
 | 142 |  [serde-prefix](https://github.com/jonathan-s/serde-prefix) | Allows you to use a macro prefix_all to prefix every attribute in structs and enums on serialization | jonathan-s | 12 |
 | 143 |  [imagecli](https://github.com/theotherphil/imagecli) | A command line image processing tool | theotherphil | 262 |
 | 144 |  [firefly](https://github.com/GetFirefly/firefly) | An alternative BEAM implementation, designed for WebAssembly | GetFirefly | 3580 |
@@ -2112,59 +2112,59 @@
 | 146 |  [xsv](https://github.com/BurntSushi/xsv) | A fast CSV command line toolkit written in Rust. | BurntSushi | 10826 |
 | 147 |  [bastion](https://github.com/bastion-rs/bastion) | Highly-available Distributed Fault-tolerant Runtime | bastion-rs | 2914 |
 | 148 |  [fst](https://github.com/BurntSushi/fst) | Represent large sets and maps compactly with finite state transducers. | BurntSushi | 2132 |
-| 149 |  [vector](https://github.com/vectordotdev/vector) | A high-performance observability data pipeline. | vectordotdev | 23118 |
-| 150 |  [cube](https://github.com/cube-js/cube) | 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics | cube-js | 21433 |
+| 149 |  [vector](https://github.com/vectordotdev/vector) | A high-performance observability data pipeline. | vectordotdev | 23127 |
+| 150 |  [cube](https://github.com/cube-js/cube) | 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics | cube-js | 21447 |
 | 151 |  [tui-rs](https://github.com/fdehau/tui-rs) | Build terminal user interfaces and dashboards using Rust | fdehau | 10852 |
 | 152 |  [lightbeam](https://github.com/CraneStation/lightbeam) | Lightbeam has moved and now lives in the Wasmtime repository! | CraneStation | 252 |
-| 153 |  [rayon](https://github.com/rayon-rs/rayon) | Rayon: A data parallelism library for Rust | rayon-rs | 13615 |
-| 154 |  [diem](https://github.com/diem/diem) | Diem’s mission is to build a trusted and innovative financial network that empowers people and businesses around the world. | diem | 16654 |
-| 155 |  [rust-clippy](https://github.com/rust-lang/rust-clippy) | A bunch of lints to catch common mistakes and improve your Rust code. Book: https://doc.rust-lang.org/clippy/ | rust-lang | 13762 |
-| 156 |  [makepad](https://github.com/makepad/makepad) | Makepad is a creative software development platform for Rust that compiles to wasm/webGL, osx/metal, windows/dx11 linux/opengl | makepad | 7660 |
-| 157 |  [reqwest](https://github.com/seanmonstar/reqwest) | An easy and powerful Rust HTTP Client | seanmonstar | 12037 |
-| 158 |  [talent-plan](https://github.com/pingcap/talent-plan) | open source training courses about distributed database and distributed systems | pingcap | 11071 |
+| 153 |  [rayon](https://github.com/rayon-rs/rayon) | Rayon: A data parallelism library for Rust | rayon-rs | 13618 |
+| 154 |  [diem](https://github.com/diem/diem) | Diem’s mission is to build a trusted and innovative financial network that empowers people and businesses around the world. | diem | 16656 |
+| 155 |  [rust-clippy](https://github.com/rust-lang/rust-clippy) | A bunch of lints to catch common mistakes and improve your Rust code. Book: https://doc.rust-lang.org/clippy/ | rust-lang | 13764 |
+| 156 |  [makepad](https://github.com/makepad/makepad) | Makepad is a creative software development platform for Rust that compiles to wasm/webGL, osx/metal, windows/dx11 linux/opengl | makepad | 7661 |
+| 157 |  [reqwest](https://github.com/seanmonstar/reqwest) | An easy and powerful Rust HTTP Client | seanmonstar | 12039 |
+| 158 |  [talent-plan](https://github.com/pingcap/talent-plan) | open source training courses about distributed database and distributed systems | pingcap | 11072 |
 | 159 |  [chalk](https://github.com/rust-lang/chalk) | An implementation and definition of the Rust trait system using a PROLOG-like logic solver | rust-lang | 2025 |
 | 160 |  [runtime](https://github.com/rustasync/runtime) | Empowering everyone to build asynchronous software | rustasync | 852 |
 | 161 |  [eir](https://github.com/eirproject/eir) | Erlang ecosystem common IR | eirproject | 252 |
-| 162 |  [wgpu](https://github.com/gfx-rs/wgpu) | A cross-platform, safe, pure-Rust graphics API. | gfx-rs | 18832 |
+| 162 |  [wgpu](https://github.com/gfx-rs/wgpu) | A cross-platform, safe, pure-Rust graphics API. | gfx-rs | 18850 |
 | 163 |  [neovim-gtk](https://github.com/daa84/neovim-gtk) | gtk ui for neovim | daa84 | 720 |
 | 164 |  [actix-web](https://github.com/actix/actix-web) | Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust. | actix | 25039 |
-| 165 |  [diesel](https://github.com/diesel-rs/diesel) | A safe, extensible ORM and Query Builder for Rust | diesel-rs | 14306 |
-| 166 |  [firecracker](https://github.com/firecracker-microvm/firecracker) | Secure and fast microVMs for serverless computing. | firecracker-microvm | 38566 |
+| 165 |  [diesel](https://github.com/diesel-rs/diesel) | A safe, extensible ORM and Query Builder for Rust | diesel-rs | 14308 |
+| 166 |  [firecracker](https://github.com/firecracker-microvm/firecracker) | Secure and fast microVMs for serverless computing. | firecracker-microvm | 38581 |
 | 167 |  [sonic](https://github.com/valeriansaliou/sonic) | 🦔 Fast, lightweight &amp; schema-less search backend. An alternative to Elasticsearch that runs on a few MBs of RAM. | valeriansaliou | 21405 |
-| 168 |  [servo](https://github.com/servo/servo) | Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications. | servo | 38938 |
-| 169 |  [write-you-a-haskell](https://github.com/sdiehl/write-you-a-haskell) | Building a modern functional compiler from first principles. | sdiehl | 3497 |
-| 170 |  [hexyl](https://github.com/sharkdp/hexyl) | A command-line hex viewer | sharkdp | 10411 |
-| 171 |  [rustler](https://github.com/rusterlium/rustler) | Safe Rust bridge for creating Erlang NIF functions | rusterlium | 4908 |
-| 172 |  [crossbeam](https://github.com/crossbeam-rs/crossbeam) | Tools for concurrent programming in Rust | crossbeam-rs | 8728 |
+| 168 |  [servo](https://github.com/servo/servo) | Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications. | servo | 38968 |
+| 169 |  [write-you-a-haskell](https://github.com/sdiehl/write-you-a-haskell) | Building a modern functional compiler from first principles. | sdiehl | 3498 |
+| 170 |  [hexyl](https://github.com/sharkdp/hexyl) | A command-line hex viewer | sharkdp | 10412 |
+| 171 |  [rustler](https://github.com/rusterlium/rustler) | Safe Rust bridge for creating Erlang NIF functions | rusterlium | 4909 |
+| 172 |  [crossbeam](https://github.com/crossbeam-rs/crossbeam) | Tools for concurrent programming in Rust | crossbeam-rs | 8729 |
 | 173 |  [enigma](https://github.com/archseer/enigma) | An Erlang VM implementation in Rust | archseer | 1093 |
-| 174 |  [gleam](https://github.com/gleam-lang/gleam) | ⭐️ A friendly language for building type-safe, scalable systems! | gleam-lang | 22133 |
+| 174 |  [gleam](https://github.com/gleam-lang/gleam) | ⭐️ A friendly language for building type-safe, scalable systems! | gleam-lang | 22134 |
 | 175 |  [alma](https://github.com/r-darwish/alma) | Create Arch Linux based bootable USB drives | r-darwish | 391 |
 | 176 |  [raft-rs](https://github.com/tikv/raft-rs) | Raft distributed consensus algorithm implemented in Rust. | tikv | 3434 |
 | 177 |  [neon](https://github.com/neon-bindings/neon) | Rust bindings for writing safe and fast native Node.js modules. | neon-bindings | 8436 |
-| 178 |  [ripgrep](https://github.com/BurntSushi/ripgrep) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | BurntSushi | 71049 |
+| 178 |  [ripgrep](https://github.com/BurntSushi/ripgrep) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | BurntSushi | 71079 |
 | 179 |  [artifact](https://github.com/vitiral/artifact) | The open source design documentation tool for everybody | vitiral | 559 |
 | 180 |  [rusty-genes](https://github.com/mithi/rusty-genes) | Genetic algorithm implementation in Rust with animated visualizations in Python | mithi | 144 |
-| 181 |  [nom](https://github.com/rust-bakery/nom) | Rust parser combinator framework | rust-bakery | 10496 |
+| 181 |  [nom](https://github.com/rust-bakery/nom) | Rust parser combinator framework | rust-bakery | 10497 |
 | 182 |  [ErlangRT](https://github.com/kvakvs/ErlangRT) | Erlang Replacement Therapy. Another attempt to make Erlang runtime (BEAM emulator) in Rust. Good news: I know what to do. Bad news: I have no clue how to Rust | kvakvs | 603 |
 | 183 |  [nannou](https://github.com/nannou-org/nannou) | A Creative Coding Framework for Rust. | nannou-org | 6794 |
 | 184 |  [topgrade](https://github.com/r-darwish/topgrade) | Upgrade everything | r-darwish | 3300 |
 | 185 |  [rust](https://github.com/tensorflow/rust) | Rust language bindings for TensorFlow | tensorflow | 5479 |
 | 186 |  [actix](https://github.com/actix/actix) | Actor framework for Rust. | actix | 9283 |
-| 187 |  [yew](https://github.com/yewstack/yew) | Rust / Wasm framework for creating reliable and efficient web applications | yewstack | 32875 |
+| 187 |  [yew](https://github.com/yewstack/yew) | Rust / Wasm framework for creating reliable and efficient web applications | yewstack | 32876 |
 | 188 |  [xi-editor](https://github.com/xi-editor/xi-editor) | A modern editor with a backend written in Rust. | xi-editor | 19781 |
-| 189 |  [alacritty](https://github.com/alacritty/alacritty) | A cross-platform, OpenGL terminal emulator. | alacritty | 66487 |
-| 190 |  [hyper](https://github.com/hyperium/hyper) | An HTTP library for Rust | hyperium | 16561 |
+| 189 |  [alacritty](https://github.com/alacritty/alacritty) | A cross-platform, OpenGL terminal emulator. | alacritty | 66490 |
+| 190 |  [hyper](https://github.com/hyperium/hyper) | An HTTP library for Rust | hyperium | 16563 |
 | 191 |  [rustfmt](https://github.com/rust-lang/rustfmt) | Format Rust code | rust-lang | 7068 |
-| 192 |  [code](https://github.com/nikivdev/code) |  | nikivdev | 21099 |
+| 192 |  [code](https://github.com/nikivdev/code) |  | nikivdev | 21098 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## SCSS
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [NES.css](https://github.com/nostalgic-css/NES.css) | NES-style CSS Framework \| ファミコン風CSSフレームワーク | nostalgic-css | 21876 |
+| 1 |  [NES.css](https://github.com/nostalgic-css/NES.css) | NES-style CSS Framework \| ファミコン風CSSフレームワーク | nostalgic-css | 21875 |
 | 2 |  [hugo-theme-even](https://github.com/olOwOlo/hugo-theme-even) | 🚀 A super concise theme for Hugo https://hugo-theme-even.netlify.app | olOwOlo | 2089 |
-| 3 |  [hacker101](https://github.com/Hacker0x01/hacker101) | Source code for Hacker101.com - a free online web and mobile security class. | Hacker0x01 | 14677 |
+| 3 |  [hacker101](https://github.com/Hacker0x01/hacker101) | Source code for Hacker101.com - a free online web and mobile security class. | Hacker0x01 | 14680 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -2174,14 +2174,14 @@
 | 1 |  [scala3](https://github.com/scala/scala3) | The Scala 3 compiler, also known as Dotty. | scala | 6348 |
 | 2 |  [feral](https://github.com/typelevel/feral) | Feral cats are homeless, feral functions are serverless | typelevel | 195 |
 | 3 |  [smithy4s](https://github.com/disneystreaming/smithy4s) | https://disneystreaming.github.io/smithy4s/ | disneystreaming | 404 |
-| 4 |  [the-algorithm](https://github.com/twitter/the-algorithm) | Source code for the X Recommendation Algorithm | twitter | 74140 |
+| 4 |  [the-algorithm](https://github.com/twitter/the-algorithm) | Source code for the X Recommendation Algorithm | twitter | 74141 |
 | 5 |  [scalatra](https://github.com/scalatra/scalatra) | Tiny Scala high-performance, async web framework, inspired by Sinatra | scalatra | 2650 |
 | 6 |  [scala-exercises](https://github.com/scala-exercises/scala-exercises) | The easy way to learn Scala. | scala-exercises | 2649 |
 | 7 |  [eqwalizer](https://github.com/WhatsApp/eqwalizer) | A type-checker for Erlang | WhatsApp | 547 |
 | 8 |  [tapir](https://github.com/softwaremill/tapir) | Rapid development of self-documenting APIs | softwaremill | 1476 |
-| 9 |  [mill](https://github.com/com-lihaoyi/mill) | A better build tool for Java, Scala and Kotlin: Simpler than Maven, easier than Gradle, with 3-7x faster dev workflows than other JVM build tools | com-lihaoyi | 2809 |
+| 9 |  [mill](https://github.com/com-lihaoyi/mill) | A better build tool for Java, Scala and Kotlin: Simpler than Maven, easier than Gradle, with 3-7x faster dev workflows than other JVM build tools | com-lihaoyi | 2810 |
 | 10 |  [scala-cli](https://github.com/VirtusLab/scala-cli) | Scala CLI is a command-line tool to interact with the Scala language. It lets you compile, run, test, and package your Scala code (and more!) | VirtusLab | 647 |
-| 11 |  [zio](https://github.com/zio/zio) | ZIO — A type-safe, composable library for async and concurrent programming in Scala | zio | 4444 |
+| 11 |  [zio](https://github.com/zio/zio) | ZIO — A type-safe, composable library for async and concurrent programming in Scala | zio | 4445 |
 | 12 |  [scalaz](https://github.com/scalaz/scalaz) | Principled Functional Programming in Scala | scalaz | 4671 |
 | 13 |  [scala-collection-compat](https://github.com/scala/scala-collection-compat) | makes some Scala 2.13 APIs (primarily collections, also some others) available on 2.11 and 2.12, to aid cross-building | scala | 210 |
 | 14 |  [decline](https://github.com/bkirwi/decline) | A composable command-line parser for Scala. | bkirwi | 678 |
@@ -2194,75 +2194,75 @@
 | 21 |  [fs2-rabbit](https://github.com/profunktor/fs2-rabbit) | :rabbit: RabbitMQ stream-based client built on top of Fs2 | profunktor | 160 |
 | 22 |  [rabbitmq-scala-client](https://github.com/avast/rabbitmq-scala-client) | Scala wrapper over standard RabbitMQ Java client library | avast | 38 |
 | 23 |  [spire](https://github.com/typelevel/spire) | Powerful new number types and numeric abstractions for Scala. | typelevel | 1772 |
-| 24 |  [akka-core](https://github.com/akka/akka-core) | A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments. | akka | 13297 |
-| 25 |  [circe](https://github.com/circe/circe) | Yet another JSON library for Scala | circe | 2540 |
+| 24 |  [akka-core](https://github.com/akka/akka-core) | A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments. | akka | 13298 |
+| 25 |  [circe](https://github.com/circe/circe) | Yet another JSON library for Scala | circe | 2541 |
 | 26 |  [finagle](https://github.com/twitter/finagle) | A fault tolerant, protocol-agnostic RPC system | twitter | 8868 |
 | 27 |  [ScalaPB](https://github.com/scalapb/ScalaPB) | Protocol buffer compiler for Scala. | scalapb | 1344 |
 | 28 |  [slick](https://github.com/slick/slick) | Slick (Scala Language Integrated Connection Kit) is a modern database query and access library for Scala | slick | 2667 |
 | 29 |  [sangria](https://github.com/sangria-graphql/sangria) | Scala GraphQL implementation | sangria-graphql | 1960 |
 | 30 |  [zio-quill](https://github.com/zio/zio-quill) | Compile-time Language Integrated Queries for Scala | zio | 2167 |
-| 31 |  [cats](https://github.com/typelevel/cats) | Lightweight, modular, and extensible library for functional programming. | typelevel | 5482 |
+| 31 |  [cats](https://github.com/typelevel/cats) | Lightweight, modular, and extensible library for functional programming. | typelevel | 5484 |
 | 32 |  [metals](https://github.com/scalameta/metals) | Scala language server with rich IDE features 🚀 | scalameta | 2350 |
 | 33 |  [sbt-assembly](https://github.com/sbt/sbt-assembly) | Deploy über-JARs. Restart processes. (port of codahale/assembly-sbt) | sbt | 1962 |
-| 34 |  [elasticmq](https://github.com/softwaremill/elasticmq) | In-memory message queue with an Amazon SQS-compatible interface. Runs stand-alone or embedded. | softwaremill | 2970 |
-| 35 |  [lila](https://github.com/lichess-org/lila) | ♞ lichess.org: the forever free, adless and open source chess server ♞ | lichess-org | 19149 |
-| 36 |  [prisma1](https://github.com/prisma/prisma1) | 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL &amp; MongoDB) [deprecated] | prisma | 16357 |
+| 34 |  [elasticmq](https://github.com/softwaremill/elasticmq) | In-memory message queue with an Amazon SQS-compatible interface. Runs stand-alone or embedded. | softwaremill | 2971 |
+| 35 |  [lila](https://github.com/lichess-org/lila) | ♞ lichess.org: the forever free, adless and open source chess server ♞ | lichess-org | 19159 |
+| 36 |  [prisma1](https://github.com/prisma/prisma1) | 💾 Database Tools incl. ORM, Migrations and Admin UI (Postgres, MySQL &amp; MongoDB) [deprecated] | prisma | 16358 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Shell
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [superpowers](https://github.com/obra/superpowers) | An agentic skills framework &amp; software development methodology that works. | obra | 339203 |
+| 1 |  [superpowers](https://github.com/obra/superpowers) | An agentic skills framework &amp; software development methodology that works. | obra | 339748 |
 | 2 |  [nix-direnv](https://github.com/nix-community/nix-direnv) | A fast, persistent use_nix/use_flake implementation for direnv [maintainer=@Mic92 / @bbenne10] | nix-community | 2847 |
 | 3 |  [riak-forked](https://github.com/OpenRiak/riak-forked) | Archive of the forked repository - use the repo linked below | OpenRiak | 112 |
 | 4 |  [nixos-anywhere](https://github.com/nix-community/nixos-anywhere) | Install NixOS everywhere via SSH [maintainers=@Mic92 @Lassulus @phaer @Enzime @a-kenji] | nix-community | 3674 |
 | 5 |  [rofi](https://github.com/adi1090x/rofi) | A huge collection of Rofi based custom Applets, Launchers &amp; Powermenus. | adi1090x | 8867 |
-| 6 |  [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) | Collections of awesome neovim plugins. | rockerBOO | 21672 |
+| 6 |  [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) | Collections of awesome neovim plugins. | rockerBOO | 21673 |
 | 7 |  [tmux-better-mouse-mode](https://github.com/NHDaly/tmux-better-mouse-mode) | A tmux plugin to better manage and configure the mouse. | NHDaly | 990 |
-| 8 |  [tmux-fzf](https://github.com/sainnhe/tmux-fzf) | Use fzf to manage your tmux work environment! | sainnhe | 1528 |
-| 9 |  [vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator) | Seamless navigation between tmux panes and vim splits | christoomey | 6324 |
+| 8 |  [tmux-fzf](https://github.com/sainnhe/tmux-fzf) | Use fzf to manage your tmux work environment! | sainnhe | 1527 |
+| 9 |  [vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator) | Seamless navigation between tmux panes and vim splits | christoomey | 6325 |
 | 10 |  [tmux-prefix-highlight](https://github.com/tmux-plugins/tmux-prefix-highlight) | Plugin that highlights when you press tmux prefix key | tmux-plugins | 674 |
 | 11 |  [tmux-pain-control](https://github.com/tmux-plugins/tmux-pain-control) | standard pane key-bindings for tmux | tmux-plugins | 873 |
 | 12 |  [tmux-menus](https://github.com/jaclu/tmux-menus) | Tmux plugin, Popup menus to help with managing your environment | jaclu | 548 |
-| 13 |  [tpm](https://github.com/tmux-plugins/tpm) | Tmux Plugin Manager | tmux-plugins | 15231 |
+| 13 |  [tpm](https://github.com/tmux-plugins/tpm) | Tmux Plugin Manager | tmux-plugins | 15235 |
 | 14 |  [nix-env.fish](https://github.com/lilyball/nix-env.fish) | Nix environment setup for the fish shell | lilyball | 303 |
-| 15 |  [super-linter](https://github.com/super-linter/super-linter) | Combination of multiple linters to run as a GitHub Action or standalone | super-linter | 10704 |
+| 15 |  [super-linter](https://github.com/super-linter/super-linter) | Combination of multiple linters to run as a GitHub Action or standalone | super-linter | 10705 |
 | 16 |  [simplenetes](https://github.com/simplenetes-io/simplenetes) | The sns tool is used to manage the full life cycle of your Simplenetes clusters. It integrates with the Simplenetes Podcompiler project podc to compile pods. | simplenetes-io | 762 |
 | 17 |  [kubectl-smart](https://github.com/FingerLiu/kubectl-smart) | A kubectl plugin that makes kubectl smart with name search.Type less letters!Save more life! | FingerLiu | 9 |
 | 18 |  [follow-me-install-kubernetes-cluster](https://github.com/opsnull/follow-me-install-kubernetes-cluster) | 和我一步步部署 kubernetes 集群 | opsnull | 7507 |
 | 19 |  [scalaenv](https://github.com/scalaenv/scalaenv) | Groom your app&#39;s Scala environment with scalaenv like rbenv :). Support offered for all official versions, including dotty and scala3! | scalaenv | 124 |
 | 20 |  [rofi-bluetooth](https://github.com/nickclyde/rofi-bluetooth) | 🔷 A script that generates a rofi menu that uses bluetoothctl to connect to bluetooth devices and display status info. | nickclyde | 623 |
-| 21 |  [winapps](https://github.com/Fmstrat/winapps) | Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the native OS, including Nautilus integration. | Fmstrat | 10264 |
-| 22 |  [nb](https://github.com/xwmx/nb) | CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning &amp; syncing, Pandoc conversion, + more, in a single portable script. | xwmx | 8506 |
+| 21 |  [winapps](https://github.com/Fmstrat/winapps) | Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNOME/KDE as if they were a part of the native OS, including Nautilus integration. | Fmstrat | 10265 |
+| 22 |  [nb](https://github.com/xwmx/nb) | CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning &amp; syncing, Pandoc conversion, + more, in a single portable script. | xwmx | 8507 |
 | 23 |  [vscode-dev-containers](https://github.com/microsoft/vscode-dev-containers) | NOTE: Most of the contents of this repository have been migrated to the new devcontainers GitHub org (https://github.com/devcontainers). See https://github.com/devcontainers/template-starter and https://github.com/devcontainers/feature-starter for information on creating your own! | microsoft | 4739 |
-| 24 |  [Docker-OSX](https://github.com/sickcodes/Docker-OSX) | Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers. | sickcodes | 53043 |
+| 24 |  [Docker-OSX](https://github.com/sickcodes/Docker-OSX) | Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers. | sickcodes | 53044 |
 | 25 |  [message-db](https://github.com/message-db/message-db) | Microservice native message and event store for Postgres | message-db | 1652 |
 | 26 |  [awesome-git-hooks](https://github.com/CompSciLauren/awesome-git-hooks) | :anchor: A curated list of awesome git hooks | CompSciLauren | 1195 |
 | 27 |  [public-sans](https://github.com/uswds/public-sans) | A strong, neutral, principles-driven, open source typeface for text or display | uswds | 4761 |
 | 28 |  [TabNine](https://github.com/codota/TabNine) | AI Code Completions | codota | 10748 |
-| 29 |  [papers-we-love](https://github.com/papers-we-love/papers-we-love) | Papers from the computer science community to read and discuss. | papers-we-love | 112450 |
+| 29 |  [papers-we-love](https://github.com/papers-we-love/papers-we-love) | Papers from the computer science community to read and discuss. | papers-we-love | 112482 |
 | 30 |  [voidrice](https://github.com/LukeSmithxyz/voidrice) | My dotfiles (deployed by LARBS) | LukeSmithxyz | 4471 |
 | 31 |  [mons](https://github.com/Ventto/mons) | POSIX Shell script to quickly manage monitors on X | Ventto | 644 |
 | 32 |  [smartcd](https://github.com/cxreg/smartcd) | Alter your bash (or zsh) environment as you cd | cxreg | 685 |
-| 33 |  [pi-hole](https://github.com/pi-hole/pi-hole) | A black hole for Internet advertisements | pi-hole | 62792 |
-| 34 |  [awesome-terminal-fonts](https://github.com/gabrielelana/awesome-terminal-fonts) | Tools and instructions on how to have awesome symbols in a terminal with a monospace font | gabrielelana | 2526 |
-| 35 |  [terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy) | 💥 A curated list of Terminal frameworks, plugins &amp; resources for CLI lovers. | k4m4 | 13164 |
+| 33 |  [pi-hole](https://github.com/pi-hole/pi-hole) | A black hole for Internet advertisements | pi-hole | 62808 |
+| 34 |  [awesome-terminal-fonts](https://github.com/gabrielelana/awesome-terminal-fonts) | Tools and instructions on how to have awesome symbols in a terminal with a monospace font | gabrielelana | 2525 |
+| 35 |  [terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy) | 💥 A curated list of Terminal frameworks, plugins &amp; resources for CLI lovers. | k4m4 | 13165 |
 | 36 |  [asdf-elixir](https://github.com/asdf-vm/asdf-elixir) | Elixir plugin for asdf version manager | asdf-vm | 528 |
 | 37 |  [asdf-erlang](https://github.com/asdf-vm/asdf-erlang) | Erlang plugin for asdf version manager | asdf-vm | 533 |
-| 38 |  [zplug](https://github.com/zplug/zplug) | A next-generation plugin manager for zsh — manage plugins, commands, and themes from GitHub, Bitbucket, oh-my-zsh, prezto, and more with parallel installation and lazy loading. | zplug | 6049 |
-| 39 |  [pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) | 📖 A collection of pure bash alternatives to external processes. | dylanaraps | 41700 |
-| 40 |  [dotfiles](https://github.com/dikiaap/dotfiles) | Get ready for dotfiles. Contains i3, i3blocks, rofi, dunst, picom, vim, tmux, and zsh. | dikiaap | 1487 |
+| 38 |  [zplug](https://github.com/zplug/zplug) | A next-generation plugin manager for zsh — manage plugins, commands, and themes from GitHub, Bitbucket, oh-my-zsh, prezto, and more with parallel installation and lazy loading. | zplug | 6048 |
+| 39 |  [pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) | 📖 A collection of pure bash alternatives to external processes. | dylanaraps | 41699 |
+| 40 |  [dotfiles](https://github.com/dikiaap/dotfiles) | Get ready for dotfiles. Contains i3, i3blocks, rofi, dunst, picom, vim, tmux, and zsh. | dikiaap | 1488 |
 | 41 |  [betterlockscreen](https://github.com/betterlockscreen/betterlockscreen) | 🍀 sweet looking lockscreen for linux system | betterlockscreen | 2652 |
 | 42 |  [edeliver](https://github.com/edeliver/edeliver) | Deployment for Elixir and Erlang | edeliver | 1972 |
 | 43 |  [vscode](https://github.com/rainglow/vscode) | 320+ color themes for Visual Studio Code. | rainglow | 1327 |
 | 44 |  [awesome-zsh-plugins](https://github.com/unixorn/awesome-zsh-plugins) | A collection of ZSH frameworks, plugins, themes and tutorials. | unixorn | 18182 |
 | 45 |  [geometry](https://github.com/geometry-zsh/geometry) | geometry is a minimal, composable zsh prompt | geometry-zsh | 1004 |
 | 46 |  [rust-cross](https://github.com/japaric/rust-cross) | Everything you need to know about cross compiling Rust programs! | japaric | 2552 |
-| 47 |  [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) | Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1300 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources, XRDB, Remmina, Termite, XFCE, Tilda, FreeBSD VT, Terminator, Kitty, Windows, Visual Studio,, Ghostty, and dozens more | mbadolato | 27354 |
+| 47 |  [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) | Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1300 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources, XRDB, Remmina, Termite, XFCE, Tilda, FreeBSD VT, Terminator, Kitty, Windows, Visual Studio,, Ghostty, and dozens more | mbadolato | 27356 |
 | 48 |  [build-linux](https://github.com/MichielDerhaeg/build-linux) | A short tutorial about building Linux based operating systems. | MichielDerhaeg | 5197 |
-| 49 |  [dotfiles](https://github.com/mathiasbynens/dotfiles) | :wrench: .files, including ~/.macos — sensible hacker defaults for macOS | mathiasbynens | 31529 |
-| 50 |  [OSX-KVM](https://github.com/kholia/OSX-KVM) | Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is available now to avoid spammy issues. No Mac system is required. | kholia | 23896 |
+| 49 |  [dotfiles](https://github.com/mathiasbynens/dotfiles) | :wrench: .files, including ~/.macos — sensible hacker defaults for macOS | mathiasbynens | 31526 |
+| 50 |  [OSX-KVM](https://github.com/kholia/OSX-KVM) | Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! Only commercial (paid) support is available now to avoid spammy issues. No Mac system is required. | kholia | 23897 |
 | 51 |  [git-extras](https://github.com/tj/git-extras) | GIT utilities -- repo summary, repl, changelog population, author commit percentages and more | tj | 18128 |
 
 **[⬆ Back to Index](#-contents)**
@@ -2270,7 +2270,7 @@
 ## Smalltalk
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [gtoolkit](https://github.com/feenkcom/gtoolkit) | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contextual micro tools. | feenkcom | 1611 |
+| 1 |  [gtoolkit](https://github.com/feenkcom/gtoolkit) | Glamorous Toolkit is the Moldable Development Environment. It empowers you to make systems explainable through contextual micro tools. | feenkcom | 1612 |
 | 2 |  [pharo](https://github.com/pharo-project/pharo) | Pharo is a dynamic reflective pure object-oriented language supporting live programming inspired by Smalltalk. | pharo-project | 1523 |
 
 **[⬆ Back to Index](#-contents)**
@@ -2278,147 +2278,147 @@
 ## Swift
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [Easydict](https://github.com/tisfeng/Easydict) | 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text. | tisfeng | 15647 |
-| 2 |  [Ice](https://github.com/jordanbaird/Ice) | Powerful menu bar manager for macOS | jordanbaird | 30241 |
-| 3 |  [Runestone](https://github.com/simonbs/Runestone) | 📝 Performant plain text editor for iOS with syntax highlighting, line numbers, invisible characters and much more. | simonbs | 3267 |
+| 1 |  [Easydict](https://github.com/tisfeng/Easydict) | 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text. | tisfeng | 15656 |
+| 2 |  [Ice](https://github.com/jordanbaird/Ice) | Powerful menu bar manager for macOS | jordanbaird | 30251 |
+| 3 |  [Runestone](https://github.com/simonbs/Runestone) | 📝 Performant plain text editor for iOS with syntax highlighting, line numbers, invisible characters and much more. | simonbs | 3268 |
 | 4 |  [vimac](https://github.com/nchudleigh/vimac) | Productive macOS keyboard-driven navigation | nchudleigh | 3699 |
-| 5 |  [UTM](https://github.com/utmapp/UTM) | Virtual machines for iOS and macOS | utmapp | 37369 |
+| 5 |  [UTM](https://github.com/utmapp/UTM) | Virtual machines for iOS and macOS | utmapp | 37380 |
 | 6 |  [macos-key-cast](https://github.com/karaggeorge/macos-key-cast) | Log keys pressed on macOS. Useful for screen recordings and presentations. | karaggeorge | 254 |
-| 7 |  [iina](https://github.com/iina/iina) | The modern video player for macOS. | iina | 47561 |
+| 7 |  [iina](https://github.com/iina/iina) | The modern video player for macOS. | iina | 47580 |
 | 8 |  [token-core-ios](https://github.com/consenlabs/token-core-ios) | a blockchain private key management library on iOS | consenlabs | 878 |
 | 9 |  [Money](https://github.com/Flight-School/Money) | A precise, type-safe representation of a monetary amount in a given currency | Flight-School | 906 |
-| 10 |  [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) | Shadowsocks GUI client for mac OS | shadowsocks | 32862 |
+| 10 |  [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) | Shadowsocks GUI client for mac OS | shadowsocks | 32860 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## TeX
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [milewski-ctfp-pdf](https://github.com/hmemcpy/milewski-ctfp-pdf) | Bartosz Milewski&#39;s &#39;Category Theory for Programmers&#39; unofficial PDF and LaTeX source | hmemcpy | 11745 |
-| 2 |  [vimtex](https://github.com/lervag/vimtex) | VimTeX: A modern Vim and neovim filetype plugin for LaTeX files. | lervag | 6425 |
+| 1 |  [milewski-ctfp-pdf](https://github.com/hmemcpy/milewski-ctfp-pdf) | Bartosz Milewski&#39;s &#39;Category Theory for Programmers&#39; unofficial PDF and LaTeX source | hmemcpy | 11748 |
+| 2 |  [vimtex](https://github.com/lervag/vimtex) | VimTeX: A modern Vim and neovim filetype plugin for LaTeX files. | lervag | 6426 |
 | 3 |  [erlang-in-anger](https://github.com/heroku/erlang-in-anger) | A little guide about how to be the Erlang medic in a time of war. It is first and foremost a collection of tips and tricks to help understand where failures come from, and a dictionary of different code snippets and practices that helped developers debug production systems that were built in Erlang. | heroku | 176 |
-| 4 |  [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) | The most cited deep learning papers | terryum | 26198 |
+| 4 |  [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) | The most cited deep learning papers | terryum | 26200 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## TypeScript
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [paseo](https://github.com/getpaseo/paseo) | Orchestrate multiple coding agents from desktop and mobile | getpaseo | 28251 |
-| 2 |  [openclaw](https://github.com/openclaw/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | openclaw | 396325 |
-| 3 |  [readest](https://github.com/readest/readest) | Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience. | readest | 27406 |
-| 4 |  [OpenCut](https://github.com/OpenCut-app/OpenCut) | The open-source CapCut alternative | OpenCut-app | 100577 |
-| 5 |  [onlook](https://github.com/onlook-dev/onlook) | The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World&#39;s best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code. | onlook-dev | 28357 |
-| 6 |  [LayaAir](https://github.com/layabox/LayaAir) | LayaAir is a fully platform rendering engine with rich 2D/3D rendering capabilities and a mature integrated development platform | layabox | 2276 |
-| 7 |  [solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript library for building user interfaces. | solidjs | 37113 |
-| 8 |  [context7](https://github.com/upstash/context7) | Context7 Platform -- Up-to-date docs for AI agents | upstash | 66517 |
-| 9 |  [cline](https://github.com/cline/cline) | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. | cline | 72215 |
-| 10 |  [scalar](https://github.com/scalar/scalar) | Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support | scalar | 16567 |
+| 1 |  [paseo](https://github.com/getpaseo/paseo) | Orchestrate multiple coding agents from desktop and mobile | getpaseo | 28324 |
+| 2 |  [openclaw](https://github.com/openclaw/openclaw) | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | openclaw | 396371 |
+| 3 |  [readest](https://github.com/readest/readest) | Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience. | readest | 27438 |
+| 4 |  [OpenCut](https://github.com/OpenCut-app/OpenCut) | The open-source CapCut alternative | OpenCut-app | 100640 |
+| 5 |  [onlook](https://github.com/onlook-dev/onlook) | The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World&#39;s best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code. | onlook-dev | 28373 |
+| 6 |  [LayaAir](https://github.com/layabox/LayaAir) | LayaAir is a fully platform rendering engine with rich 2D/3D rendering capabilities and a mature integrated development platform | layabox | 2277 |
+| 7 |  [solid](https://github.com/solidjs/solid) | A declarative, efficient, and flexible JavaScript library for building user interfaces. | solidjs | 37120 |
+| 8 |  [context7](https://github.com/upstash/context7) | Context7 Platform -- Up-to-date docs for AI agents | upstash | 66565 |
+| 9 |  [cline](https://github.com/cline/cline) | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. | cline | 72243 |
+| 10 |  [scalar](https://github.com/scalar/scalar) | Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　📖 Beautiful API References　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　✨ 1st-Class OpenAPI/Swagger Support | scalar | 16569 |
 | 11 |  [openops](https://github.com/openops-cloud/openops) | The batteries-included, No-Code FinOps automation platform, with the AI you trust. | openops-cloud | 1088 |
 | 12 |  [rive-react-native](https://github.com/rive-app/rive-react-native) | Legacy React Native runtime for Rive, the agent-native 2D and 3D engine for games, apps, and interactive UI. The new Nitro-based runtime is rive-app/rive-nitro-react-native. | rive-app | 789 |
 | 13 |  [studio](https://github.com/outerbase/studio) | A lightweight Database GUI in your browser. It supports connecting to Postgres, MySQL, and SQLite. | outerbase | 6019 |
-| 14 |  [dokploy](https://github.com/Dokploy/dokploy) | Open Source Alternative to Vercel, Netlify and Heroku. | Dokploy | 39101 |
+| 14 |  [dokploy](https://github.com/Dokploy/dokploy) | Open Source Alternative to Vercel, Netlify and Heroku. | Dokploy | 39117 |
 | 15 |  [gpt-crawler](https://github.com/BuilderIO/gpt-crawler) | Crawl a site to generate knowledge files to create your own custom GPT from a URL | BuilderIO | 22410 |
-| 16 |  [pragmatic-drag-and-drop](https://github.com/atlassian/pragmatic-drag-and-drop) | Fast drag and drop for any experience on any tech stack | atlassian | 12809 |
-| 17 |  [Roo-Code](https://github.com/RooCodeInc/Roo-Code) | Roo Code gives you a whole dev team of AI agents in your code editor. | RooCodeInc | 24213 |
-| 18 |  [plane](https://github.com/makeplane/plane) | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage. | makeplane | 64323 |
-| 19 |  [sharedb](https://github.com/share/sharedb) | Realtime database backend based on Operational Transformation (OT) | share | 6569 |
-| 20 |  [electric](https://github.com/neondatabase/electric) | The agent platform built on sync. | neondatabase | 10448 |
-| 21 |  [pglite](https://github.com/electric-sql/pglite) | Embeddable Postgres with real-time, reactive bindings. | electric-sql | 16460 |
+| 16 |  [pragmatic-drag-and-drop](https://github.com/atlassian/pragmatic-drag-and-drop) | Fast drag and drop for any experience on any tech stack | atlassian | 12808 |
+| 17 |  [Roo-Code](https://github.com/RooCodeInc/Roo-Code) | Roo Code gives you a whole dev team of AI agents in your code editor. | RooCodeInc | 24216 |
+| 18 |  [plane](https://github.com/makeplane/plane) | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage. | makeplane | 64373 |
+| 19 |  [sharedb](https://github.com/share/sharedb) | Realtime database backend based on Operational Transformation (OT) | share | 6568 |
+| 20 |  [electric](https://github.com/neondatabase/electric) | The agent platform built on sync. | neondatabase | 10450 |
+| 21 |  [pglite](https://github.com/electric-sql/pglite) | Embeddable Postgres with real-time, reactive bindings. | electric-sql | 16464 |
 | 22 |  [rss-to-email](https://github.com/bdevos/rss-to-email) | Scheduled RSS to Email with Github Actions | bdevos | 31 |
 | 23 |  [formik](https://github.com/jaredpalmer/formik) | Build forms in React, without the tears 😭 | jaredpalmer | 34293 |
-| 24 |  [ui](https://github.com/shadcn-ui/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. | shadcn-ui | 130794 |
-| 25 |  [astro](https://github.com/withastro/astro) | The web framework for content-driven websites. | withastro | 64644 |
+| 24 |  [ui](https://github.com/shadcn-ui/ui) | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own. | shadcn-ui | 130901 |
+| 25 |  [astro](https://github.com/withastro/astro) | The web framework for content-driven websites. | withastro | 64666 |
 | 26 |  [logseq-plugin-agenda](https://github.com/haydenull/logseq-plugin-agenda) | A calendar, task manager and daily planner plugin for logseq | haydenull | 998 |
-| 27 |  [nixos-and-flakes-book](https://github.com/ryan4yin/nixos-and-flakes-book) | :hammer_and_wrench: :heart: Want to know NixOS &amp; Flakes in detail? Looking for a beginner-friendly tutorial? Then you&#39;ve come to the right place!  想要学习使用 NixOS 与 Flakes 吗？在寻找一份新手友好的教程？那你可来对地方了！ | ryan4yin | 3355 |
-| 28 |  [supabase](https://github.com/supabase/supabase) | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. | supabase | 116048 |
-| 29 |  [zustand](https://github.com/pmndrs/zustand) | 🐻 Bear necessities for state management in React | pmndrs | 59129 |
-| 30 |  [ClickStack](https://github.com/ClickHouse/ClickStack) | Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry. | ClickHouse | 10125 |
+| 27 |  [nixos-and-flakes-book](https://github.com/ryan4yin/nixos-and-flakes-book) | :hammer_and_wrench: :heart: Want to know NixOS &amp; Flakes in detail? Looking for a beginner-friendly tutorial? Then you&#39;ve come to the right place!  想要学习使用 NixOS 与 Flakes 吗？在寻找一份新手友好的教程？那你可来对地方了！ | ryan4yin | 3356 |
+| 28 |  [supabase](https://github.com/supabase/supabase) | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. | supabase | 116102 |
+| 29 |  [zustand](https://github.com/pmndrs/zustand) | 🐻 Bear necessities for state management in React | pmndrs | 59132 |
+| 30 |  [ClickStack](https://github.com/ClickHouse/ClickStack) | Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry. | ClickHouse | 10129 |
 | 31 |  [setup-graalvm](https://github.com/graalvm/setup-graalvm) | Set up your GitHub Actions workflow with a specific GraalVM distribution. | graalvm | 220 |
 | 32 |  [openplayground](https://github.com/nat/openplayground) | An LLM playground you can run on your laptop | nat | 6334 |
 | 33 |  [docz](https://github.com/pedronauck/docz) | ✍ It has never been so easy to document your things! | pedronauck | 23550 |
-| 34 |  [bit](https://github.com/teambit/bit) | AI-powered development workspaces with reusable components, architectural clarity and zero overhead. | teambit | 18501 |
+| 34 |  [bit](https://github.com/teambit/bit) | AI-powered development workspaces with reusable components, architectural clarity and zero overhead. | teambit | 18503 |
 | 35 |  [openblocks](https://github.com/openblocks-dev/openblocks) | 🔥 🔥 🔥 The Open Source Retool Alternative | openblocks-dev | 6245 |
-| 36 |  [headlessui](https://github.com/tailwindlabs/headlessui) | Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS. | tailwindlabs | 28861 |
-| 37 |  [remeda](https://github.com/remeda/remeda) | A utility library for JavaScript and TypeScript. | remeda | 5459 |
-| 38 |  [catppuccin](https://github.com/catppuccin/catppuccin) | 😸 Soothing pastel theme for the high-spirited! | catppuccin | 20035 |
-| 39 |  [AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. | toeverything | 82998 |
+| 36 |  [headlessui](https://github.com/tailwindlabs/headlessui) | Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS. | tailwindlabs | 28863 |
+| 37 |  [remeda](https://github.com/remeda/remeda) | A utility library for JavaScript and TypeScript. | remeda | 5460 |
+| 38 |  [catppuccin](https://github.com/catppuccin/catppuccin) | 😸 Soothing pastel theme for the high-spirited! | catppuccin | 20033 |
+| 39 |  [AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. | toeverything | 83045 |
 | 40 |  [jupyter-book](https://github.com/jupyter-book/jupyter-book) | Create beautiful, publication-quality books and documents from computational content. | jupyter-book | 4300 |
 | 41 |  [jupyterlab-git](https://github.com/jupyterlab/jupyterlab-git) | A Git extension for JupyterLab | jupyterlab | 1615 |
-| 42 |  [bytebase](https://github.com/bytebase/bytebase) | Database governance built for humans and agents — controlling changes and access across every major database. | bytebase | 14792 |
-| 43 |  [heroui](https://github.com/heroui-inc/heroui) | 🚀 Beautiful, fast and modern React UI library. (Previously NextUI) | heroui-inc | 31444 |
-| 44 |  [xstate](https://github.com/statelyai/xstate) | State machines, statecharts, and actors for complex logic | statelyai | 30658 |
-| 45 |  [rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop) | Container Management and Kubernetes on the Desktop | rancher-sandbox | 7444 |
+| 42 |  [bytebase](https://github.com/bytebase/bytebase) | Database governance built for humans and agents — controlling changes and access across every major database. | bytebase | 14796 |
+| 43 |  [heroui](https://github.com/heroui-inc/heroui) | 🚀 Beautiful, fast and modern React UI library. (Previously NextUI) | heroui-inc | 31450 |
+| 44 |  [xstate](https://github.com/statelyai/xstate) | State machines, statecharts, and actors for complex logic | statelyai | 30665 |
+| 45 |  [rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop) | Container Management and Kubernetes on the Desktop | rancher-sandbox | 7445 |
 | 46 |  [sdow](https://github.com/jwngr/sdow) | Six Degrees of Wikipedia | jwngr | 1903 |
 | 47 |  [openvscode-server](https://github.com/gitpod-io/openvscode-server) | Run upstream VS Code on a remote machine with access through a modern web browser from any device, anywhere. | gitpod-io | 6212 |
-| 48 |  [milkdown](https://github.com/Milkdown/milkdown) | 🍼 Plugin driven WYSIWYG  markdown editor framework. | Milkdown | 12140 |
+| 48 |  [milkdown](https://github.com/Milkdown/milkdown) | 🍼 Plugin driven WYSIWYG  markdown editor framework. | Milkdown | 12141 |
 | 49 |  [vega-lite](https://github.com/vega/vega-lite) | A concise grammar of interactive graphics, built on Vega. | vega | 5587 |
-| 50 |  [slidev](https://github.com/slidevjs/slidev) | Presentation Slides for Developers | slidevjs | 49865 |
+| 50 |  [slidev](https://github.com/slidevjs/slidev) | Presentation Slides for Developers | slidevjs | 49871 |
 | 51 |  [elm-spa](https://github.com/ryan-haskell/elm-spa) | single page apps made easy | ryan-haskell | 464 |
-| 52 |  [React95](https://github.com/React95/React95) | A React components library with Win95 UI | React95 | 3848 |
-| 53 |  [focalboard](https://github.com/mattermost-community/focalboard) | Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana. | mattermost-community | 26588 |
-| 54 |  [tensorboard](https://github.com/tensorflow/tensorboard) | TensorFlow&#39;s Visualization Toolkit | tensorflow | 7258 |
-| 55 |  [github1s](https://github.com/conwnet/github1s) | One second to read GitHub code with VS Code. | conwnet | 23317 |
+| 52 |  [React95](https://github.com/React95/React95) | A React components library with Win95 UI | React95 | 3849 |
+| 53 |  [focalboard](https://github.com/mattermost-community/focalboard) | Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana. | mattermost-community | 26590 |
+| 54 |  [tensorboard](https://github.com/tensorflow/tensorboard) | TensorFlow&#39;s Visualization Toolkit | tensorflow | 7259 |
+| 55 |  [github1s](https://github.com/conwnet/github1s) | One second to read GitHub code with VS Code. | conwnet | 23320 |
 | 56 |  [diagram-maker](https://github.com/awslabs/diagram-maker) | A library to display an interactive editor for any graph-like data. | awslabs | 2416 |
-| 57 |  [playwright](https://github.com/microsoft/playwright) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | microsoft | 102684 |
+| 57 |  [playwright](https://github.com/microsoft/playwright) | Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. | microsoft | 102769 |
 | 58 |  [urql](https://github.com/urql-graphql/urql) | The highly customizable and versatile GraphQL client with which you add on features like normalized caching as you grow. | urql-graphql | 8987 |
 | 59 |  [elm-debug-transformer](https://github.com/kraklin/elm-debug-transformer) | Transform Elm Debug.log output into nice log object with custom formatter | kraklin | 171 |
 | 60 |  [react-styleguidist](https://github.com/styleguidist/react-styleguidist) | Isolated React component development environment with a living style guide | styleguidist | 11043 |
-| 61 |  [FigmaToCode](https://github.com/bernaferrari/FigmaToCode) | Generate responsive pages and apps on HTML, Tailwind, Flutter and SwiftUI. | bernaferrari | 5314 |
-| 62 |  [foam](https://github.com/foambubble/foam) | A personal knowledge management and sharing system for VSCode | foambubble | 17534 |
-| 63 |  [image-actions](https://github.com/calibreapp/image-actions) | A Github Action that automatically compresses JPEGs, PNGs, WebPs &amp; AVIFs in Pull Requests. | calibreapp | 1577 |
-| 64 |  [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | nilbuild | 373950 |
-| 65 |  [expo](https://github.com/expo/expo) | An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web. | expo | 54133 |
+| 61 |  [FigmaToCode](https://github.com/bernaferrari/FigmaToCode) | Generate responsive pages and apps on HTML, Tailwind, Flutter and SwiftUI. | bernaferrari | 5317 |
+| 62 |  [foam](https://github.com/foambubble/foam) | A personal knowledge management and sharing system for VSCode | foambubble | 17536 |
+| 63 |  [image-actions](https://github.com/calibreapp/image-actions) | A Github Action that automatically compresses JPEGs, PNGs, WebPs &amp; AVIFs in Pull Requests. | calibreapp | 1576 |
+| 64 |  [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | Interactive roadmaps, guides and other educational content to help developers grow in their careers. | nilbuild | 374011 |
+| 65 |  [expo](https://github.com/expo/expo) | An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web. | expo | 54142 |
 | 66 |  [fluentui](https://github.com/microsoft/fluentui) | Fluent UI web represents a collection of utilities, React components, and web components for building web applications. | microsoft | 20474 |
 | 67 |  [vscode-elixir-ls](https://github.com/elixir-lsp/vscode-elixir-ls) | Elixir language support and debugger for VS Code, powered by ElixirLS. | elixir-lsp | 600 |
-| 68 |  [hoppscotch](https://github.com/hoppscotch/hoppscotch) | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem &amp; Cloud • Web, Desktop &amp; CLI • Open-Source Alternative to Postman, Insomnia | hoppscotch | 81124 |
-| 69 |  [markmap](https://github.com/markmap/markmap) | Build mindmaps with plain text | markmap | 13378 |
+| 68 |  [hoppscotch](https://github.com/hoppscotch/hoppscotch) | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem &amp; Cloud • Web, Desktop &amp; CLI • Open-Source Alternative to Postman, Insomnia | hoppscotch | 81133 |
+| 69 |  [markmap](https://github.com/markmap/markmap) | Build mindmaps with plain text | markmap | 13382 |
 | 70 |  [azuredatastudio](https://github.com/microsoft/azuredatastudio) | Azure Data Studio is a data management and development tool with connectivity to popular cloud and on-premises databases. Azure Data Studio supports Windows, macOS, and Linux, with immediate capability to connect to Azure SQL and SQL Server. Browse the extension library for more database support options including MySQL, PostgreSQL, and MongoDB. | microsoft | 7667 |
 | 71 |  [gistpad](https://github.com/lostintangent/gistpad) | 📘 VS Code extension for managing and sharing code snippets, notes and interactive samples using GitHub Gists | lostintangent | 1061 |
-| 72 |  [maildev](https://github.com/maildev/maildev) | :mailbox: SMTP Server + Web Interface for viewing and testing emails during development. | maildev | 6170 |
+| 72 |  [maildev](https://github.com/maildev/maildev) | :mailbox: SMTP Server + Web Interface for viewing and testing emails during development. | maildev | 6172 |
 | 73 |  [pev2](https://github.com/dalibo/pev2) | Postgres Explain Visualizer 2 | dalibo | 3626 |
-| 74 |  [marktext](https://github.com/marktext/marktext) | 📝A simple and elegant markdown editor, available for Linux, macOS and Windows. | marktext | 65005 |
-| 75 |  [utterances](https://github.com/utterance/utterances) | :crystal_ball: A lightweight comments widget built on GitHub issues | utterance | 9713 |
-| 76 |  [altair](https://github.com/altair-graphql/altair) | ✨⚡️ A feature-rich GraphQL Client for all platforms. | altair-graphql | 5440 |
-| 77 |  [graphql-playground](https://github.com/graphql/graphql-playground) | 🎮  GraphQL IDE for better development workflows (GraphQL Subscriptions, interactive docs &amp; collaboration) | graphql | 8812 |
-| 78 |  [docusaurus](https://github.com/meta/docusaurus) | Easy to maintain open source documentation websites. | meta | 66921 |
-| 79 |  [table](https://github.com/TanStack/table) | 🤖 Headless UI for building powerful tables &amp; datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table | TanStack | 28728 |
+| 74 |  [marktext](https://github.com/marktext/marktext) | 📝A simple and elegant markdown editor, available for Linux, macOS and Windows. | marktext | 65046 |
+| 75 |  [utterances](https://github.com/utterance/utterances) | :crystal_ball: A lightweight comments widget built on GitHub issues | utterance | 9715 |
+| 76 |  [altair](https://github.com/altair-graphql/altair) | ✨⚡️ A feature-rich GraphQL Client for all platforms. | altair-graphql | 5441 |
+| 77 |  [graphql-playground](https://github.com/graphql/graphql-playground) | 🎮  GraphQL IDE for better development workflows (GraphQL Subscriptions, interactive docs &amp; collaboration) | graphql | 8810 |
+| 78 |  [docusaurus](https://github.com/meta/docusaurus) | Easy to maintain open source documentation websites. | meta | 66937 |
+| 79 |  [table](https://github.com/TanStack/table) | 🤖 Headless UI for building powerful tables &amp; datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table | TanStack | 28735 |
 | 80 |  [craco](https://github.com/dilanx/craco) | Create React App Configuration Override, an easy and comprehensible configuration layer for Create React App. | dilanx | 7397 |
-| 81 |  [storybook](https://github.com/storybookjs/storybook) | Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation | storybookjs | 91972 |
+| 81 |  [storybook](https://github.com/storybookjs/storybook) | Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation | storybookjs | 91986 |
 | 82 |  [purgecss](https://github.com/FullHuman/purgecss) | Remove unused CSS | FullHuman | 8048 |
-| 83 |  [brotli](https://github.com/google/brotli) | Brotli compression format | google | 15246 |
-| 84 |  [styled-components](https://github.com/styled-components/styled-components) | Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API. | styled-components | 40992 |
-| 85 |  [tailwindcss](https://github.com/tailwindlabs/tailwindcss) | A utility-first CSS framework for rapid UI development. | tailwindlabs | 99200 |
+| 83 |  [brotli](https://github.com/google/brotli) | Brotli compression format | google | 15250 |
+| 84 |  [styled-components](https://github.com/styled-components/styled-components) | Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API. | styled-components | 40993 |
+| 85 |  [tailwindcss](https://github.com/tailwindlabs/tailwindcss) | A utility-first CSS framework for rapid UI development. | tailwindlabs | 99214 |
 | 86 |  [slate](https://github.com/ianstormtaylor/slate) | A completely customizable framework for building rich text editors. (Currently in beta.) | ianstormtaylor | 31764 |
-| 87 |  [bokeh](https://github.com/bokeh/bokeh) | Interactive Data Visualization in the browser, from  Python | bokeh | 20512 |
-| 88 |  [insomnia](https://github.com/Kong/insomnia) | The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. | Kong | 40226 |
+| 87 |  [bokeh](https://github.com/bokeh/bokeh) | Interactive Data Visualization in the browser, from  Python | bokeh | 20515 |
+| 88 |  [insomnia](https://github.com/Kong/insomnia) | The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. | Kong | 40225 |
 | 89 |  [date-fns](https://github.com/date-fns/date-fns) | ⏳ Modern JavaScript date utility library ⌛️ | date-fns | 36668 |
 | 90 |  [quirk](https://github.com/Flaque/quirk) | ✨🐙 A GPL Licensed Cognitive Behavioral Therapy app for iOS and Android. Currently a teaching tool | Flaque | 2286 |
-| 91 |  [firenvim](https://github.com/glacambre/firenvim) | Embed Neovim in Chrome, Firefox &amp; others. | glacambre | 6178 |
-| 92 |  [react-mosaic](https://github.com/nomcopter/react-mosaic) | A React tiling window manager | nomcopter | 4804 |
-| 93 |  [plottable](https://github.com/palantir/plottable) | :bar_chart: A library of modular chart components built on D3 | palantir | 3138 |
-| 94 |  [redoc](https://github.com/Redocly/redoc) | 📘  OpenAPI/Swagger-generated API Reference Documentation | Redocly | 26061 |
-| 95 |  [graphql-engine](https://github.com/hasura/graphql-engine) | Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events. | hasura | 32121 |
+| 91 |  [firenvim](https://github.com/glacambre/firenvim) | Embed Neovim in Chrome, Firefox &amp; others. | glacambre | 6179 |
+| 92 |  [react-mosaic](https://github.com/nomcopter/react-mosaic) | A React tiling window manager | nomcopter | 4805 |
+| 93 |  [plottable](https://github.com/palantir/plottable) | :bar_chart: A library of modular chart components built on D3 | palantir | 3139 |
+| 94 |  [redoc](https://github.com/Redocly/redoc) | 📘  OpenAPI/Swagger-generated API Reference Documentation | Redocly | 26065 |
+| 95 |  [graphql-engine](https://github.com/hasura/graphql-engine) | Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events. | hasura | 32122 |
 | 96 |  [geeks-diary](https://github.com/seokju-na/geeks-diary) | TIL writing tool for programmer | seokju-na | 689 |
-| 97 |  [rrweb](https://github.com/rrweb-io/rrweb) | record and replay the web | rrweb-io | 20562 |
+| 97 |  [rrweb](https://github.com/rrweb-io/rrweb) | record and replay the web | rrweb-io | 20565 |
 | 98 |  [dinatra](https://github.com/syumai/dinatra) | Sinatra like light weight web app framework for deno. | syumai | 413 |
-| 99 |  [devhub](https://github.com/devhubapp/devhub) | TweetDeck for GitHub - Filter Issues, Activities &amp; Notifications - Web, Mobile &amp; Desktop with 99% code sharing between them | devhubapp | 10172 |
-| 100 |  [ts-node](https://github.com/TypeStrong/ts-node) | TypeScript execution and REPL for node.js | TypeStrong | 13116 |
-| 101 |  [coc.nvim](https://github.com/neoclide/coc.nvim) | Nodejs extension host for vim &amp; neovim, load extensions like VSCode and host language servers. | neoclide | 25131 |
+| 99 |  [devhub](https://github.com/devhubapp/devhub) | TweetDeck for GitHub - Filter Issues, Activities &amp; Notifications - Web, Mobile &amp; Desktop with 99% code sharing between them | devhubapp | 10173 |
+| 100 |  [ts-node](https://github.com/TypeStrong/ts-node) | TypeScript execution and REPL for node.js | TypeStrong | 13114 |
+| 101 |  [coc.nvim](https://github.com/neoclide/coc.nvim) | Nodejs extension host for vim &amp; neovim, load extensions like VSCode and host language servers. | neoclide | 25132 |
 | 102 |  [ring-ui](https://github.com/JetBrains/ring-ui) | A collection of JetBrains Web UI components | JetBrains | 3798 |
-| 103 |  [blueprint](https://github.com/palantir/blueprint) | A React-based UI toolkit for the web | palantir | 22298 |
-| 104 |  [theia](https://github.com/eclipse-theia/theia) | Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE. | eclipse-theia | 21836 |
+| 103 |  [blueprint](https://github.com/palantir/blueprint) | A React-based UI toolkit for the web | palantir | 22302 |
+| 104 |  [theia](https://github.com/eclipse-theia/theia) | Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE. | eclipse-theia | 21841 |
 | 105 |  [accent](https://github.com/mirego/accent) | The first developer-oriented translation tool. True asynchronous flow between translators and your team. | mirego | 1497 |
-| 106 |  [graphiql](https://github.com/graphql/graphiql) | GraphiQL &amp; the GraphQL LSP Reference Ecosystem for building browser &amp; IDE tools. | graphql | 16961 |
-| 107 |  [tabler](https://github.com/tabler/tabler) | Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL. | tabler | 42260 |
-| 108 |  [Kap](https://github.com/wulkano/Kap) | An open-source screen recorder built with web technology | wulkano | 19447 |
-| 109 |  [cheatsheets](https://github.com/rstacruz/cheatsheets) | Cheatsheets for web development - devhints.io | rstacruz | 14505 |
-| 110 |  [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | Curated coding interview preparation materials for busy software engineers | yangshun | 144003 |
-| 111 |  [oni](https://github.com/onivim/oni) | Oni: Modern Modal Editing - powered by Neovim | onivim | 11228 |
-| 112 |  [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for Chrome and Firefox | puppeteer | 95959 |
+| 106 |  [graphiql](https://github.com/graphql/graphiql) | GraphiQL &amp; the GraphQL LSP Reference Ecosystem for building browser &amp; IDE tools. | graphql | 16962 |
+| 107 |  [tabler](https://github.com/tabler/tabler) | Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL. | tabler | 42272 |
+| 108 |  [Kap](https://github.com/wulkano/Kap) | An open-source screen recorder built with web technology | wulkano | 19449 |
+| 109 |  [cheatsheets](https://github.com/rstacruz/cheatsheets) | Cheatsheets for web development - devhints.io | rstacruz | 14507 |
+| 110 |  [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) | Curated coding interview preparation materials for busy software engineers | yangshun | 144014 |
+| 111 |  [oni](https://github.com/onivim/oni) | Oni: Modern Modal Editing - powered by Neovim | onivim | 11229 |
+| 112 |  [puppeteer](https://github.com/puppeteer/puppeteer) | JavaScript API for Chrome and Firefox | puppeteer | 95963 |
 | 113 |  [chromeless](https://github.com/schickling/chromeless) | 🖥  Chrome automation made simple. Runs locally or headless on AWS Lambda. | schickling | 13199 |
-| 114 |  [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp.org&#39;s open-source codebase and curriculum. Learn math, programming, and computer science for free. | freeCodeCamp | 460324 |
-| 115 |  [highcharts](https://github.com/highcharts/highcharts) | Highcharts JS, the JavaScript charting framework | highcharts | 12505 |
+| 114 |  [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp.org&#39;s open-source codebase and curriculum. Learn math, programming, and computer science for free. | freeCodeCamp | 460340 |
+| 115 |  [highcharts](https://github.com/highcharts/highcharts) | Highcharts JS, the JavaScript charting framework | highcharts | 12507 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -2434,8 +2434,8 @@
 | 7 |  [codi.vim](https://github.com/metakirby5/codi.vim) | :notebook_with_decorative_cover: The interactive scratchpad for hackers. | metakirby5 | 3054 |
 | 8 |  [vim-code-dark](https://github.com/tomasiser/vim-code-dark) | Dark color scheme for Vim and vim-airline, inspired by Dark+ in Visual Studio Code | tomasiser | 1003 |
 | 9 |  [onedark.vim](https://github.com/joshdick/onedark.vim) | A dark Vim/Neovim color scheme inspired by Atom&#39;s One Dark syntax theme. | joshdick | 4004 |
-| 10 |  [vim-plug](https://github.com/junegunn/vim-plug) | :hibiscus: Minimalist Vim Plugin Manager | junegunn | 35792 |
-| 11 |  [neovim](https://github.com/neovim/neovim) | Vim-fork focused on extensibility and usability | neovim | 104354 |
+| 10 |  [vim-plug](https://github.com/junegunn/vim-plug) | :hibiscus: Minimalist Vim Plugin Manager | junegunn | 35793 |
+| 11 |  [neovim](https://github.com/neovim/neovim) | Vim-fork focused on extensibility and usability | neovim | 104399 |
 
 **[⬆ Back to Index](#-contents)**
 
@@ -2446,15 +2446,15 @@
 | 2 |  [vim-one](https://github.com/rakr/vim-one) | Adaptation of one-light and one-dark colorschemes for Vim | rakr | 2029 |
 | 3 |  [nerdtree-dash](https://github.com/liuchengxu/nerdtree-dash) | Extra syntax highlight for nerdtree and vim-devicons | liuchengxu | 13 |
 | 4 |  [vim-colorschemes](https://github.com/flazz/vim-colorschemes) | one colorscheme pack to rule them all! | flazz | 3443 |
-| 5 |  [vim-galore](https://github.com/mhinz/vim-galore) | :mortar_board: All things Vim! | mhinz | 18086 |
+| 5 |  [vim-galore](https://github.com/mhinz/vim-galore) | :mortar_board: All things Vim! | mhinz | 18085 |
 
 **[⬆ Back to Index](#-contents)**
 
 ## Vue
 |  | Name 	|  Description 	| Author  	|  Stars 	|
 |---	|---	|---	|---	|---	|
-| 1 |  [it-tools](https://github.com/CorentinTh/it-tools) | Collection of handy online tools for developers, with great UX. | CorentinTh | 41502 |
-| 2 |  [automa](https://github.com/AutomaApp/automa) | A browser extension for automating your browser by connecting blocks | AutomaApp | 21734 |
+| 1 |  [it-tools](https://github.com/CorentinTh/it-tools) | Collection of handy online tools for developers, with great UX. | CorentinTh | 41520 |
+| 2 |  [automa](https://github.com/AutomaApp/automa) | A browser extension for automating your browser by connecting blocks | AutomaApp | 21733 |
 | 3 |  [maizzle](https://github.com/maizzle/maizzle) | The modern email development framework. | maizzle | 2866 |
 | 4 |  [massCode](https://github.com/antonreshetov/massCode) | This repository is outdated and no longer maintained. A new version of massCode is available! https://github.com/massCodeIO/massCode. A free and open source code snippets manager for developers. | antonreshetov | 2014 |
 
@@ -2465,9 +2465,9 @@
 |---	|---	|---	|---	|---	|
 | 1 |  [Sustenet](https://github.com/Quaint-Studios/Sustenet) | Sustenet is a networking solution built with Rust and Zig, formerly C#, for game engines like Unity3D, Godot, and Unreal Engine. The primary focus is on scaling by allowing multiple servers to work together. | Quaint-Studios | 46 |
 | 2 |  [mach](https://github.com/hexops/mach) | zig game engine &amp; graphics toolkit - mirror of https://code.hexops.com/hexops/mach | hexops | 4869 |
-| 3 |  [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | The financial transactions database designed for mission critical safety and performance. | tigerbeetle | 17627 |
-| 4 |  [ghostty](https://github.com/ghostty-org/ghostty) | 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration. | ghostty-org | 65228 |
-| 5 |  [zig](https://github.com/ziglang/zig) | Moved to Codeberg | ziglang | 43478 |
+| 3 |  [tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | The financial transactions database designed for mission critical safety and performance. | tigerbeetle | 17630 |
+| 4 |  [ghostty](https://github.com/ghostty-org/ghostty) | 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration. | ghostty-org | 65260 |
+| 5 |  [zig](https://github.com/ziglang/zig) | Moved to Codeberg | ziglang | 43481 |
 | 6 |  [zigfsm](https://github.com/cryptocode/zigfsm) | A finite state machine library for Zig | cryptocode | 202 |
 | 7 |  [zigler](https://github.com/E-xyza/zigler) | zig nifs in elixir | E-xyza | 1071 |
 
